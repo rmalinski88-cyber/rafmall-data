@@ -1,0 +1,128 @@
+{
+ "wersja": 1,
+ "wygenerowano_utc": "2026-11-30T01:16:57+00:00",
+ "zrodlo": "wallet-hunter: monitoring adresów BTC (dane publiczne łańcucha, analiza własna)",
+ "uwaga": "Watchlista to hipotezy do samodzielnej weryfikacji, nie sygnały; status liczy wyłącznie obserwacje walidowane w przód (reguła „<5 rozstrzygniętych = hipoteza”); trafienia historyczne to kontekst wyboru adresu.",
+ "adresy": [
+  {
+   "adres": "bc1qwnv620ne98zvpmf373skwr9v6dlv0jnwdj9s4f",
+   "typ": "kolektor/sweep",
+   "tryb": "aktywny",
+   "sygnal": "wpływ ≥50 BTC lub ≥5% salda w 1 transakcji",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 2,
+   "pudla_fwd": 0,
+   "oczekujace": 1,
+   "saldo_btc": 488.8454,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "bc1qs4z2d3h5je080f74tax92dwg08sf3hylj9vfg3",
+   "typ": "skarbiec operatora",
+   "tryb": "aktywny",
+   "sygnal": "wpływ ≥300 BTC lub ≥5% salda w 1 transakcji",
+   "trafienia_hist": 1,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 12937.9073,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
+   "typ": "giełda",
+   "tryb": "pasywny barometr",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 31277.0002,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "3EH763ZebaBs3cRHq4marau9RapZNkyzsF",
+   "typ": "powiernictwo",
+   "tryb": "aktywny",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 5700.0827,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "bc1qyt5gsrxp553v9fuwk8gugvspefamdphvf4xwup",
+   "typ": "powiernictwo",
+   "tryb": "aktywny",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 16350.0452,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "typ": "kolektor drobnych",
+   "tryb": "pasywny barometr",
+   "sygnal": "zmiana netto salda ≥ próg %/dzień",
+   "trafienia_hist": 1,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 39440.7989,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
+   "typ": "nieznany",
+   "tryb": "aktywny",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 4263.6179,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "3KZbyboy2MKfQjDKKf2R4UdVbUKgYvso22",
+   "typ": "program zasileń giełdy",
+   "tryb": "aktywny",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 1,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 88.9024,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "bc1qy3uw2kk45uj9vsy52rjfhydm2tnd6hreu8vha3",
+   "typ": "rozliczenie dwustronne",
+   "tryb": "aktywny",
+   "sygnal": "pierwszy wydatek (>0,001 BTC)",
+   "trafienia_hist": 1,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 39484.1821,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  },
+  {
+   "adres": "1Ay8vMC7R1UbyCCZRVULMV7iQpHSAbguJP",
+   "typ": "giełda",
+   "tryb": "pasywny barometr",
+   "sygnal": "zmiana netto salda ≥ próg %/dzień",
+   "trafienia_hist": 0,
+   "trafienia_fwd": 0,
+   "pudla_fwd": 0,
+   "oczekujace": 0,
+   "saldo_btc": 80155.6261,
+   "saldo_utc": "2026-11-29 06:30 UTC"
+  }
+ ]
+}
