@@ -1,7 +1,7 @@
 {
  "wersja": 1,
- "wygenerowano_utc": "2026-11-30T01:11:10+00:00",
- "zrodlo": "wallet-hunter: bieżące zdarzenia monitora BTC (bez backfillu; klasyfikacja wpływ/wydatek zewnętrzny, churn, pył)",
+ "wygenerowano_utc": "2026-12-05T11:08:17+00:00",
+ "zrodlo": "wallet-hunter: bieżące zdarzenia monitora BTC (bez backfillu; klasyfikacja wpływ/wydatek zewnętrzny, churn, pył); okno kroczące 60 po czas_utc",
  "zdarzenia": [
   {
    "adres": "bc1qwnv620ne98zvpmf373skwr9v6dlv0jnwdj9s4f",

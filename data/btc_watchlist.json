@@ -1,6 +1,6 @@
 {
  "wersja": 1,
- "wygenerowano_utc": "2026-11-30T01:16:57+00:00",
+ "wygenerowano_utc": "2026-12-05T11:08:17+00:00",
  "zrodlo": "wallet-hunter: monitoring adresów BTC (dane publiczne łańcucha, analiza własna)",
  "uwaga": "Watchlista to hipotezy do samodzielnej weryfikacji, nie sygnały; status liczy wyłącznie obserwacje walidowane w przód (reguła „<5 rozstrzygniętych = hipoteza”); trafienia historyczne to kontekst wyboru adresu.",
  "adresy": [
@@ -10,11 +10,11 @@
    "tryb": "aktywny",
    "sygnal": "wpływ ≥50 BTC lub ≥5% salda w 1 transakcji",
    "trafienia_hist": 0,
-   "trafienia_fwd": 2,
+   "trafienia_fwd": 3,
    "pudla_fwd": 0,
-   "oczekujace": 1,
-   "saldo_btc": 488.8454,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "oczekujace": 0,
+   "saldo_btc": 546.8931,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "bc1qs4z2d3h5je080f74tax92dwg08sf3hylj9vfg3",
@@ -25,8 +25,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 12937.9073,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 14879.6571,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "bc1qws342rlkhszh58rtn35zrw7w076puz83gkcufy",
@@ -37,8 +37,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 31277.0002,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 38877.0002,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "3EH763ZebaBs3cRHq4marau9RapZNkyzsF",
@@ -50,7 +50,7 @@
    "pudla_fwd": 0,
    "oczekujace": 0,
    "saldo_btc": 5700.0827,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "bc1qyt5gsrxp553v9fuwk8gugvspefamdphvf4xwup",
@@ -61,8 +61,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 16350.0452,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 0.0,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
@@ -73,8 +73,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 39440.7989,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 41158.7448,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
@@ -85,8 +85,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 4263.6179,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 2339.8165,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "3KZbyboy2MKfQjDKKf2R4UdVbUKgYvso22",
@@ -98,7 +98,7 @@
    "pudla_fwd": 0,
    "oczekujace": 0,
    "saldo_btc": 88.9024,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "bc1qy3uw2kk45uj9vsy52rjfhydm2tnd6hreu8vha3",
@@ -110,7 +110,7 @@
    "pudla_fwd": 0,
    "oczekujace": 0,
    "saldo_btc": 39484.1821,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_utc": "2026-12-05 06:30 UTC"
   },
   {
    "adres": "1Ay8vMC7R1UbyCCZRVULMV7iQpHSAbguJP",
@@ -121,8 +121,8 @@
    "trafienia_fwd": 0,
    "pudla_fwd": 0,
    "oczekujace": 0,
-   "saldo_btc": 80155.6261,
-   "saldo_utc": "2026-11-29 06:30 UTC"
+   "saldo_btc": 85616.13,
+   "saldo_utc": "2026-12-05 06:30 UTC"
   }
  ]
 }
