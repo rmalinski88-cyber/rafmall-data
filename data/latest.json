@@ -26730,7 +26730,7 @@
      "decyzja": "Hold",
      "czas_min": 15.9,
      "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję BTC-USD bez zmian. Cena (~75.223 USD) znajduje się zaledwie 2,8% powyżej krytycznego wsparcia 200 SMA (73.154 USD), przy sprzecznych sygnałach: napływy ETF (+348M/5d) kontra zerowy dry powder Smart Money, wyprzedany RSI (38) kontra pogłębiający się MACD (-1.677). Ustaw alert na przebicie powyżej 78.581 USD (Bollinger Mid) z RSI >45 jako trigger do Overweight, oraz przebicie poniżej 73.154 USD na wolumenie jako trigger do Sell. Stop-loss na istniejącej pozycji: 71.000 USD. **Investment Thesis**: Decyzja Hold opiera się na rzetelnym ważeniu argumentów obu stron debaty, gdzie żadna nie dominuje wystarczająco decydująco, aby uzasadn",
-     "raport_html": null
+     "raport_html": "/export/raporty/BTC-USD_2026-11-09_onchain.html"
     }
    ],
    "status": "ok",
