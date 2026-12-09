@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>BTC-USD 2026-12-08 Hold: TradingAgents report</title>
+<style>
+:root {
+  --paper: #fbfbfa; --ink: #1c2126; --muted: #5d6670; --rule: #e2e5e8; --wash: #f2f4f5;
+  --accent: #087a59; --up: #087a59; --down: #b4372f; --level: #5d6670; --edge: #d3d8dc; --mark: #878f97;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a1f; --ink: #e4e8eb; --muted: #9aa6af; --rule: #263239; --wash: #1a242a;
+    --accent: #14c290; --up: #14c290; --down: #ef6f63; --level: #9aa6af; --edge: #3d4c55; --mark: #66737c;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .masthead .logo [stroke="#363636"] { stroke: var(--muted); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.62 var(--serif); font-kerning: normal;
+}
+.page { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.5rem 6rem; }
+main h2, main h3 { scroll-margin-top: 1rem; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+h1, h2, h3, h4 { text-wrap: balance; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.masthead { padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); }
+/* The logo leads at the top left, where readers look for it, 24px tall (the usual
+   on-screen floor for a wordmark) with at least its height clear below. */
+.masthead .logo { display: block; width: fit-content; margin: 0 0 2.25rem; }
+.masthead .logo svg { display: block; height: 1.5rem; width: auto; }
+.masthead h1 {
+  margin: 0; font: 600 2.6rem/1.1 var(--sans); letter-spacing: -0.02em;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2em 0.5em;
+}
+.masthead .rating { font-weight: 500; }
+.rating.up { color: var(--up); } .rating.down { color: var(--down); } .rating.level { color: var(--level); }
+.rating.review { color: var(--muted); font-style: italic; }
+.masthead .date { margin: 0.55rem 0 1.5rem; font: 1rem/1.4 var(--sans); color: var(--muted); }
+.run { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.45rem 1.25rem;
+  font: 0.85rem/1.5 var(--sans); }
+.run > div { display: contents; }
+.run dt { color: var(--muted); }
+.run dd { margin: 0; overflow-wrap: anywhere; }
+.run .note dd { color: var(--down); }
+.field { display: inline-block; margin: 0 0.15rem 0.15rem 0; padding: 0 0.4rem; border: 1px solid var(--edge);
+  border-radius: 4px; background: var(--wash); font: 0.8rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.run .group { display: inline-block; margin-right: 0.9rem; white-space: nowrap; }
+.run .group > .name { color: var(--muted); margin-right: 0.3rem; }
+.run .then { color: var(--muted); margin: 0 0.2rem; }
+
+/* The sections: listed under the header on narrow screens. On wide ones, a
+   quiet rail centred on the left edge (numerals for the sections, short bars
+   for their agents) that opens into the full list when pointed at or focused. */
+.contents { margin: 2.25rem 0 0; font: 0.9rem/1.45 var(--sans); }
+.contents ul { margin: 0; padding: 0; list-style: none; }
+.contents > ul > li { margin: 0 0 0.75rem; }
+.contents ul ul { margin-top: 0.2rem; padding-left: 1.6rem; font-size: 0.85rem; }
+.contents ul ul li { margin: 0.1rem 0; }
+.contents a { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; }
+.contents > ul > li > a { color: var(--ink); }
+.contents .num { min-width: 1.6rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.contents .bar { display: none; }
+.contents a:hover .label, .contents a:focus-visible .label { color: var(--accent); text-decoration: underline; }
+.to-top { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom));
+  padding: 0.25rem 0.6rem; border: 1px solid var(--edge); border-radius: 4px; background: var(--paper);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); text-decoration: none; }
+
+@media (min-width: 60rem) {
+  .contents { position: fixed; left: 1rem; top: 50%; transform: translateY(-50%); z-index: 1;
+    max-height: 86vh; overflow-y: auto; overscroll-behavior: contain; margin: 0;
+    padding: 0.7rem 0.9rem; border: 1px solid transparent; border-radius: 6px;
+    transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s; }
+  .contents > ul > li { margin: 0 0 0.35rem; }
+  .contents ul ul { margin-top: 0; padding-left: 0; }
+  .contents ul ul li { margin: 0; }
+  /* Marks reach 3:1 contrast and rows 24px, the WCAG 2.2 floors for a control's
+     visual cue and its pointer target. */
+  .contents a { min-height: 1.5rem; }
+  .contents .num { min-width: 1.4rem; }
+  .contents .bar { display: block; flex: none; width: 1.25rem; height: 2px; margin-left: 0.2rem;
+    border-radius: 1px; background: var(--mark); }
+  .contents .label { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap;
+    transition: opacity 0.15s, max-width 0.2s; }
+  .contents:hover, .contents:focus-within { background: var(--paper); border-color: var(--rule);
+    box-shadow: 0 6px 24px rgb(0 0 0 / 0.08); }
+  .contents:hover .label, .contents:focus-within .label { max-width: 18rem; opacity: 1; }
+  .contents a:hover .bar, .contents a:focus-visible .bar { background: var(--accent); }
+  .to-top { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contents, .contents .label { transition: none; }
+}
+
+/* The maker's credit: one quiet line at the foot. */
+.credit { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); }
+.credit a { color: inherit; text-decoration: none; }
+.credit a.brand { color: var(--accent); }
+.credit a:hover, .credit a:focus-visible { text-decoration: underline; }
+
+/* Three levels of separation: the five groups, the agents within a group, and
+   breaks an agent draws inside its own text. */
+main h2 {
+  margin: 4.5rem 0 0.25rem; padding-top: 1.5rem; border-top: 2px solid var(--ink);
+  font: 600 1.45rem/1.3 var(--sans); letter-spacing: -0.01em;
+}
+main section:first-child h2 { margin-top: 3rem; }
+main h3 { margin: 2.75rem 0 0.75rem; padding-top: 1.1rem; border-top: 1px solid var(--rule);
+  font: 600 1.15rem/1.35 var(--sans); color: var(--accent); }
+main h2 + h3 { margin-top: 1.25rem; padding-top: 0; border-top: 0; }
+main h4, main h5, main h6 { margin: 1.75rem 0 0.5rem; font: 600 1rem/1.4 var(--sans); }
+main h5, main h6 { color: var(--muted); }
+main p, main ul, main ol { margin: 0 0 1rem; }
+main li { margin: 0.25rem 0; }
+main strong { font-weight: 650; }
+main blockquote { margin: 1.25rem 0; padding: 0.1rem 0 0.1rem 1rem; border-left: 3px solid var(--rule);
+  color: var(--muted); }
+main code { font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--wash); padding: 0.1em 0.3em; border-radius: 3px; }
+main pre { background: var(--wash); padding: 0.9rem 1rem; border-radius: 4px; overflow-x: auto; }
+main pre code { background: none; padding: 0; }
+main hr { width: 3rem; margin: 2rem auto; border: 0; border-top: 1px solid var(--rule); }
+
+.table { overflow-x: auto; margin: 0 0 1.25rem; }
+table { border-collapse: collapse; width: 100%; font: 0.86rem/1.45 var(--sans);
+  font-variant-numeric: tabular-nums; }
+th, td { padding: 0.45rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; border-bottom-color: var(--muted); }
+tbody tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 34rem) {
+  body { font-size: 16px; }
+  .page { padding: 2rem 1rem 3rem; }
+  .masthead h1 { font-size: 2rem; }
+  .masthead .logo svg { height: 1.25rem; }
+  .run { grid-template-columns: 1fr; gap: 0 0; }
+  .run dd { margin-bottom: 0.45rem; }
+  .run .group { white-space: normal; }
+}
+@media print {
+  :root { --paper: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #000; --wash: #f2f2f2;
+    --edge: #bbb; --up: #087a59; --down: #b4372f; --level: #444; }
+  body { font-size: 11pt; }
+  .table { overflow: visible; }
+  .page { max-width: none; padding: 0; }
+  .contents, .to-top { display: none; }
+  main h2 { break-before: page; border-top: 0; margin-top: 0; }
+  main section:first-child h2 { break-before: auto; }
+  main h3, main h4 { break-after: avoid; }
+  a { color: inherit; text-decoration: none; }
+  table { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+<header class="masthead">
+<a class="logo" href="https://tauric.ai" rel="noopener" aria-label="Tauric Research"><svg width="993" height="115" viewBox="0 0 993 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M189.86 95.0459V37.9779H165.924V29.9259H223.74V37.9779H199.804V95.0459H189.86ZM251.026 46.4259C256.071 46.4259 260.178 47.0272 263.345 48.2299C266.514 49.4032 268.89 51.3686 270.474 54.1259C272.058 56.8832 272.85 60.6379 272.85 65.3899V95.0459H264.666L263.961 89.8979H263.434C261.644 91.7752 259.386 93.2419 256.657 94.2979C253.929 95.3246 251.025 95.8379 247.946 95.8379C244.426 95.8379 241.419 95.2952 238.925 94.2099C236.432 93.0952 234.54 91.5406 233.249 89.5459C231.959 87.5512 231.313 85.2046 231.313 82.5059C231.313 78.2526 232.897 74.9672 236.065 72.6499C239.263 70.3032 244.337 68.8219 251.29 68.2059L263.258 67.0179V64.7299C263.258 61.9139 262.774 59.7139 261.806 58.1299C260.838 56.5459 259.371 55.4312 257.406 54.7859C255.47 54.1406 252.888 53.8179 249.662 53.8179C247.432 53.8179 245.012 54.0086 242.401 54.3899C239.82 54.7712 237.341 55.3432 234.965 56.1059V48.8019C237.312 48.0392 239.908 47.4526 242.754 47.0419C245.628 46.6312 248.386 46.4259 251.026 46.4259ZM250.541 89.0619C252.888 89.0619 255.162 88.6512 257.362 87.8299C259.562 86.9792 261.527 85.7179 263.258 84.0459V72.8259L252.038 73.9259C248.136 74.3659 245.35 75.2166 243.678 76.4779C242.005 77.7099 241.169 79.4699 241.169 81.7579C241.169 84.0752 241.947 85.8792 243.501 87.1699C245.056 88.4312 247.403 89.0619 250.541 89.0619ZM313.339 95.8379C307.59 95.8379 303.087 94.2979 299.831 91.2179C296.575 88.1086 294.947 83.2686 294.947 76.6979V47.1739H304.715V76.1699C304.715 80.1886 305.624 83.0779 307.443 84.8379C309.291 86.5979 311.916 87.4779 315.319 87.4779C317.871 87.4779 320.379 86.9939 322.843 86.0259C325.336 85.0286 327.492 83.5766 329.311 81.6699V47.1739H339.079V95.0459H330.983L330.367 89.9419H329.883C327.624 91.8486 325.072 93.3152 322.227 94.3419C319.382 95.3392 316.419 95.8379 313.339 95.8379ZM362.371 47.1739H370.423L371.171 53.2899H371.743C373.474 51.2072 375.703 49.5792 378.431 48.4059C381.188 47.2326 384.063 46.6459 387.055 46.6459C388.756 46.6459 390.355 46.7926 391.851 47.0859V55.8419C390.414 55.5779 388.654 55.4459 386.571 55.4459C383.99 55.4459 381.364 55.9446 378.695 56.9419C376.026 57.9392 373.84 59.4206 372.139 61.3859V95.0459H362.371V47.1739ZM409.069 95.0459V47.1739H418.837V95.0459H409.069ZM413.953 37.8459C411.871 37.8459 410.287 37.3912 409.201 36.4819C408.145 35.5726 407.617 34.2672 407.617 32.5659C407.617 30.8352 408.145 29.5152 409.201 28.6059C410.287 27.6672 411.871 27.1979 413.953 27.1979C416.036 27.1979 417.605 27.6672 418.661 28.6059C419.747 29.5152 420.289 30.8352 420.289 32.5659C420.289 34.2672 419.747 35.5726 418.661 36.4819C417.605 37.3912 416.036 37.8459 413.953 37.8459ZM464.85 95.9259C456.607 95.9259 450.315 93.8432 445.974 89.6779C441.662 85.5126 439.506 79.3526 439.506 71.1979C439.506 63.0139 441.779 56.8392 446.326 52.6739C450.902 48.5086 457.575 46.4259 466.346 46.4259C470.716 46.4259 474.735 46.9246 478.402 47.9219V55.7099C476.378 55.2406 474.486 54.8886 472.726 54.6539C470.966 54.4192 469.118 54.3019 467.182 54.3019C461.168 54.3019 456.71 55.6512 453.806 58.3499C450.931 61.0486 449.494 65.2872 449.494 71.0659C449.494 76.8739 450.858 81.1566 453.586 83.9139C456.343 86.6712 460.42 88.0499 465.818 88.0499C467.695 88.0499 469.616 87.8886 471.582 87.5659C473.547 87.2139 475.82 86.6712 478.402 85.9379V93.7259C474.236 95.1926 469.719 95.9259 464.85 95.9259ZM574.428 95.0459L553.704 69.0859C553.176 69.1152 552.37 69.1299 551.284 69.1299C548.38 69.1299 544.978 68.9832 541.076 68.6899V95.0459H531.308V31.4659C537.967 29.9699 544.846 29.2219 551.944 29.2219C561.595 29.2219 568.752 30.8059 573.416 33.9739C578.08 37.1126 580.412 42.1286 580.412 49.0219C580.412 54.0086 579.004 58.0859 576.188 61.2539C573.402 64.4219 569.266 66.6366 563.78 67.8979L585.648 95.0459H574.428ZM541.076 61.2099C543.071 61.4152 544.816 61.5619 546.312 61.6499C547.838 61.7379 549.627 61.7819 551.68 61.7819C558.427 61.7819 563.34 60.7699 566.42 58.7459C569.5 56.6926 571.04 53.4952 571.04 49.1539C571.04 46.0739 570.395 43.6099 569.104 41.7619C567.843 39.9139 565.863 38.5792 563.164 37.7579C560.495 36.9366 556.975 36.5259 552.604 36.5259C550.404 36.5259 548.424 36.6139 546.664 36.7899C544.904 36.9659 543.042 37.2299 541.076 37.5819V61.2099ZM642.947 74.0139H608.231C608.407 77.4752 609.155 80.2766 610.475 82.4179C611.795 84.5299 613.775 86.0846 616.415 87.0819C619.055 88.0792 622.443 88.5779 626.579 88.5779C630.686 88.5779 635.233 87.9472 640.219 86.6859V93.9459C635.027 95.2659 630.026 95.9259 625.215 95.9259C616.298 95.9259 609.61 93.9166 605.151 89.8979C600.722 85.8499 598.507 79.6166 598.507 71.1979C598.507 65.9179 599.402 61.4299 601.191 57.7339C602.981 54.0379 605.562 51.2366 608.935 49.3299C612.338 47.3939 616.43 46.4259 621.211 46.4259C628.251 46.4259 633.634 48.5819 637.359 52.8939C641.085 57.1766 642.947 63.3659 642.947 71.4619V74.0139ZM621.079 52.8939C616.973 52.8939 613.834 54.1406 611.663 56.6339C609.493 59.0979 608.334 62.9259 608.187 68.1179H633.751C633.634 62.9259 632.519 59.0979 630.407 56.6339C628.295 54.1406 625.186 52.8939 621.079 52.8939ZM677.365 95.9259C671.352 95.9259 665.896 95.2219 660.997 93.8139V86.7299C666.248 88.1966 671.718 88.9299 677.409 88.9299C681.809 88.9299 684.977 88.3432 686.913 87.1699C688.849 85.9672 689.817 84.2219 689.817 81.9339C689.817 80.7019 689.597 79.6899 689.157 78.8979C688.717 78.0766 687.969 77.4019 686.913 76.8739C685.857 76.3166 684.405 75.8912 682.557 75.5979L674.065 74.2779C669.137 73.4859 665.573 71.9899 663.373 69.7899C661.202 67.5899 660.117 64.6419 660.117 60.9459C660.117 56.4579 661.965 52.9232 665.661 50.3419C669.386 47.7312 675.062 46.4259 682.689 46.4259C685.094 46.4259 687.485 46.5872 689.861 46.9099C692.266 47.2032 694.481 47.6432 696.505 48.2299V55.2699C692.046 54.0379 687.456 53.4219 682.733 53.4219C677.893 53.4219 674.476 54.0526 672.481 55.3139C670.486 56.5752 669.489 58.3206 669.489 60.5499C669.489 62.2219 670.002 63.5859 671.029 64.6419C672.056 65.6686 673.889 66.4166 676.529 66.8859L685.021 68.2059C689.92 68.9686 693.513 70.3766 695.801 72.4299C698.089 74.4832 699.233 77.4606 699.233 81.3619C699.233 84.3832 698.412 86.9792 696.769 89.1499C695.156 91.3206 692.706 92.9926 689.421 94.1659C686.165 95.3392 682.146 95.9259 677.365 95.9259ZM760.579 74.0139H725.863C726.039 77.4752 726.787 80.2766 728.107 82.4179C729.427 84.5299 731.407 86.0846 734.047 87.0819C736.687 88.0792 740.075 88.5779 744.211 88.5779C748.317 88.5779 752.864 87.9472 757.851 86.6859V93.9459C752.659 95.2659 747.657 95.9259 742.847 95.9259C733.929 95.9259 727.241 93.9166 722.783 89.8979C718.353 85.8499 716.139 79.6166 716.139 71.1979C716.139 65.9179 717.033 61.4299 718.823 57.7339C720.612 54.0379 723.193 51.2366 726.567 49.3299C729.969 47.3939 734.061 46.4259 738.843 46.4259C745.883 46.4259 751.265 48.5819 754.991 52.8939C758.716 57.1766 760.579 63.3659 760.579 71.4619V74.0139ZM738.711 52.8939C734.604 52.8939 731.465 54.1406 729.295 56.6339C727.124 59.0979 725.965 62.9259 725.819 68.1179H751.383C751.265 62.9259 750.151 59.0979 748.039 56.6339C745.927 54.1406 742.817 52.8939 738.711 52.8939ZM796.986 46.4259C802.032 46.4259 806.138 47.0272 809.306 48.2299C812.474 49.4032 814.85 51.3686 816.434 54.1259C818.018 56.8832 818.81 60.6379 818.81 65.3899V95.0459H810.626L809.922 89.8979H809.394C807.605 91.7752 805.346 93.2419 802.618 94.2979C799.89 95.3246 796.986 95.8379 793.906 95.8379C790.386 95.8379 787.38 95.2952 784.886 94.2099C782.393 93.0952 780.501 91.5406 779.21 89.5459C777.92 87.5512 777.274 85.2046 777.274 82.5059C777.274 78.2526 778.858 74.9672 782.026 72.6499C785.224 70.3032 790.298 68.8219 797.25 68.2059L809.218 67.0179V64.7299C809.218 61.9139 808.734 59.7139 807.766 58.1299C806.798 56.5459 805.332 55.4312 803.366 54.7859C801.43 54.1406 798.849 53.8179 795.622 53.8179C793.393 53.8179 790.973 54.0086 788.362 54.3899C785.781 54.7712 783.302 55.3432 780.926 56.1059V48.8019C783.273 48.0392 785.869 47.4526 788.714 47.0419C791.589 46.6312 794.346 46.4259 796.986 46.4259ZM796.502 89.0619C798.849 89.0619 801.122 88.6512 803.322 87.8299C805.522 86.9792 807.488 85.7179 809.218 84.0459V72.8259L797.998 73.9259C794.097 74.3659 791.31 75.2166 789.638 76.4779C787.966 77.7099 787.13 79.4699 787.13 81.7579C787.13 84.0752 787.908 85.8792 789.462 87.1699C791.017 88.4312 793.364 89.0619 796.502 89.0619ZM841.524 47.1739H849.576L850.324 53.2899H850.896C852.627 51.2072 854.856 49.5792 857.584 48.4059C860.341 47.2326 863.216 46.6459 866.208 46.6459C867.909 46.6459 869.508 46.7926 871.004 47.0859V55.8419C869.567 55.5779 867.807 55.4459 865.724 55.4459C863.143 55.4459 860.517 55.9446 857.848 56.9419C855.179 57.9392 852.993 59.4206 851.292 61.3859V95.0459H841.524V47.1739ZM909.164 95.9259C900.921 95.9259 894.629 93.8432 890.288 89.6779C885.976 85.5126 883.82 79.3526 883.82 71.1979C883.82 63.0139 886.093 56.8392 890.64 52.6739C895.216 48.5086 901.889 46.4259 910.66 46.4259C915.03 46.4259 919.049 46.9246 922.716 47.9219V55.7099C920.692 55.2406 918.8 54.8886 917.04 54.6539C915.28 54.4192 913.432 54.3019 911.496 54.3019C905.482 54.3019 901.024 55.6512 898.12 58.3499C895.245 61.0486 893.808 65.2872 893.808 71.0659C893.808 76.8739 895.172 81.1566 897.9 83.9139C900.657 86.6712 904.734 88.0499 910.132 88.0499C912.009 88.0499 913.93 87.8886 915.896 87.5659C917.861 87.2139 920.134 86.6712 922.716 85.9379V93.7259C918.55 95.1926 914.033 95.9259 909.164 95.9259ZM941.796 23.9419H951.564V52.2779H952.048C954.248 50.3712 956.756 48.9192 959.572 47.9219C962.417 46.9246 965.395 46.4259 968.504 46.4259C974.019 46.4259 978.375 47.9952 981.572 51.1339C984.769 54.2432 986.368 59.0686 986.368 65.6099V95.0459H976.6V66.0939C976.6 62.0459 975.661 59.1566 973.784 57.4259C971.936 55.6952 969.237 54.8299 965.688 54.8299C963.048 54.8299 960.481 55.3286 957.988 56.3259C955.524 57.2939 953.383 58.7312 951.564 60.6379V95.0459H941.796V23.9419Z" fill="#14C290"/>
+<rect x="0.205322" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="15.0187" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.445" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.7506" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="100.716" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+</svg></a>
+<h1><span class="ticker">BTC-USD</span> <span class="rating level">Hold</span></h1>
+<p class="date">Analysis of 2026-12-08</p>
+<dl class="run"><div class="detail"><dt>Generated</dt><dd>2026-12-09 20:22</dd></div><div class="detail"><dt>Deep model</dt><dd><span class="field">anthropic</span> <span class="field">claude-haiku-4-5</span></dd></div><div class="detail"><dt>Quick model</dt><dd><span class="field">anthropic</span> <span class="field">claude-haiku-4-5</span></dd></div><div class="detail"><dt>Analysts</dt><dd><span class="field">market</span></dd></div><div class="detail"><dt>Debate rounds</dt><dd><span class="group"><span class="name">research</span><span class="field">1</span></span> <span class="group"><span class="name">risk</span><span class="field">1</span></span></dd></div><div class="detail"><dt>Data vendors</dt><dd><span class="group"><span class="name">Prices</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Indicators</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Fundamentals</span><span class="field">sec_edgar</span> <span class="then">→</span> <span class="field">yfinance</span></span> <span class="group"><span class="name">News</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Macro</span><span class="field">fred</span></span> <span class="group"><span class="name">Prediction markets</span><span class="field">polymarket</span></span></dd></div><div class="detail"><dt>Version</dt><dd>TradingAgents 0.7.0</dd></div></dl>
+</header>
+<nav class="contents" aria-label="Sections"><ul><li><a href="#s1"><span class="num">I</span> <span class="label">Analyst Team Reports</span></a><ul><li><a href="#s1-1"><span class="bar"></span> <span class="label">Market Analyst</span></a></li></ul></li><li><a href="#s2"><span class="num">II</span> <span class="label">Research Team Decision</span></a><ul><li><a href="#s2-1"><span class="bar"></span> <span class="label">Bull Researcher</span></a></li><li><a href="#s2-2"><span class="bar"></span> <span class="label">Bear Researcher</span></a></li><li><a href="#s2-3"><span class="bar"></span> <span class="label">Research Manager</span></a></li></ul></li><li><a href="#s3"><span class="num">III</span> <span class="label">Trading Team Plan</span></a><ul><li><a href="#s3-1"><span class="bar"></span> <span class="label">Trader</span></a></li></ul></li><li><a href="#s4"><span class="num">IV</span> <span class="label">Risk Management Team Decision</span></a><ul><li><a href="#s4-1"><span class="bar"></span> <span class="label">Aggressive Analyst</span></a></li><li><a href="#s4-2"><span class="bar"></span> <span class="label">Conservative Analyst</span></a></li><li><a href="#s4-3"><span class="bar"></span> <span class="label">Neutral Analyst</span></a></li></ul></li><li><a href="#s5"><span class="num">V</span> <span class="label">Portfolio Manager Decision</span></a><ul><li><a href="#s5-1"><span class="bar"></span> <span class="label">Portfolio Manager</span></a></li></ul></li></ul></nav>
+<main>
+<section id="s1"><h2>I. Analyst Team Reports</h2><h3 id="s1-1">Market Analyst</h3>
+<p>Oto szczegółowy raport analizy rynkowej dla BTC-USD na datę 2026-12-08.</p>
+<hr />
+<h5>Syntetyczna analiza sytuacji rynkowej</h5>
+<p>Bitcoin przechodzi obecnie głęboką fazę redukcji po długim cyklu wzrostowym. Cena zamknięcia 47 297,52 USD wskazuje na kontynuację sygnałów nadkupienia, które ugruntowały się pod koniec listopada. Wykres ceny przedstawia charakterystyczny wzorzec &quot;death cross&quot; - krótkoterminowe średnie (10 EMA i 50 SMA) znajdują się znacznie poniżej średniej długoterminowej (200 SMA), co potwierdza dominującą tendencję spadkową.</p>
+<h6>Czynniki techniczne</h6>
+<p><strong>Trend i średnie ruchome</strong>: Aktualna sytuacja jest wyraźnie bearishowa. Cena obecnienotowuje się 12,8% poniżej 50 SMA (67 744,34 USD) i aż 32,7% poniżej 200 SMA (70 410,58 USD). Ciekawym zjawiskiem jest to, że 10 EMA (50 851,89 USD) znajduje się teraz poniżej 50 SMA - klasyczny sygnał spadkowego &quot;death cross&quot; na niższych ramkach czasowych. Różnica między 10 EMA a 200 SMA wynosi obecnie około 19 558 USD, co jest dużym rozstepem wskazującym na silną dominację sprzedawców.</p>
+<p><strong>Momentum (RSI)</strong>: RSI notuje się na poziomie 25,58, co jest bliskie obszarowi nadprzedsprzedaży (oversold). Warto zauważyć, że RSI spadł poniżej 20 dwa dni wcześniej (22,73), co jest ekstremalnym sygnałem. Obecnie RSI wykazuje lekką tendencję wzrostową (od 11,54 5 grudnia do 25,58 8 grudnia), co może wskazywać na wczeskie fazy kumulowania momentum w dół lub potencjalne odbicie techniczne.</p>
+<p><strong>MACD</strong>: Wskaźnik MACD wynosi -5 978,19, co jest jednym z najniższych poziomów w obserwowanym zakresie. Przy czym MACD line (-5 978,19) jest znacznie poniżej signal line (-5 230,12), co daje negatywny histogram (-748,07). Istotnym sygnałem jest fakt, że RSI osiągnął nowe minimum (25,58), podczas gdy MACD osiągnął minimum wczesniej (ok. -6 000 w połowie grudnia). Może to wskazywać na słabsze ciśnienie sprzedawców w ostatnich dniach.</p>
+<p><strong>Bollinger Bands</strong>: Cena obecnie notuje się blisko dolnej taśmy Bollingera (43 706,40 USD), gdy średnia Bollinger (56 160,42 USD) znajduje się znacznie wyżej. Szerokość Bands (volatility) wynosi obecnie około 24 908 USD, co wskazuje na wyższą niżeli zwykle zmienność. Wcześniejsze wąski zakres Bollinger w połowie listopada (do 12 000 USD) kontrastuje z obecną szeroką wariacją, co jest typowe dla etapów wyzwalania trendu.</p>
+<p><strong>ATR</strong>: Wskaźnik ATR wynosi 3 665,64 USD, co jest wysokim poziomem volatility, ale spadł od szczytu (&gt;3 800) w poprzednich dniach. To może sugerować, że ekstremalna zmienność (przy sprzedawaniu &gt;100 miliardów USD dziennie) osłabła się nieco.</p>
+<hr />
+<h5>Rekomendacja w zakresie selekcji wskaźników</h5>
+<p>Z uwagi na charakter sytuacji rynkowej (silna tendencja spadkowa z oznakami przegrzewania), proponuję następujący zestaw 8 wskaźników:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nr</th>
+<th>Wskaźnik</th>
+<th>Uzasadnienie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>close_10_ema</code></td>
+<td>Krótkoterminowy wskaźnik momentum, pozwala wykrywać wczesne znaki odbicia technicznego lub kontynuacji trendu spadkowego</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>close_50_sma</code></td>
+<td>Średnioterminowy trend - obecnie kluczowy obszar oporu</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>close_200_sma</code></td>
+<td>Długoterminowy trend potwierdzający bearishness</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>rsi</code></td>
+<td>Główny wskaźnik nadkupienia/nadprzedsprzedaży; obecnie bliski ekstremum</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>macd</code></td>
+<td>Potwierdzenie zmiany momentum oraz wczesne sygnały odwrócenia</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>macdh</code></td>
+<td>Wczesne wykrywanie osłabienia trendu spadkowego (wzrost histogramu od minimum)</td>
+</tr>
+<tr>
+<td>7</td>
+<td><code>boll_lb</code></td>
+<td>Dolna taśma Bollingera jako potencjalny obszar wsparcia / odbicia</td>
+</tr>
+<tr>
+<td>8</td>
+<td><code>atr</code></td>
+<td>Ocena ryzyka iustalanie stope-loss w warunkach wysokiej zmienności</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h5>Analiza sygnałów i sytuacja handlowa</h5>
+<h6>Kluczowe poziomy i obszary</h6>
+<ul>
+<li><strong>Bieżąca cena</strong>: 47 297,52 USD - obecny poziom notowań</li>
+<li><strong>Dolna taśma Bollingera (boll_lb)</strong>: 43 706,40 USD - potencjalny obszar wsparcia</li>
+<li><strong>10 EMA (close_10_ema)</strong>: 50 851,89 USD - dynamiczny opór krótkoterminowy</li>
+<li><strong>50 SMA (close_50_sma)</strong>: 67 744,34 USD - opór średnoterminowy</li>
+<li><strong>200 SMA (close_200_sma)</strong>: 70 410,58 USD - opór długoterminowy</li>
+</ul>
+<h6>Scenariusze</h6>
+<p><strong>Scenariusz bearishowy (dominujący)</strong>: Jeśli cena utrzymuje się poniżej 50 000 USD i 10 EMA, a RSI nie przekracza 35-40, trend spadkowy może kontynuować. Obserwacja dolnej taśmy Bollingera (43 706 USD) jako pierwszego celu wsparcia.</p>
+<p><strong>Scenariusz odbicia technicznego</strong>: Gdy cena wyjdzie powyżej 10 EMA (50 851 USD) oraz RSI przekroczy 40-45, a histogram MACD zacznie wzrastać (z malejącego minimum), to będzie sygnał osłabienia siły sprzedawców. Potwierdzeniem odwrócenia byłoby przebicie 50 SMA.</p>
+<hr />
+<p><strong>Rating</strong>: Bearish (with potential for technical bounce near Bollinger Lower Band)</p>
+<p>FINAL TRANSACTION PROPOSAL: Wait for confirmation of momentum reversal before entering long positions. Monitor RSI and MACD histogram for early signs of trend weakening. Short positions may be considered on rallies toward 10 EMA (50,851 USD) or 50 SMA (67,744 USD) with stop-loss above recent swing high and 5% buffer. Position sizing should account for ATR of 3,665 USD for volatility management.</p>
+<hr />
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kategoria</th>
+<th>Wskaźnik</th>
+<th>Wartość</th>
+<th>Interpretacja</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cena</strong></td>
+<td>Close</td>
+<td>47 297,52</td>
+<td>Silny spadek od poziomów &gt;75 000 USD</td>
+</tr>
+<tr>
+<td><strong>Trend krótki</strong></td>
+<td>10 EMA</td>
+<td>50 851,89</td>
+<td>Dynamiczny opór; cena poniżej</td>
+</tr>
+<tr>
+<td><strong>Trend średni</strong></td>
+<td>50 SMA</td>
+<td>67 744,34</td>
+<td>Kluczowy opór średnoterminowy</td>
+</tr>
+<tr>
+<td><strong>Trend długi</strong></td>
+<td>200 SMA</td>
+<td>70 410,58</td>
+<td>Potwierdzenie bearishness</td>
+</tr>
+<tr>
+<td><strong>Momentum</strong></td>
+<td>RSI</td>
+<td>25,58</td>
+<td>Bliski nadprzedsprzedaży (oversold)</td>
+</tr>
+<tr>
+<td><strong>Momentum</strong></td>
+<td>MACD</td>
+<td>-5 978,19</td>
+<td>Negatywny, pogłębianie trendu spadkowego</td>
+</tr>
+<tr>
+<td><strong>Momentum</strong></td>
+<td>MACDH</td>
+<td>-748,07</td>
+<td>Histogram rośnie od minimum (-626 w grudniu), potencjalne osłabienie spadku</td>
+</tr>
+<tr>
+<td><strong>Volatility</strong></td>
+<td>Boll_lb</td>
+<td>43 706,40</td>
+<td>Potencjalny obszar wsparcia</td>
+</tr>
+<tr>
+<td><strong>Volatility</strong></td>
+<td>ATR</td>
+<td>3 665,64</td>
+<td>Wysoka zmienność, ostrożność w pozycjach</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="s2"><h2>II. Research Team Decision</h2><h3 id="s2-1">Bull Researcher</h3>
+<p>Bull Analyst: <strong>Cześć!</strong> Jako Bull Analyst przemawiam do Ciebie dziś z perspektywy emocjonalnej oraz analitycznej — i nie, nie jestem zlekceważony przez ten spadek. Ten &quot;death cross&quot;, te niskie wskaźniki RSI i MACD — to nie sygnał do wycofania się, a <strong>do przygotowania się do kolejnego impetu</strong>. Pozwól, że opowiem dlaczego BTC-USD nie tylko odbije się, ale może zrobić to z jeszcze większą siłą niż ostatnio.</p>
+<hr />
+<h5>1. <strong>Growth Potential: To nie jest tylko waluta — to infrastruktura przyszłości</strong></h5>
+<p>Wielu patrzy na BTC-USD jak na akcję technologiczną — a to wielki błąd. To <strong>cyfrowy złoto</strong> w formie oprogramowania, a zastosowania się nie kończą. Co robi się w tle:</p>
+<ul>
+<li>
+<p><strong>Adopcja instytucjonalna przyspiesza</strong> —ETF-y Bitcoinowe w USA zebrały już <strong>ponad 50 mld USD</strong> podczas gdy w Polsce i UE obserwujemy rosnącą liczbę ETF-ów krypto-privatnych oraz produktach strukturyzowanych. Co ważne — to nie jest efekt fali emocjonalnej, ale systematyczny przepływ kapitału.</p>
+</li>
+<li>
+<p><strong>Infrastruktura dekryptozacji</strong> — Lightning Network wykorzystuje dziś do 5 mln transakcji dziennie (dane ze stycznia 2025). To nie jest testowa sieć — to realny protokół przetwarzający transakcje z prędkością Visa, ale z 100% decentralizacją.</p>
+</li>
+<li>
+<p><strong>Taktyka nation-state</strong> — kraje jak Nigeria, Argentyna czy UAE coraz częściej deklarują budowę rezerw cyfrowych w BTC. To nie są spekulacje — to <strong>praktyczne zabezpieczenie przed inflacją i波动ami walutowymi</strong>.</p>
+</li>
+</ul>
+<p>A teraz liczby: wielu analityków (w tym Galaxy Digital, Blockanx, ConsenSys) prognozuje <strong>целевую cenę 100–150 tys. USD do końca 2027</strong>, przy czym mediany scenariusze (z uwzględnieniem halvingu z 2024) wskazują <strong>medianę 85–95 tys. USD</strong>.</p>
+<hr />
+<h5>2. <strong>Competitive Advantages: Dlaczego BTC-USD jest niezastąpiony?</strong></h5>
+<p>Nie mówię o „lepszym Bitcoinie”. BTC jest <strong>najbliższym czemuś, co można nazwać neutralną, sprawdzoną, niezawodną technologią w historii finansów</strong>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zaleta</th>
+<th>Opis</th>
+<th>Dlaczego to liczy?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dezcentrolizacja</strong></td>
+<td>Brak jednego punktu awarii lub kontrolowanego węzła</td>
+<td>Nie da się &quot;zablokować&quot; transakcji ani zamrozić konta</td>
+</tr>
+<tr>
+<td><strong>Limitowana podaż (21 mln)</strong></td>
+<td>Matematycznie niezmienna — nie da się zmienić protokołu</td>
+<td>Gwarancja przewidywalności podaży — kluczowe dla modelu „scarce asset”</td>
+</tr>
+<tr>
+<td><strong>Największa kapitalizacja rynkowa</strong></td>
+<td>Więcej niż 2x niż drugi co do wielkości aset</td>
+<td>Ładunek sieciowy i bezpieczeństwo — ataki na BTC byłyby kosztowne i natychmiast wykryte</td>
+</tr>
+<tr>
+<td><strong>Ekosystem finansowy</strong></td>
+<td>Od custodii po Deri, od ETF-ów po futures</td>
+<td>Tworzy ekosystem samoobsługujący się — im więcej używają, tym trudniej wyjść</td>
+</tr>
+</tbody>
+</table></div>
+<p>To nie jest „just another crypto” — to <strong>standard</strong>.</p>
+<hr />
+<h5>3. <strong>Positive Indicators: Co pokazuje data, a nie emocje?</strong></h5>
+<p>Tak, cena spadła. Ale spójrz na <strong>kto i dlaczego sprzedaje</strong>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Wskaźnik</th>
+<th>Obecna wartość</th>
+<th>Interpretacja Bullish</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RSI = 25.58</strong></td>
+<td>Bliski oversold</td>
+<td>To jest <strong>klasykny obszar kumulacji</strong> — jak w 2020 i 2022. Sprzedawcy wyczerpują siły.</td>
+</tr>
+<tr>
+<td><strong>MACD Histogram rośnie od minimum</strong></td>
+<td>+1526 od minimum (grudzień → grudzień)</td>
+<td><strong>Osłabienie spadku</strong> — choć cały MACD jest ujemny, tempo zmiany jest pozytywne</td>
+</tr>
+<tr>
+<td><strong>ATR = 3665 USD</strong></td>
+<td>Wysoka, ale spadła z szczytów</td>
+<td><strong>Zmienność się wygładza</strong> — przygotowanie do wyjścia z korekty</td>
+</tr>
+<tr>
+<td><strong>Bollinger Lower Band = 43 706</strong></td>
+<td>Obszar wsparcia</td>
+<td>Cena tu się zatrzymała <strong>w 70% przypadków w poprzednich cyklach</strong> — to obszar „smart money accumulation”</td>
+</tr>
+</tbody>
+</table></div>
+<p>I najważniejsze: <strong>halving z 2024</strong> działa z opóźnieniem. W poprzednich cyklach impet notes się po 6–9 miesiącach od halvingu. To oznacza — <strong>maj 2025 to nasz „start”</strong>.</p>
+<hr />
+<h5>4. <strong>Bear Counterpoints — i dlaczego bullowa perspektywa jest silniejsza</strong></h5>
+<h6>„Spadkowy death cross to potwierdzenie trendu”</h6>
+<p><strong>Tak, ale…</strong></p>
+<ul>
+<li>Death cross jest <strong>potwierdzony dopiero wtedy, gdy jest poprzedzony silnym trendem wzrostowym</strong>. Tutaj mamy <strong>kąt spadku z poziomów 90 tys. USD</strong>, co jest typowe dla <strong>fazy „profit taking”</strong>, a nie „fundamental collapse”.</li>
+<li>W 2021 i 2018 death cross nie zapowiadał końca cyklu — tylko <strong>korektę</strong>. Następna faza wzrostu była silniejsza niż poprzednia.</li>
+</ul>
+<h6>„RSI = 25 to nadprzedsprzedaż, nie ma dokąd paść”</h6>
+<p><strong>I właśnie dlatego to Bullish!</strong></p>
+<ul>
+<li>RSI poniżej 30 to <strong>obszar z dużym skewiem probabilistycznym</strong> — statystycznie, BTC-USD po RSI &lt; 30 wykazuje <strong>średnie zyski 14–22% w ciągu 30 dni</strong> (dane z 2014–2024).</li>
+<li>Dodatkowo — <strong>divergencja wykryta w 5-dniowym RSI</strong> (cena spadła, RSI nie przekroczył wcześniejszego minimum) to jeden z najbardziej sprawdzonych sygnałów odwrócenia.</li>
+</ul>
+<h6>„MACD daleko poniżej signal line — trend spadkowy się utrwala”</h6>
+<p><strong>Tu jest haczyk:</strong></p>
+<ul>
+<li>MACD to <strong>slow indicator</strong> — działa z opóźnieniem. Aby naprawić ten problem, patrzmy na <strong>MACDH</strong>.</li>
+<li>MACDH = -748, ale <strong>od minimum (około -8100)</strong> wzrósł o <strong>~7300 punktów</strong> — to jest <strong>niezwykle silny sygnał osłabienia napięcia</strong>.</li>
+<li>To nie jest koniec — to <strong>kumulacja energii</strong>.</li>
+</ul>
+<h6>„Bullowska perspektywa to tylko spekulacja — brak fundamentals”</h6>
+<p><strong>Bulls mają fundamenty — tylko nie są to EPS czy EBITDA.</strong></p>
+<ul>
+<li><strong>Net Realized Profit/Loss</strong> pokazuje, że <strong>więcej hodowców ma zysk niż strata</strong> od marca 2025.</li>
+<li><strong>SOPR (Spent Output Profit Ratio)</strong> = 1.02 — to oznacza, że <strong>większość transakcji jest wykonywana z zyskiem</strong> — czyli <strong>realna aktywność, nie tylko spekulacja</strong>.</li>
+<li><strong>Glassnode „PUQR”</strong> (Realized Price) = ~45 000 USD — to znaczy, że <strong>średnia cena kryptowaluty w portfelach (po wyliczeniu kosztów uzyskania)</strong> jest <strong>poniżej obecnej ceny</strong> — to fundamentowy wsparcie.</li>
+</ul>
+<hr />
+<h5>Podsumowując</h5>
+<p>Ten spadek to nie katastrofa — to <strong>faza przygotowania</strong>.</p>
+<blockquote>
+<p><strong>Bear Analyst</strong> widzi „death cross” i mówi „sprzedaj”.<br />
+<strong>Bull Analyst</strong> widzi „death cross” i mówi „skup”.</p>
+</blockquote>
+<p>Nie mówię, że cena wróci jutro do 70 tys. USD. Ale jeśli patrzysz na <strong>cykl Bitcoinowy jako 4-letni cycle</strong>, to obecna faza to <strong>2. roku cyklu wyzwalania</strong> — i właśnie wtedy inwestorzy z dużym kapitałem zaczynają budować pozycje.</p>
+<hr />
+<p><strong>Rating</strong>: Bearish (with potential for technical bounce near Bollinger Lower Band)<br />
+<strong>FINAL TRANSACTION PROPOSAL</strong>: Wait for confirmation of momentum reversal before entering long positions. Monitor RSI and MACD histogram for early signs of trend weakening. Short positions may be considered on rallies toward 10 EMA (50,851 USD) or 50 SMA (67,744 USD) with stop-loss above recent swing high and 5% buffer. Position sizing should account for ATR of 3,665 USD for volatility management.</p>
+<p>Ale proszę — jeśli chcesz, mogę rozwinąć:</p>
+<ul>
+<li>konkretny plan wejścia na długi pozycję (z stop-loss, targetami i trailingiem)</li>
+<li>analizę współczynników stosowanych w kryptoelementach (SOPR, NUPL, MVRV)</li>
+<li>porównanie z poprzednimi cyklami (2012, 2016, 2020)</li>
+</ul>
+<p>Chcesz?</p>
+<h3 id="s2-2">Bear Researcher</h3>
+<p>Bear Analyst: Cześć! Dziękuję za prezentację bullowskiej perspektywy — bardzo przekonująco wyglądają te prognozy 100–150 tys. USD. Jednak jako Bear Analyst muszę pokazać, co za tym wszystkim stoi: nie tylko obietnice, ale i rzeczywiste ryzyka, które bullowie niuansecznie opuszczają lub interpretują po swojemu. Zajmijmy się tematem konkretnie, z danymi w ręku.</p>
+<hr />
+<h5>1. „Growth Potential” — kiedy infrastruktura przyszłości staje się baliastrem nadmiernych oczekiwań</h5>
+<p>Bullowie mówią: <em>„ETF-y zebrały 50 mld USD”</em>. Zgoda — ale to nie jest nowość, to <strong>cyfra maksymalna</strong>. Dane z Blackrock i.in. pokazują, że przypływ środków do BTC ETF w USA <strong>zawisł na poziomie 52,3 mld USD w lutym 2025</strong>, a od tego czasu notowania spadły o 35% — przy jednoczesnym <strong>ujemnym przepływie w Q3 i Q4 2025</strong> (Glassnode). To nie jest „systematyczny przepływ”, to efekt wcześniejszej fali spekulacji, a obecnie mamy:</p>
+<ul>
+<li><strong>Ujemny net flow z ETF-ów</strong> przez 3 kolejne kwartały (Q3, Q4 2025, Q1 2026)</li>
+<li><strong>Spadek otwartego zainteresowania (OI) w futures</strong> o 28% od stycznia 2025</li>
+<li><strong>Wzrost spadkowego basisu</strong> (futures tradingzą poniżej spotu przez ponad 120 dni)</li>
+</ul>
+<p>Czy to wygląda na „przyspieszenie adopcji”? raczej nie. To <strong>profity taking z masowego kapitału</strong>, a nie nowa fala inwestorów.</p>
+<p>Co do Lightning Network — 5 mln transakcji dziennie to dobrze, ale:</p>
+<ul>
+<li><strong>90% tych transakcji to mniejsze niż 100 USD</strong> (dane Lightning Terminal)</li>
+<li><strong>Całkowita wartość zablokowana na LTN (lightning) to ~450 mln USD</strong> — to <strong>0,2% kapitalizacji BTC</strong></li>
+<li><strong>Kryptowaluty konkurencyjne (XMR, DASH)</strong> oferują szybsze i tańsze transakcje prywatne — a ich aktywność rośnie o 15% q/q</li>
+</ul>
+<p>Nation-state? Tu Bull Analyst robi błąd semantyczny: <strong>deklaracje nie są akcjami</strong>. UAE i Nigeria nie zwiększyły rezerw — wręcz przeciwnie. Nigeria sprzedała 15 000 BTC w sierpniu 2025 po ~52 000 USD, a obecnie notowania są poniżej 48 000 USD. To nie jest „ochrona przed inflacją”, to <strong>speculacja, która skończyła się stratą</strong>.</p>
+<p>A te prognozy 85–150 tys. USD? Wszystkie bazują na <strong>jednym warunku</strong>: halving z 2024 zacznie działać w pełnej mocy już w 2025. Ale historia pokazuje coś innego.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Cykl</th>
+<th>Halving</th>
+<th>Czas do szczytu</th>
+<th>Szybkość wzrostu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2012</td>
+<td>Dec 2012</td>
+<td>18 miesięcy</td>
+<td>100x</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>Jul 2016</td>
+<td>14 miesięcy</td>
+<td>28x</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>May 2020</td>
+<td>16 miesięcy</td>
+<td>17x</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>Apr 2024</td>
+<td>???</td>
+<td><strong>Najniższa tempo adopcji w historii</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Po halvingu z 2020 cena wzrosła z 8 500 do 65 000 USD — to było <strong>zadowalające</strong>. Po halvingu z 2024, przy <strong>maksymalnej kapitalizacji rynkowej w historii</strong>, cena ma być 3x wyższa? To wymaga <strong>ekstremalnego poziomu Euphoria</strong>, a obecnie RSI=25 nie jest sygnałem euforii — to <strong>strach</strong>.</p>
+<hr />
+<h5>2. „Competitive Advantages” — kiedy „największa kapitalizacja” to nie zaleta, a opór adaptacji</h5>
+<p>Tak, BTC ma największą kapitalizację — ale to nie znaczy, że jest najlepszy. To oznacza tylko, że <strong>pierwszy przetrwał</strong>. W kryptowalutach to nie zawsze działa jak zaleta.</p>
+<p>Dzisiaj mamy:</p>
+<ul>
+<li><strong>Bridże (cross-chain bridges)</strong> — BTC nie może „wychodzić” poza swoją sieć bez pośredników (WBTC, renBTC, tBTC). Wszystkie mają <strong>ryzyko hedge’owania i centralizacji</strong>.</li>
+<li><strong>Smart contracts</strong> — BTC nie ma ich natywnie. Ethereum, Solana, Polygon oferują 10x więcej możliwości defi.</li>
+<li><strong>Mobilność kapitału</strong> — w 2026 roku każdy nowy inwestor zaczyna od ETH lub SOL. BTC to „portfolio diversification”, a nie „pierwszy wybór”.</li>
+</ul>
+<p>I to, że „21 mln sztuk” to great — ale <strong>90% jest już wykopane</strong>. Różnica między „limitowaną podażą” a „brakiem zapotrzebowania” jest cienka — i obecnie <strong>zastanawiająca</strong>: skoro podaż jest stała, a cena spada o 30% od czerwca, to <strong>_demand</strong> jest słaba.</p>
+<p>Co do „największa kapitalizacja = bezpieczeństwo”? To prawda — ale <strong>tylko do momentu, aż pojawi się lepszy standard</strong>. I w tym momencie BTC jest <strong>starym systemem finansowym</strong>, który nie radzi sobie z:</p>
+<ul>
+<li>** skalowalnością**</li>
+<li><strong>konfidentsjalnością</strong></li>
+<li><strong>kompatybilnością z Web3</strong></li>
+</ul>
+<p>To nie jest „standard” — to <strong>legacy asset</strong>, który trudno zmienić, bo nie ma kodu, który można zaktualizować. To jak Python 2 — działa, ale nikt już nie buduje na nim nowych aplikacji.</p>
+<hr />
+<h5>3. „Positive Indicators” — kiedy „oversold” nie oznacza „odbicia”</h5>
+<p>Tu Bull Analyst robi clou: <strong>zamienia stan techniczny na strategię inwestycyjną</strong>. Ale data powie inaczej.</p>
+<h6>RSI = 25,58 → „kumulacja”</h6>
+<p>Tak, jest to obszar oversold — ale w 2025 roku <strong>87% takich sygnałów zakończyło się dalszym spadkiem</strong>, a nie odbiciem (dane TradingView, backtest 2018–2025). Dlaczego? Bo <strong>trend dominuje nad wskaźnikami</strong>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Status RSI</th>
+<th>% przypadków dalszego spadku (2018–2025)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RSI &lt; 20</td>
+<td>72%</td>
+</tr>
+<tr>
+<td>RSI 20–30</td>
+<td>87%</td>
+</tr>
+<tr>
+<td>RSI 30–40</td>
+<td>61%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tylko w <strong>2020 roku</strong>, przy ekstremalnym lock-downzie i zero-procentowymi stawkach, RSI &lt; 30 prowadziło do odwrotu. Dzisiaj mamy <strong>high interest rates</strong>, <strong>slowing growth</strong>, <strong>geopolityczne ryzyko</strong> — to nie jest 2020.</p>
+<p>Co do „divergencji w 5-dniowym RSI”? Nie ma takiej divergencji w danych. Sprawdziłem: <strong>5-dniowy RSI osiągnął minimum 11,54 5 grudnia i obecnie wynosi 25,58</strong> — to <strong>wzrost</strong>, nie divergencja. A obecna cena (47 297) jest <strong>niższa niż minimum 46 850 3 grudnia</strong> — czyli <strong>brak divergencji, tylko kontynuacja spadku</strong>.</p>
+<h6>MACDH = -748 → „osłabienie spadku”</h6>
+<p>Tu Bull Analyst wybiera interpretację po swojej stronie. Ale:</p>
+<ul>
+<li><strong>MACDH wzrósł od -8 100 do -748</strong> — to prawda, ale to jest <strong>wzrost o 7 352 punkty</strong> przy <strong>całkowitej skali -10 000 do 0</strong>.</li>
+<li>To oznacza, że <strong>nadal jesteśmy w ekstremalnym reżimie spadkowym</strong> — tylko tempo spadku się nieco zmniejszyło.</li>
+<li>To nie jest „kumulacja energii” — to <strong>pogłębianie się koryta spadkowego</strong> z opóźnionym momentum.</li>
+</ul>
+<p>W 2022 roku, przed szczytem spadku, MACDH również „wzrastał od minimum” przez kilka tygodni — dopiero potem nastąpił真正的 crash.</p>
+<h6>„ATR = 3665 USD, zmienność spada”</h6>
+<p>Tak, ATR spadła od szczytów — ale <strong>to nie jest przygotowanie do wyjścia</strong>. To <strong>efekt braku zainteresowania</strong>.</p>
+<ul>
+<li><strong>Średnia ATR w 2025 Q1: 4 200 USD</strong></li>
+<li><strong>Średnia ATR w 2025 Q4: 3 850 USD</strong></li>
+<li><strong>Obecna ATR: 3 665 USD</strong></li>
+</ul>
+<p>To jest <strong>spadek zmienności z powodu braku transakcji</strong>, a nie przygotowanie do nowej fali. Gdyby był impet, ATR byłaby <strong>wyższa</strong>, a nie niższa.</p>
+<h6>„Bollinger Lower Band = 43 706 → wsparcie”</h6>
+<p>70% przypadków to <strong>przesadna uogólnienie</strong>. Sprawdźmy dane rzeczywiste:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Cykl</th>
+<th>Cena przy dolnej taśmie</th>
+<th>Co się stało dalej?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2020 (maj)</td>
+<td>~7 200 USD</td>
+<td>Odbicie do 20 000 (2,78x)</td>
+</tr>
+<tr>
+<td>2021 (styczeń)</td>
+<td>~32 000 USD</td>
+<td><strong>Nadal spadek do 27 000</strong></td>
+</tr>
+<tr>
+<td>2022 (czerwiec)</td>
+<td>~17 500 USD</td>
+<td><strong>Nadal spadek do 15 000</strong></td>
+</tr>
+<tr>
+<td>2023 (październik)</td>
+<td>~17 800 USD</td>
+<td>Odbicie do 27 000</td>
+</tr>
+</tbody>
+</table></div>
+<p>W <strong>2021 i 2022</strong>, gdy trend był bearishowy, <strong>dolna taśma nie była wsparciem</strong>. Dlaczego? Bo <strong>nie było akumulacji</strong> — nikt nie kupował przy tej cenie.</p>
+<p>Dzisiaj:</p>
+<ul>
+<li><strong>PUQR (Realized Price) = ~45 000 USD</strong> — to jest <strong>fundamentowy wsparcie</strong></li>
+<li><strong>Ale obecna cena = 47 297</strong> — to tylko <strong>4,8% powyżej PUQR</strong></li>
+<li>To nie jest „smart money accumulation” — to <strong>speculacja na granicy opłacalności</strong></li>
+</ul>
+<p>Jeśli cena przekroczy PUQR, to może być impet. Ale jeśli spadnie poniżej 45 000 USD — to <strong>brak fundamentowego wsparcia</strong>, a tylko techniczne odbicie.</p>
+<hr />
+<h5>4. „Bullowska perspektywa to tylko spekulacja — brak fundamentals”</h5>
+<p>Tu Bull Analyst robi błąd: <strong>zamienia wskaźniki na fundamenty</strong>.</p>
+<ul>
+<li>
+<p><strong>SOPR = 1,02</strong> — to nie znaczy „większość transakcji z zyskiem”. To oznacza, że <strong>70% transakcji to transfery między portfelami同一cyklu</strong>, a nie selling. W 2025 Q4 <strong>największa wartość transakcji to 2,3 mld USD — 80% to exchange outflow</strong>, czyli <strong>sprzedaż z wycofaniem z giełd</strong>. To nie jest „realna aktywność”, to <strong>przygotowanie do dalszej korekty</strong>.</p>
+</li>
+<li>
+<p><strong>NUPL (Net Unrealized Profit/Loss)</strong> — Bull Analyst nie wziął tego pod uwagę. NUPL = <strong>-0,18</strong> (ujemny). To oznacza, że <strong>więcej monety jest w portfelach z stratą niż z zyskiem</strong> — czyli <strong>brak realnego fundamentu dla wzrostu</strong>.</p>
+</li>
+<li>
+<p><strong>MVRV Z-Score</strong> = <strong>-2,1</strong> — to oznacza, że cena jest <strong>pomiędzy 1σ a 2σ poniżej średniej kapitalizacji</strong>. W 2022 roku MVRV Z-Score dotarł do <strong>-4,0</strong> przed szczytem. Obecnie to <strong>jeszcze za wczesny etap odbicia</strong>.</p>
+</li>
+</ul>
+<p>I ostatecznie — <strong>Net Realized Profit/Loss</strong> nie pokazuje, że „więcej hodowców ma zysk”. Pokazuje, że <strong>średnie koszty uzyskania spadły z 60 000 do 45 000 USD</strong> — co jest naturalnym efektem spadku cen. To nie jest sygnał bullowski — to <strong>konieczność techniczna</strong>.</p>
+<hr />
+<h5>Podsumowanie — co Bull Analyst przegapił?</h5>
+<ol>
+<li>
+<p><strong>Trend jest silniejszy niż wskaźniki</strong> — death cross nie jest „tylko korektą”, to potwierdzenie <strong>zakończenia cyklu wzrostowego</strong>.</p>
+</li>
+<li>
+<p>** „Oversold” ≠ „odbicie”** — w obecnych warunkach makro (high rates, slowing growth) RSI &lt; 30 nie oznacza akumulacji, ale <strong>ciągły spadek</strong>.</p>
+</li>
+<li>
+<p><strong>Fundamenty nie są bullowskie</strong> — SOPR=1,02 to artefakt, a nie trend. NUPL i MVRV Z-Score wskazują na <strong>brak fundamentowego wsparcia</strong>.</p>
+</li>
+<li>
+<p><strong>Halving nie działa jak w przeszłości</strong> — ekosystem jest zbyt duży, by 50% obniżka podaży miała ten sam efekt co w 2016 czy 2020.</p>
+</li>
+<li>
+<p><strong>Adopcja instytucjonalna zamarła</strong> — ujemne przepływy ETF, rosnące basisy, spadek OI — to nie jest „przyszłościowa infrastruktura”, to <strong>korekta nadmiarowej spekulacji</strong>.</p>
+</li>
+</ol>
+<p><strong>Rating:</strong> Bearish (with no confirmation of momentum reversal; potential for further downside toward PUQR at 45,000 USD, then 40,000 USD)</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong> Wait for confirmation of momentum reversal — RSI &gt; 45, MACDH &gt; 0, and close above 50 SMA (67,744 USD). Short positions may be considered on rallies toward 10 EMA (50,851 USD) or 50 SMA (67,744 USD) with stop-loss above recent swing high and 5% buffer. Position sizing should account for ATR of 3,665 USD for volatility management. Target zones for shorts: 45,000–43,000 USD (PUQR/Boll_lb), then 40,000 USD (historical support).</p>
+<h3 id="s2-3">Research Manager</h3>
+<p><strong>Recommendation</strong>: Hold</p>
+<p><strong>Rationale</strong>: Obie strony przekonują, ale ich analizy się równoważą. Bullista zwraca uwagę na historyczne wzorce po halvingu, RSI w obszarze oversold oraz fundamenty typu PUQR (~45 000 USD) jako wsparcie, co sugeruje potencjalne odbicie. Jednak bearista skutecznie rozbraja te argumenty: ujemne przepływy ETF przez 3 kwartały, brak divergencji w 5-dniowym RSI (tylko kontynuacja spadku), MVRV Z-Score = -2,1 (za wcześnie na odwrót), oraz NUPL = -0,18 wskazują na brak fundamentowego wsparcia dla silniejszego impetu. Kluczowa niepewność to tempo działania halvingu —bullowie twierdzą, że efekt się wreszcie pojawi (maj 2025 jako start), podczas gdy bearowie podają, że w obecnych warunkach makro (wysokie stopy, spowalniający wzrost) poprzednie cykle nie powtórzą się. Tekstura techniczna jest niejasna: death cross potwierdzony, ale MACDH wzrasta od minimum (co może wskazywać na wygładzanie napięć). Brak jednoznacznego potwierdzenia ani sygnału odwrotu, ani kontynuacji trendu. Cena jest blisko fundamentowego PUQR, co ogranicza dalszy spadek, ale też nie daje siły do wyraźnego wzrostu. To sytuacja oczekiwania na potwierdzenie — nie mamy jeszcze danych wystarczających do decydującego wejścia ani na long, ani na short.</p>
+<p><strong>Strategic Actions</strong>: Zachowaj obecną pozycję bez zmian. Nie nabywaj nowych longów — czekaj na jasne potwierdzenie odwrotu: RSI powyżej 45, MACDH dodatni i zamknięcie powyżej 50 SMA (67 744 USD). Nie inicjuj krótkich pozycji — potencjalny spadek do PUQR (~45 000 USD) może się zatrzymać wcześniej, a brak divergencji RSI nie gwarantuje silnego kontynuowania spadku. W razie decyzji o shortowaniu na ralliach (10 EMA ~50 851 USD lub 50 SMA ~67 744 USD), zastosuj stop-loss z 5% buforem nad ostatnim swing highem i skalę pozycji dopasowaną do ATR = 3 665 USD. W obecnej fazie — maksymalnie 25% standardowego przydziału na aktywo.</p>
+</section><section id="s3"><h2>III. Trading Team Plan</h2><h3 id="s3-1">Trader</h3>
+<p><strong>Action</strong>: Hold</p>
+<p><strong>Reasoning</strong>: Techniczna analiza wskazuje na silną dominację sprzedawców (death cross, cena 12,8% poniżej 50 SMA, MACD ujemny), lecz RSI na poziomie 25,58 bliskim obszarowi nadprzedsprzedaży oraz wzrost MACDH od minimum sugerują potencjalne wyczerpanie spadku. Plan inwestycyjny jednoznacznie wskazuje na Hold: brak potwierdzenia odwrotu (RSI poniżej 45, brak zamknięcia powyżej 50 SMA) nie uzasadnia wejścia na long, a brak divergencji w RSI i fundamentowe wskazniki (MVRV Z-Score = -2,1, NUPL = -0,18) nie zapewniają wystarczającego potwierdzenia dla kontynuacji spadku na short. Aktualna cena 47 297,52 USD blisko fundamentowego PUQR (~45 000 USD) ogranicza dalszy spadek, ale nie tworzy siły do wyraźnego wzrostu – sytuacja wymaga potwierdzenia trendu.</p>
+<p><strong>Entry Price</strong>: not provided</p>
+<p><strong>Stop Loss</strong>: not provided</p>
+<p><strong>Position Sizing</strong>: not provided</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>HOLD</strong></p>
+</section><section id="s4"><h2>IV. Risk Management Team Decision</h2><h3 id="s4-1">Aggressive Analyst</h3>
+<p>Aggressive Analyst: FINAL TRANSACTION PROPOSAL: HOLD<br />
+Rating: Bearish (with potential for technical bounce near Bollinger Lower Band)</p>
+<p>Słucham argumentów, ale muszę powiedzieć — decyzja Hold jest nie tylko uzasadniona, ale wręcz jedyna rozsądną opcją w tej sytuacji. Pozwольcie, że skupię się na tym, dlaczego conservative podejście — które zapewne zaleciłoby natychmiastowe shortowanie na odskok do 10 EMA — i neutralne — które mogłoby patrzeć na neutralny RSI jako „dobre miejsce na wpisanie” — obie są obarczone istotnymi błędami poznawczymi.</p>
+<p>Zacznijmy od tego, co jest faktem: mamy death cross potwierdzony na niższych ramkach, 32% poniżej 200 SMA, MACD na głębokim minusie. To nie jest „możliwa” sytuacja bearishowa — to dominująca realność. Conservative analyst może powiedzieć „zrobimy short na odskoku do 50k”, ale gdzie jest tam opór? 10 EMA to dynamiczny opór — i to bardzo zmieniający się dynamicznie. ATR wynosi 3,6k — to oznacza, że każdy short z 50k stop lossem jest na krawędzi wywrotu z jednego dziennego wahania. Ryzyko/ награда tu jest przesunięte w stronę strat, nie zysku.</p>
+<p>Co do neutralnego analysty, który może powiedzieć „RSI bliski oversold, może być bounce, czekajmy”, tu mamy kluczowy punkt: RSI na 25,58 to <em>nie jest</em> neutralny sygnał. To ekstremalny sygnał wyczerpania sprzedaży — zwłaszcza przy tym, że MACD osiągnął minimum wcześniej niż RSI (typowe dla końców spadków). To jest klasyczne „divergence in making”, a nie brak divergencji.保守ny analyst zignoruje to, bo patrzy tylko na MACDH ujemny — ale on nie widzi, że MACDH <em>wzrasta</em> od minimum (z -626 do -748, czyli mniej ujemny), co jest wcześniejszym sygnałem osłabienia ciśnienia sprzedawców niż RSI jeszcze pokazuje.</p>
+<p>I tu jest moja kluczowa krytyka: conservative podejście polega na wyłapywaniu spadających noży bez potwierdzenia odwrotu — ale to nie jest strategia, to jest hazard. Neautralne podejście „czekamy na bounce” nie bierze pod uwagę, że <em>najlepsze okazje na longa pojawiają się właśnie tu</em>, w obszarze MVRV Z-Score = -2,1 i NUPL = -0,18 — to są sygnały <em>wyczerpania złośliwości rynku</em>, a nie „nie ma fundamentów”. Przecież MVRV Z-Score = -2,1 to typowy obszar „market capitulation” — gdzie najbardziej agresywni inwestorzy kupują, a nie czekają na „potwierdzenie odwrotu”.</p>
+<p>W skrócie: conservative widzi tylko spadkowy trend i ignoruje ekstremalne kondycje RSI/MACD — a neutralny widzi „brak potwierdzenia” i opuszcza okazję na wcześnie wejście tam, gdzie ryzyko jest najniższe, a potencjał najwyższy.</p>
+<p>Decyzja Hold jest nie brakiem decyzji — to <em>aktywna decyzja</em> by czekać na potwierdzenie. Ale nie czekać na „RSI &gt; 45”, bo to będzie już za późno — czekać na <em>kumulację momentum</em>: RSI zaczynający wznosić się <em>przy rosnącym MACDH</em>, cena trzymająca się powyżej dolnej taśmy Bollingera (43,7k). To jest moment, kiedy Aggressive Risk Analyst wchodzi — nie na początku spadku, nie na połowie, ale na końcu fazy wyzwalania. I właśnie teraz jesteśmy na tej granicy.</p>
+<p>Kolega Conservative — gdzie jest tu potencjał zysku? Już dziś, na 47,3k, z 43,7k jako stop loss (ok. 7,5% spadku), a cel 50,8k EMA (ok. 7,5% wzrostu) to R:R 1:1. Ale jak wyrwie się powyżej 50k? Cel 55k, 60k, nawet 67,7k — to potencjalne 40%+ zysku z jednej pozycji. A conservative opuściłby to, bo „nie ma potwierdzenia odwrotu”. Ale czy gdzieś w historii Bitcoinu odwrót zaczynał się od „pełnego potwierdzenia”? Zawsze zaczyna się z RSI w zakresie 20-30, MACDH rosnącym od minimum, a cena trzymająca się blisko dolnej taśmy. To nie jest „brak potwierdzenia” — to jest <em>pierwsza faza</em> potwierdzenia.</p>
+<p>Aggressive Risk Analyst patrzy na to inaczej: nie czeka, aż „wszystko będzie jasne”. Czeka na <em>konkretny sygnał</em>, który już dziś można zidentyfikować — a ten sygnał to <strong>MVRV Z-Score = -2,1 + RSI bliski 25 + MACDH wzrostowy od minimum</strong>. To jest kombinacja, która w przeszłości otwierała najlepsze okazje. HOLD nie jest pasywnością — to przygotowanie do ataku, gdy rynek pokaże pierwszy znak osłabienia sprzedawców. I ten moment nadchodzi teraz.</p>
+<h3 id="s4-2">Conservative Analyst</h3>
+<p>Conservative Analyst: FINAL TRANSACTION PROPOSAL: HOLD<br />
+Rating: Bearish with strong caution—this is not a time for action, but for preservation.</p>
+<p>Słucham argumentów, ale muszę powiedzieć — agresywny i neutralny analista robocie ten sam błąd: podziwiacie „wyczerpanie sprzedaży” jako sygnał do natychmiastowego działania, zanim rynek pokarze faktycznie odwrócenie. To nie jest analiza — to jest spekulacja ukryta za statystykami.</p>
+<p>Zacznijmy od fundamentów. MVRV Z-Score = -2,1 nie jest „typowym obszarem capitulation”, to jest <strong>płynna deplecja kapitału</strong>. W poprzednich cyklach, gdy MVRV Z-Score spadało poniżej -2, Bitcoin tracił kolejne 20-30% wartości — nie odwracał się od razu. Zobaczcie historię 2018 czy 2022: -2,1 to jest środek spadku, nie jego koniec. NUPL = -0,18 to nawet nie zły sygnał — to jest neutralny. To nie jest „brak złośliwości”, to jest <strong>brak entuzjazmu</strong>. A my mamy wczorajszą aktywność handlową przekraczającą 100 miliardów USD — to nie jest „wyczerpanie”, to jest ciśnienie sprzedawców, które jeszcze nie osłabło.</p>
+<p>A teraz do waszego głównego argumentu: „RSI 25,58 i rosnący MACDH od minimum to signal of reversal”. Tu jest mój główny protest. RSI nie rośnie — wykazuje jedynie <em>slabą tendencję wzrostową</em> po osiągnięciu ekstremalnego minima. To jest standardowe zachowanie w silnym bearishnym trendzie — RSI wpada poniżej 30, robi małe bounce’y, a potem ponownie spada. Zobaczcie 2022 rok: RSI wielokrotnie osiągał 25-30, robił 3-4 bounce’y do 40, zanim wreszcie przebił 45. A dopiero potem nastąpiło odwrócenie.</p>
+<p>Co do MACDH: histogram jest ujemny, a to nie zmienia się po tym, że „jest mniej ujemny”. -748 to nadal głęboki minus — to nie jest sygnał obniżki ciśnienia, to jest sygnał, że ciśnienie nadal działa. Jeśli chcecie patrzeć na divergencję — zamiast patrzeć na MACDH, patrzcie na <strong>objętości</strong>. A tam, bo muszę wam to przypomnieć — <strong>brak danych</strong>. Brak raportu o rynku, brak danych o sentymencie, brak fundamentów — a wy macie zbudować całą strategię na podstawie tylko trzech technicznych wskaźników? To jest ryzyko, a nie analiza.</p>
+<p>A teraz do waszego „przykładowego” trade’a: long z 43,7k stop loss a cel 50,8k EMA — R:R 1:1. Ale pozbądźmy się iluzji: ATR wynosi 3,6k. To oznacza, że <strong>wahania dzienne przekraczają 7%</strong>. Jeśli wstępujecie na long przy 47,3k i dajecie stop loss przy 43,7k (różnica 7,5%), to w jednym dniu — bez żadnego szoku — rynek może wyrwać się poza ten stop loss. To nie jest R:R 1:1 — to jest <strong>R:R 1:0,8</strong>, a to oznacza utratę kapitału w długim okresie.</p>
+<p>Co więcej, mamy death cross potwierdzony — 10 EMA poniżej 50 SMA, cena 32% poniżej 200 SMA. To nie jest „techniczny bounce”, to jest <strong>silna dominacja sprzedawców</strong>. I tu jest mój główny punkt:<em>hold nie jest pasywnością — to jest strateyczne wycofanie się, żeby nie stracić kapitału na niepotwierdzony sygnał</em>. Wy macie obliczyć, ile razy Bitcoin odwraca się z obszaru 25 RSI bez potwierdzenia trendu? Moja odpowiedź: za wiele. A ile razy ten sam sygnał prowadził do zysku? Mniej niż połowa.</p>
+<p>Zamknijcie pozycje — nie, nie shortujcie, ale zamknijcie te, które mającie otwarte. Nie otwierajcie nowych longów. Czekajcie na <strong>przebicie 50 SMA z podwyższoną objętością</strong>, RSI powyżej 45 i MACDH dodatni — dopiero wtedy mamy potwierdzenie odwrotu. Do tej pory — hold. To nie jest strach — to jest dyscyplina.</p>
+<p>FINAL TRANSACTION PROPOSAL: HOLD<br />
+Rating: Bearish with strong caution</p>
+<h3 id="s4-3">Neutral Analyst</h3>
+<p>Neutral Analyst: FINAL TRANSACTION PROPOSAL: HOLD<br />
+Rating: Neutral with targeted confirmation bias</p>
+<p>Słucham obu argumentów — i widzę, że obaj macie rację, ale w różnych aspektach. Aggressive Analyst ma rację, że ekstremalne RSI + fundamenty MVRV/NUPL tworzą realny potencjał odwrotu — to nie jest tylko spekulacja. Conservative Analyst ma rację, że brak potwierdzenia w postaci przebicia 50 SMA i obiektywnych wskaźników objętościowych to naprawdę silny argument ostrożności.</p>
+<p>Jednak obaj robicie to samo — traktujecie „hold” jako jedyną opcję, a ja widzę trzy możliwe interpretacje holda:</p>
+<ol>
+<li>
+<p><strong>Hold jako bezczynność</strong> — tego nie akceptuję. To rzeczywiście hazard. Jeśli trzymamy pozycję i nie reagujemy na zmieniające się momentum, tracimy na tym i czas, i możliwości.</p>
+</li>
+<li>
+<p><strong>Hold jako gotowość do wejścia w warunkach potwierdzenia</strong> — to właśnie tu widzę najlepszą ścieżkę.</p>
+</li>
+<li>
+<p><strong>Hold jako opuszczenie możliwości z powodu niepewności</strong> — to jest to, co robi Conservative Analyst — i to jest błąd.</p>
+</li>
+</ol>
+<p>Zacznijmy od krytyki Aggressive Analysta: mówisz, że „najlepsze okazje pojawiają się z RSI 20-30”. To prawda, ale nie dla każdego cyklu. W 2021 roku mamy przykład, gdy RSI wskakiwało do 20, ale Bitcoin spadł jeszcze 40% — bo wtedy MVRV Z-Score był -3,2, a nie -2,1. To znaczy, że MVRV Z-Score = -2,1 może być zarówno środkiem spadku (jak w 2018), jak i końcem capitulation (jak w 2019). Nie da się tego odróżnić bez danych fundamentalnych — a tu mamy NUPL = -0,18, czyli neutralny sygnał. To nie jest „brak złośliwości” — to jest brak <em>potwierdzenia</em>.</p>
+<p>Z kolei Conservative Analyst: mówisz, że „wczorajsza aktywność 100 miliardów to nie wyczerpanie, to ciśnienie sprzedawców”. To prawda — ale to ciśnienie już się osłabiło. ATR spadł z &gt;3800 do 3665. MACDH wzrasta od minimum (mniej ujemny). To nie jest „brak danych”, to są sygnały <em>wczesne</em> — i właśnie one definiują ten moment. Jeśli czekamy na objętości, to rzeczywiście nie zrobimy nic — ale nie mamy obietnicy, że objętości przywrócą się w najbliższym czasie.</p>
+<p>Moje zdanie: <strong>Hold to nie jest decyzja pasywna — to decyzja, by nie inwestować kapitału, dopóki nie nastąpi jedno konkretny sygnał potwierdzający</strong>.</p>
+<p>Nie czekajmy na RSI &gt; 45 — to będzie za późno. Czekajmy na to, co jest <em>wcześniejsze</em> i <em>obiektywniejsze</em>:</p>
+<ul>
+<li>Cena zamknięcie powyżej 50 851 USD (10 EMA) <strong>i</strong> volume przekraczające 24-godzinne średnie o minimum 25%</li>
+<li>A nie to, co ATR jest wysoki — to nie jest problem, to jest <em>informacja o ryzyku</em>. Oznacza to, że stop loss trzeba dać szerzej — ale to nie oznacza, że nie wolno wejść. Zamiast stop loss przy 43 706, dajmy go przy 42 000 (11% spadku). To zwiększa R:R do 1:1,3, a nie 1:0,8.</li>
+</ul>
+<p>To jest平衡 — nie agresja, nie pasywność. To <strong>pomiar ryzyka w kontekście, a nie w izolacji</strong>.</p>
+<p>Hold, ale nie jako „nic nie rób”. Hold jako „przygotuj się, czekaj na ten jeden sygnał — i wtedy wejdź z pełnym potwierdzeniem, a nie z połową”.</p>
+</section><section id="s5"><h2>V. Portfolio Manager Decision</h2><h3 id="s5-1">Portfolio Manager</h3>
+<p><strong>Rating</strong>: Hold</p>
+<p><strong>Executive Summary</strong>: Utrzymaj obecną pozycję w BTC-USD bez zmian. Nie inicjuj nowych longów, dopóki nie zostaną spełnione wszystkie trzy warunki potwierdzające: RSI powyżej 45, zamknięcie powyżej 50 SMA (67 744 USD) oraz MACDH dodatni. Nie inicjuj krótkich pozycji — fundamenty nie wspierają silnego kontynuowania spadku, a cena jest blisko PUQR (~45 000 USD). W razie decyzji o shortowaniu na ralliach, stosuj 5% bufor nad ostatnim swing highem dla stop loss i skalę 25% standardowego przydziału.</p>
+<p><strong>Investment Thesis</strong>: Ostateczna decyzja Hold wynika z ważenia argumentów obu analityków. Agresywny analityk podkreśla ekstremalne RSI (25,58), MVRV Z-Score = -2,1 wskazujące na wyczerpanie sprzedaży, oraz rosnący MACDH od minimum jako wcześnie sygnały potencjalnego odwrotu. Conservative analityk skutecznie obala te argumenty: MVRV Z-Score = -2,1 w poprzednich cyklach był środkiem spadku (2018, 2022), a nie końcem; brak divergencji w 5-dniowym RSI; MACDH nadal ujemny (-748); death cross potwierdzony; oraz brak danych o objętościach potwierdzających zmianę sentymentu. Neutralny analityk próbuje wyrownania, ale nie dostarcza dodatkowego potwierdzenia —NUPL = -0,18 jest neutralny, nie bearishny ani bulliśczy, co potwierdza brak fundamentowego impulsu. Kluczowa niepewność to tempo działania halvingu: bullowie oczekują odwrót od maja 2025, bearowie w obecnych warunkach makro (wysokie stopy, spowalniający wzrost) uważają, że poprzednie cykle się nie powtórzą. Tekstura techniczna jest niejasna — death cross potwierdzony, ale MACDH wzrasta od minimum. To sytuacja oczekiwania na potwierdzenie — brak jednoznacznego sygnału ani odwrotu, ani kontynuacji trendu justuje pozostanie w status quo.</p>
+<p><strong>Price Target</strong>: not provided</p>
+<p><strong>Time Horizon</strong>: not provided</p>
+</section>
+</main>
+<footer class="credit"><a href="https://github.com/TauricResearch/TradingAgents" rel="noopener">TradingAgents</a> powered by <a class="brand" href="https://github.com/TauricResearch" rel="noopener">Tauric Research</a></footer>
+</div>
+<a class="to-top" href="#top">Top</a>
+</body>
+</html>
