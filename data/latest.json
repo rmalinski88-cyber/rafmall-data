@@ -26804,6 +26804,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-10_mini",
+     "zmodyfikowano_utc": "2026-12-11T20:51:03+00:00",
+     "decyzja": "Sell",
+     "czas_min": 4.0,
+     "streszczenie": "**Rating**: Sell **Executive Summary**: BTC-USD pozostaje w wyraźnym trendzie spadkowym; rekomendacja to **SELL**: trimuj ekspozycję LONG stopniowo na odbiciach w stronę 50,064 USD (10-EMA), nie dokładaj w oversold i unikaj agresywnych wejść w długą. Dla traderów z instrumentami pochodnymi dopuszczalna jest tylko kontrolowana pozycja krótka (maks. 25–40% standardowej alokacji na ryzyko) otwierana po weryfikacji, że odbicie nie wybiega powyżej 50,064.89 USD, ze stop-loss na 54,990.22 USD (20-SMA). Cele dla krót: 42,126.78 USD (dolna wstęga Bollingera), a przy jej przełamaniu 38,000 USD; weryfikuj aktualną cenę i płynność przed wykonaniem, bo raport nie zawiera danych o opłatach. **Investment ",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-10_mini.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-08_mini",
      "zmodyfikowano_utc": "2026-12-09T20:22:53+00:00",
      "decyzja": "Hold",
@@ -26834,18 +26842,10 @@
      "czas_min": 13.2,
      "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję w BTC-USD na poziomie benchmarkowej alokacji (100%) bez dodawania ani redukcji. Stop-loss na $52,000 jako bezwzględna linia obrony. Monitoruj codziennie trzy kluczowe metryki: ETF napływy netto, histogram MACD i cenę na wolumenie. Jeśli w ciągu 3-5 dni dwa z trzech sygnałów potwierdzą zmianę trendu (histogram MACD powyżej +100, ETF napływy średnio +100M dziennie, cena powyżej $61,500 na wolumenie >$20B), rozważ zwiększenie do 110% Overweight; jeśli którykolwiek sygnał się odwróci (histogram MACD poniżej zera, ETF odpływy, cena poniżej $57,000 na wysokim wolumenie), zredukuj do 85% Underweight. **Investment Thesis**: Decyzja Hold",
      "raport_html": "/export/raporty/BTC-USD_2026-11-28_onchain.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-11-15_onchain",
-     "zmodyfikowano_utc": "2026-11-16T06:15:45+00:00",
-     "decyzja": "Hold",
-     "czas_min": 14.9,
-     "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję bez zmian. Rynek znajduje się w stanie ekstremalnego oversold (RSI 20,19, cena poniżej dolnego pasma Bollingera), ale brakuje strukturalnego potwierdzenia odwrócenia trendu. MACD histogram (-1.064,92) nadal się pogłębia, a napływy ETF (+348M/5d) są zbyt świeże i niestabilne, aby potwierdzić trwałą zmianę. Ustaw alerty na RSI > 30 oraz pozytywny MACD histogram przez 3 dni jako warunki wejścia; w międzyczasie przygotuj kapitał na potencjalne wejście przy głębszej korekcie do 55-58K USD, jeśli scenariusz niedźwiedzi się zmaterializuje. **Investment Thesis**: Debata analityków ujawnia fundamentalny konflikt między ekstremalnym overs",
-     "raport_html": "/export/raporty/BTC-USD_2026-11-15_onchain.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-11T07:06:52+00:00"
+   "czas_utc": "2026-12-11T20:51:03+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
