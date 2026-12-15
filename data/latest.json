@@ -26750,6 +26750,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-14_onchain",
+     "zmodyfikowano_utc": "2026-12-15T01:02:24+00:00",
+     "decyzja": "Underweight",
+     "czas_min": 12.6,
+     "streszczenie": "**Rating**: Underweight **Executive Summary**: **Rating**: Underweight Zmniejsz długą ekspozycję w BTC-USD do ok. 50% standardowej alokacji. Około połowę redukcji zrób teraz (ok. 47 586 USD), a resztę na odbiciach w strefie 49 000–50 000 USD. Nie otwieraj nowych długich pozycji. Jeśli dzienne zamknięcie wypadnie poniżej 45 000 USD przy rosnącym wolumenie, zejdź do ok. 25% alokacji. Krótką pozycję dopuszczam tylko po potwierdzeniu (dwa dzienne zamknięcia poniżej 10 EMA 48 866 USD przy wolumenie >20B USD), maksymalnie 0,5–1% portfela, ze stopem dobranym do ATR, a nie ciasnym. Horyzont to 2–6 tygodni. Dźwignię ogranicz do zera lub prawie zera przed 18 stycznia (OCC/GENIUS) i FOMC 21–22 stycznia",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-14_onchain.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-10_mini",
      "zmodyfikowano_utc": "2026-12-11T20:51:03+00:00",
      "decyzja": "Sell",
@@ -26780,18 +26788,10 @@
      "czas_min": 12.6,
      "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję BTC-USD bez zmian. Nie dodawaj ekspozycji ani nie redukuj. Przygotuj warunkowe wejście z 3-5% portfela przy potwierdzeniu napływów ETF >$75M dziennie przez 3+ dni lub przebiciu $62,500 z wolumenem. Stop-loss defensywny na $50,000 dla istniejącej pozycji. Kolejna pełna ocena za 5-7 dni roboczych. **Investment Thesis**: Debata trzech analityków ryzyka ujawniła fundamentalny pat między siłami byczymi i niedźwiedzimi, który po dokładnym zważeniu nie pozwala na jednoznaczne opowiedzenie się po jednej stronie. **Argumenty niedźwiedzia, które przeważają w krótkim terminie:** - Odpływy ETF na poziomie -$5.5B w listopadzie to masywny, be",
      "raport_html": "/export/raporty/BTC-USD_2026-11-29_onchain.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-11-28_onchain",
-     "zmodyfikowano_utc": "2026-11-29T19:45:55+00:00",
-     "decyzja": "Hold",
-     "czas_min": 13.2,
-     "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję w BTC-USD na poziomie benchmarkowej alokacji (100%) bez dodawania ani redukcji. Stop-loss na $52,000 jako bezwzględna linia obrony. Monitoruj codziennie trzy kluczowe metryki: ETF napływy netto, histogram MACD i cenę na wolumenie. Jeśli w ciągu 3-5 dni dwa z trzech sygnałów potwierdzą zmianę trendu (histogram MACD powyżej +100, ETF napływy średnio +100M dziennie, cena powyżej $61,500 na wolumenie >$20B), rozważ zwiększenie do 110% Overweight; jeśli którykolwiek sygnał się odwróci (histogram MACD poniżej zera, ETF odpływy, cena poniżej $57,000 na wysokim wolumenie), zredukuj do 85% Underweight. **Investment Thesis**: Decyzja Hold",
-     "raport_html": "/export/raporty/BTC-USD_2026-11-28_onchain.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-14T07:06:25+00:00"
+   "czas_utc": "2026-12-15T01:02:24+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
