@@ -26667,6 +26667,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-15_mini",
+     "zmodyfikowano_utc": "2026-12-16T16:03:33+00:00",
+     "decyzja": "Underweight",
+     "czas_min": 4.2,
+     "streszczenie": "**Rating**: Underweight **Executive Summary**: Sprzedaj 40–50% pozycji BTC-USD na obecnych poziomach (~44,234 USD) w celu zmniejszenia ekspozycji na dalsze spadki strukturalne; utrzymaj 5–6% alokacji jako hedging zabezpieczający przed możliwym rebound. Obserwuj przez 3–5 dni sygnały potwierdzenia (RSI powyżej 40, cena powyżej 10 EMA na wolumenie ponad 50 miliardów USD, MACD histogram dodatni) przed podjęciem decyzji o ponownym wejściu. **Investment Thesis**: Agresywny analityk słusznie wskazuje na kapitulacyjne wolumeny (137 miliardów USD 3 grudnia) i ekstremalne wyprzedanie (RSI 27,65), tradycyjnie poprzedzające lokalne odbicia. Jednak jego pewność, że dziś jest dno, ignoruje kluczową rzecz",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-15_mini.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-14_onchain",
      "zmodyfikowano_utc": "2026-12-15T01:02:24+00:00",
      "decyzja": "Underweight",
@@ -26697,18 +26705,10 @@
      "czas_min": 3.7,
      "streszczenie": "**Rating**: Sell **Executive Summary**: BTC-USD wykazuje strukturalną konfigurację niedźwiedzia potwierdzoną przez większość wskaźników technicznych: MACD histogram pogłębiający się (-1,120.38), wszystkie średnie kroczące znacznie powyżej bieżącej ceny, wolumen 84.4B USD potwierdzający masową sprzedaż, oraz ATR rosnący 41% w trzy dni. Rekomendacja: dla posiadaczy BTC-USD — sprzedaj 25-50% ekspozycji w przedziale 43,000-45,500 USD; dla traderów — otwórz pozycję short z wejściem 45,500 USD, stop-lossem 48,500 USD, skalowanymi celami na 42,000 i 40,000 USD. Pozycjonuj 5-7% portfolio w ramach tej strategii, biorąc pod uwagę ekstremalną zmienność. **Investment Thesis**: Analiza trzech stanowisk u",
      "raport_html": "/export/raporty/BTC-USD_2026-12-05_mini.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-11-29_onchain",
-     "zmodyfikowano_utc": "2026-11-30T08:31:07+00:00",
-     "decyzja": "Hold",
-     "czas_min": 12.6,
-     "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję BTC-USD bez zmian. Nie dodawaj ekspozycji ani nie redukuj. Przygotuj warunkowe wejście z 3-5% portfela przy potwierdzeniu napływów ETF >$75M dziennie przez 3+ dni lub przebiciu $62,500 z wolumenem. Stop-loss defensywny na $50,000 dla istniejącej pozycji. Kolejna pełna ocena za 5-7 dni roboczych. **Investment Thesis**: Debata trzech analityków ryzyka ujawniła fundamentalny pat między siłami byczymi i niedźwiedzimi, który po dokładnym zważeniu nie pozwala na jednoznaczne opowiedzenie się po jednej stronie. **Argumenty niedźwiedzia, które przeważają w krótkim terminie:** - Odpływy ETF na poziomie -$5.5B w listopadzie to masywny, be",
-     "raport_html": "/export/raporty/BTC-USD_2026-11-29_onchain.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-16T07:08:18+00:00"
+   "czas_utc": "2026-12-16T16:03:33+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
