@@ -27074,6 +27074,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-17_mini",
+     "zmodyfikowano_utc": "2026-12-18T11:25:00+00:00",
+     "decyzja": "Sell",
+     "czas_min": 4.3,
+     "streszczenie": "**Rating**: Sell **Executive Summary**: Redukuj ekspozycję na BTC-USD przy odbiciach w stronę 46 500–47 500: zrealizuj 30–40% pozycji, celując w wagę 55–65% standardowej alokacji (do 50–75% maksymalnie), i nie otwieraj nowych niechronionych longów. Spekulacyjną redukcję/short włącz tylko przy odrzuceniu oporu i powrocie pod 45 500, ze stopem 48 000 i małym rozmiarem — przy ATR ~3 099 USD nie graj pełnym ryzykiem. Dzienne zamknięcie powyżej 47 000 przy RSI >35 natychmiast wstrzymuje redukcję i unieważnia sell-thesis. **Investment Thesis**: Wszyscy trzej analitycy zgodnie opowiadają się za Sell, a spór toczy się wyłącznie o kalibrację redukcji — to ustalenieConsensus jest silne, bo nie opiera ",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-17_mini.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-15_mini",
      "zmodyfikowano_utc": "2026-12-16T16:03:33+00:00",
      "decyzja": "Underweight",
@@ -27104,18 +27112,10 @@
      "czas_min": 5.3,
      "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję w BTC-USD bez zmian. Nie inicjuj nowych longów, dopóki nie zostaną spełnione wszystkie trzy warunki potwierdzające: RSI powyżej 45, zamknięcie powyżej 50 SMA (67 744 USD) oraz MACDH dodatni. Nie inicjuj krótkich pozycji — fundamenty nie wspierają silnego kontynuowania spadku, a cena jest blisko PUQR (~45 000 USD). W razie decyzji o shortowaniu na ralliach, stosuj 5% bufor nad ostatnim swing highem dla stop loss i skalę 25% standardowego przydziału. **Investment Thesis**: Ostateczna decyzja Hold wynika z ważenia argumentów obu analityków. Agresywny analityk podkreśla ekstremalne RSI (25,58), MVRV Z-Score = -2,1 wskazujące na wycz",
      "raport_html": "/export/raporty/BTC-USD_2026-12-08_mini.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-12-05_mini",
-     "zmodyfikowano_utc": "2026-12-06T12:19:32+00:00",
-     "decyzja": "Sell",
-     "czas_min": 3.7,
-     "streszczenie": "**Rating**: Sell **Executive Summary**: BTC-USD wykazuje strukturalną konfigurację niedźwiedzia potwierdzoną przez większość wskaźników technicznych: MACD histogram pogłębiający się (-1,120.38), wszystkie średnie kroczące znacznie powyżej bieżącej ceny, wolumen 84.4B USD potwierdzający masową sprzedaż, oraz ATR rosnący 41% w trzy dni. Rekomendacja: dla posiadaczy BTC-USD — sprzedaj 25-50% ekspozycji w przedziale 43,000-45,500 USD; dla traderów — otwórz pozycję short z wejściem 45,500 USD, stop-lossem 48,500 USD, skalowanymi celami na 42,000 i 40,000 USD. Pozycjonuj 5-7% portfolio w ramach tej strategii, biorąc pod uwagę ekstremalną zmienność. **Investment Thesis**: Analiza trzech stanowisk u",
-     "raport_html": "/export/raporty/BTC-USD_2026-12-05_mini.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-18T07:12:05+00:00"
+   "czas_utc": "2026-12-18T11:25:00+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
