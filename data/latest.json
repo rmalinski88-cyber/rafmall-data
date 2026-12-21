@@ -27074,6 +27074,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-20_onchain",
+     "zmodyfikowano_utc": "2026-12-21T14:48:53+00:00",
+     "decyzja": "Underweight",
+     "czas_min": 20.2,
+     "streszczenie": "**Rating**: Underweight **Executive Summary**: **Underweight BTC-USD**: obniż ekspozycję do ~40–50% standardowej alokacji (przy standardzie 5% portfela: z 5% do ~2–2,5%), bez otwierania nowych longów, realizując redukcję w strefie odbicia 47 200–47 800 USD, a nie na dnie przy 46 406 USD — z twardym deadline'em: jeśli w 3–5 sesji strefa nie zostanie osiągnięta, dokończ redukcję przy pierwszym dziennym zamknięciu powyżej 46 800 USD. Dalsza redukcja do ~15–25% standardu przy dziennym zamknięciu poniżej 45 700 USD z wolumenem powyżej 25 mld USD; pełne wyjście dopiero po drugim kolejnym zamknięciu poniżej 45 700 USD z wolumenem >25–30 mld USD. Powrót wyłącznie warunkowo i w transzach: pierwsza po",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-20_onchain.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-17_mini",
      "zmodyfikowano_utc": "2026-12-18T11:25:00+00:00",
      "decyzja": "Sell",
@@ -27104,18 +27112,10 @@
      "czas_min": 4.0,
      "streszczenie": "**Rating**: Sell **Executive Summary**: BTC-USD pozostaje w wyraźnym trendzie spadkowym; rekomendacja to **SELL**: trimuj ekspozycję LONG stopniowo na odbiciach w stronę 50,064 USD (10-EMA), nie dokładaj w oversold i unikaj agresywnych wejść w długą. Dla traderów z instrumentami pochodnymi dopuszczalna jest tylko kontrolowana pozycja krótka (maks. 25–40% standardowej alokacji na ryzyko) otwierana po weryfikacji, że odbicie nie wybiega powyżej 50,064.89 USD, ze stop-loss na 54,990.22 USD (20-SMA). Cele dla krót: 42,126.78 USD (dolna wstęga Bollingera), a przy jej przełamaniu 38,000 USD; weryfikuj aktualną cenę i płynność przed wykonaniem, bo raport nie zawiera danych o opłatach. **Investment ",
      "raport_html": "/export/raporty/BTC-USD_2026-12-10_mini.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-12-08_mini",
-     "zmodyfikowano_utc": "2026-12-09T20:22:53+00:00",
-     "decyzja": "Hold",
-     "czas_min": 5.3,
-     "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj obecną pozycję w BTC-USD bez zmian. Nie inicjuj nowych longów, dopóki nie zostaną spełnione wszystkie trzy warunki potwierdzające: RSI powyżej 45, zamknięcie powyżej 50 SMA (67 744 USD) oraz MACDH dodatni. Nie inicjuj krótkich pozycji — fundamenty nie wspierają silnego kontynuowania spadku, a cena jest blisko PUQR (~45 000 USD). W razie decyzji o shortowaniu na ralliach, stosuj 5% bufor nad ostatnim swing highem dla stop loss i skalę 25% standardowego przydziału. **Investment Thesis**: Ostateczna decyzja Hold wynika z ważenia argumentów obu analityków. Agresywny analityk podkreśla ekstremalne RSI (25,58), MVRV Z-Score = -2,1 wskazujące na wycz",
-     "raport_html": "/export/raporty/BTC-USD_2026-12-08_mini.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-18T11:25:00+00:00"
+   "czas_utc": "2026-12-21T14:48:53+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
