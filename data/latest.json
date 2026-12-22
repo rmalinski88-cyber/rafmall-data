@@ -1,6 +1,6 @@
 {
  "wersja_api": "1",
- "wygenerowano_utc": "2026-12-22T07:01:10+00:00",
+ "wygenerowano_utc": "2026-12-22T13:52:55+00:00",
  "swieca_dnia_utc": "2026-12-21",
  "rezim": {
   "btc_close": 45047.52,
@@ -2790,19 +2790,19 @@
  ],
  "hyperliquid": {
   "status": "ok",
-  "czas_utc": "2026-12-22T07:05:21+00:00",
+  "czas_utc": "2026-12-22T13:56:41+00:00",
   "zrodlo": "Hyperliquid public API [Potwierdzone: dane z API]",
   "uwaga": "Swing Score obserwacyjny, wagi ustalone z gory 2026-10-25, NIEPOTWIERDZONY testem. Ranking leaderboardu ma survivorship.",
-  "leaderboard_liczba": 48330,
+  "leaderboard_liczba": 48400,
   "kandydaci": 60,
   "prog_score": 50,
   "min_pozycja_usd": 50000,
-  "portfele_nad_progiem": 8,
+  "portfele_nad_progiem": 7,
   "portfele_nad_progiem_z_pozycjami": 4,
   "bledy": {
    "swing_score": 0,
    "pozycje": 0,
-   "bez_fill_90d": 21,
+   "bez_fill_90d": 25,
    "przyklad": null
   },
   "uwaga_pozycje": null,
@@ -2810,10 +2810,10 @@
    {
     "adres": "0x5732202b4d905c4b53b608415702a7b004d51801",
     "nazwa": null,
-    "wartosc": 3390980.062164,
-    "pnl_30d": 4325794.264735,
-    "roi_30d": 2.1298066067,
-    "pnl_all": 3968026.702164,
+    "wartosc": 3170093.679822,
+    "pnl_30d": 4104907.882393,
+    "roi_30d": 2.0210531044,
+    "pnl_all": 3747140.319822,
     "obrot_30d": 25665872.16,
     "swing_score": 82.5,
     "odrzucony": false,
@@ -2843,49 +2843,14 @@
     "pozycje": []
    },
    {
-    "adres": "0x7f60e5f637b0fe036d86306449dc476531e02cc5",
-    "nazwa": null,
-    "wartosc": 1126974.976648,
-    "pnl_30d": 2603828.302198,
-    "roi_30d": 1.4687715534,
-    "pnl_all": 2463803.486648,
-    "obrot_30d": 26493717.91,
-    "swing_score": 80.0,
-    "odrzucony": false,
-    "flagi": [
-     "<15 zamknietych transakcji"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 25,
-     "powtarzalnosc": 5.0,
-     "timing_pf": 15,
-     "rzadkosc": 5
-    },
-    "transakcje_90d": 5,
-    "tx_30d": 42,
-    "trafnosc": 1.0,
-    "pnl_90d_usd": 2481205,
-    "profit_factor": 3,
-    "tokeny_z_zyskiem": 2,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x7f60e5f637b0fe036d86306449dc476531e02cc5",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x7f60e5f637b0fe036d86306449dc476531e02cc5",
-     "hypurrscan": "https://hypurrscan.io/address/0x7f60e5f637b0fe036d86306449dc476531e02cc5",
-     "hyperdash": "https://hyperdash.com/address/0x7f60e5f637b0fe036d86306449dc476531e02cc5"
-    },
-    "pozycje": []
-   },
-   {
     "adres": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
     "nazwa": null,
-    "wartosc": 7379242.732518,
-    "pnl_30d": 2754719.570183,
-    "roi_30d": 0.5956764565,
-    "pnl_all": 16656670.222518,
+    "wartosc": 7419525.467799,
+    "pnl_30d": 2795002.305464,
+    "roi_30d": 0.6043871351,
+    "pnl_all": 16696952.957799,
     "obrot_30d": 8896279.98,
-    "swing_score": 74.3,
+    "swing_score": 74.2,
     "odrzucony": false,
     "flagi": [
      "<15 zamknietych transakcji"
@@ -2898,7 +2863,7 @@
      "rzadkosc": 5
     },
     "transakcje_90d": 13,
-    "tx_30d": 51,
+    "tx_30d": 50,
     "trafnosc": 0.692,
     "pnl_90d_usd": 742303,
     "profit_factor": 4.41,
@@ -2914,169 +2879,169 @@
      {
       "coin": "ATOM",
       "kierunek": "SHORT",
-      "wartosc_usd": 176658.204804,
+      "wartosc_usd": 176300.83824,
       "wejscie": 1.5101,
-      "pnl_niezreal": 123164.937222,
+      "pnl_niezreal": 123522.303786,
       "dzwignia": 5
      },
      {
       "coin": "ARB",
       "kierunek": "SHORT",
-      "wartosc_usd": 312237.303777,
+      "wartosc_usd": 310098.479796,
       "wejscie": 0.14503,
-      "pnl_niezreal": 137321.607092,
+      "pnl_niezreal": 139460.431073,
       "dzwignia": 10
      },
      {
       "coin": "SUI",
       "kierunek": "SHORT",
-      "wartosc_usd": 528808.35306,
+      "wartosc_usd": 533199.407,
       "wejscie": 0.77705,
-      "pnl_niezreal": 221099.596912,
+      "pnl_niezreal": 216708.542972,
       "dzwignia": 10
      },
      {
       "coin": "XRP",
       "kierunek": "SHORT",
-      "wartosc_usd": 450557.5347,
+      "wartosc_usd": 451566.10875,
       "wejscie": 1.014113,
-      "pnl_niezreal": 169326.41018,
+      "pnl_niezreal": 168317.83613,
       "dzwignia": 20
      },
      {
       "coin": "APT",
       "kierunek": "SHORT",
-      "wartosc_usd": 127621.064448,
+      "wartosc_usd": 126865.015488,
       "wejscie": 0.7915,
-      "pnl_niezreal": 171595.724432,
+      "pnl_niezreal": 172351.773392,
       "dzwignia": 10
      },
      {
       "coin": "DOT",
       "kierunek": "SHORT",
-      "wartosc_usd": 640135.368353,
+      "wartosc_usd": 622670.749981,
       "wejscie": 1.09827,
-      "pnl_niezreal": 666468.529113,
+      "pnl_niezreal": 683933.147485,
       "dzwignia": 10
      },
      {
       "coin": "ADA",
       "kierunek": "SHORT",
-      "wartosc_usd": 1060648.5504,
+      "wartosc_usd": 1064584.55088,
       "wejscie": 0.217152,
-      "pnl_niezreal": 813722.89252,
+      "pnl_niezreal": 809786.89204,
       "dzwignia": 10
      },
      {
       "coin": "NEAR",
       "kierunek": "LONG",
-      "wartosc_usd": 598988.45058,
+      "wartosc_usd": 604851.30654,
       "wejscie": 2.03989,
-      "pnl_niezreal": 12734.391217,
+      "pnl_niezreal": 18597.247177,
       "dzwignia": 10
      },
      {
       "coin": "FIL",
       "kierunek": "SHORT",
-      "wartosc_usd": 483095.82789,
+      "wartosc_usd": 478134.93051,
       "wejscie": 0.43947,
-      "pnl_niezreal": 16951.108319,
+      "pnl_niezreal": 21912.005699,
       "dzwignia": 5
      },
      {
       "coin": "ONDO",
       "kierunek": "SHORT",
-      "wartosc_usd": 470361.78627,
+      "wartosc_usd": 468295.621522,
       "wejscie": 0.24281,
-      "pnl_niezreal": 280664.58861,
+      "pnl_niezreal": 282730.753358,
       "dzwignia": 9
      },
      {
       "coin": "STRK",
       "kierunek": "SHORT",
-      "wartosc_usd": 816462.383934,
+      "wartosc_usd": 785491.947528,
       "wejscie": 0.04402,
-      "pnl_niezreal": -67342.94772,
+      "pnl_niezreal": -36372.511314,
       "dzwignia": 5
      },
      {
       "coin": "ETHFI",
       "kierunek": "LONG",
-      "wartosc_usd": 536484.275652,
+      "wartosc_usd": 540061.248636,
       "wejscie": 0.46765,
-      "pnl_niezreal": -184543.294994,
+      "pnl_niezreal": -180966.32201,
       "dzwignia": 5
      },
      {
       "coin": "ENA",
       "kierunek": "LONG",
-      "wartosc_usd": 552599.15825,
+      "wartosc_usd": 546472.2392,
       "wejscie": 0.148816,
-      "pnl_niezreal": -147699.94932,
+      "pnl_niezreal": -153826.86837,
       "dzwignia": 10
      },
      {
       "coin": "GRASS",
       "kierunek": "LONG",
-      "wartosc_usd": 879262.477704,
+      "wartosc_usd": 885588.10704,
       "wejscie": 0.36361,
-      "pnl_niezreal": -185582.774803,
+      "pnl_niezreal": -179257.145467,
       "dzwignia": 3
      },
      {
       "coin": "ALGO",
       "kierunek": "SHORT",
-      "wartosc_usd": 585384.252475,
+      "wartosc_usd": 623962.5843,
       "wejscie": 0.098508,
-      "pnl_niezreal": 15452.078234,
+      "pnl_niezreal": -23126.253591,
       "dzwignia": 5
      },
      {
       "coin": "HYPE",
       "kierunek": "LONG",
-      "wartosc_usd": 1148910.54815,
+      "wartosc_usd": 1179583.4435,
       "wejscie": 60.8241,
-      "pnl_niezreal": 48815.26374,
+      "pnl_niezreal": 79488.15909,
       "dzwignia": 10
      },
      {
       "coin": "TRUMP",
       "kierunek": "SHORT",
-      "wartosc_usd": 1683567.731,
+      "wartosc_usd": 1697799.45822,
       "wejscie": 1.13237,
-      "pnl_niezreal": 1034082.905936,
+      "pnl_niezreal": 1019851.178716,
       "dzwignia": 8
      },
      {
       "coin": "SYRUP",
       "kierunek": "LONG",
-      "wartosc_usd": 294845.690754,
+      "wartosc_usd": 294658.92498,
       "wejscie": 0.08331,
-      "pnl_niezreal": -104117.035528,
+      "pnl_niezreal": -104303.801302,
       "dzwignia": 3
      },
      {
       "coin": "PUMP",
       "kierunek": "LONG",
-      "wartosc_usd": 1059568.317408,
+      "wartosc_usd": 1040720.62112,
       "wejscie": 0.003419,
-      "pnl_niezreal": -341605.733728,
+      "pnl_niezreal": -360453.430016,
       "dzwignia": 10
      },
      {
       "coin": "WLFI",
       "kierunek": "SHORT",
-      "wartosc_usd": 867415.863227,
+      "wartosc_usd": 873855.258871,
       "wejscie": 0.028871,
-      "pnl_niezreal": 3357918.939001,
+      "pnl_niezreal": 3351479.543357,
       "dzwignia": 5
      },
      {
       "coin": "LIT",
       "kierunek": "LONG",
-      "wartosc_usd": 1936296.84,
+      "wartosc_usd": 1919651.4812,
       "wejscie": 1.768841,
-      "pnl_niezreal": 434102.5113,
+      "pnl_niezreal": 417457.1525,
       "dzwignia": 5
      }
     ]
@@ -3084,10 +3049,10 @@
    {
     "adres": "0xcf90cfecf74e631feea816d02e757c0c8e895c0e",
     "nazwa": null,
-    "wartosc": 12955901.911212,
-    "pnl_30d": 7032893.973336,
-    "roi_30d": 1.1873855391,
-    "pnl_all": 13008358.564793,
+    "wartosc": 12702260.571108,
+    "pnl_30d": 6779252.633232,
+    "roi_30d": 1.1445624764,
+    "pnl_all": 12754717.221221,
     "obrot_30d": 86492580.0,
     "swing_score": 62.5,
     "odrzucony": false,
@@ -3118,9 +3083,9 @@
      {
       "coin": "BTC",
       "kierunek": "SHORT",
-      "wartosc_usd": 25581755.743324,
+      "wartosc_usd": 25815096.38312,
       "wejscie": 43770.0,
-      "pnl_niezreal": -536807.281404,
+      "pnl_niezreal": -770147.9212,
       "dzwignia": 15
      }
     ]
@@ -3128,17 +3093,17 @@
    {
     "adres": "0x4ba3979955f52158c0e4e3378b18985475182ce2",
     "nazwa": null,
-    "wartosc": 26604330.700381,
-    "pnl_30d": 4195497.810832,
-    "roi_30d": 0.1872251818,
-    "pnl_all": 21365045.711435,
+    "wartosc": 26783310.534365002,
+    "pnl_30d": 4374477.644816,
+    "roi_30d": 0.1952122034,
+    "pnl_all": 21250034.366281003,
     "obrot_30d": 55137242.89,
     "swing_score": 61.1,
     "odrzucony": false,
     "flagi": [],
     "skladowe": {
      "trafnosc": 26.7,
-     "wzrost_90d": 2.0,
+     "wzrost_90d": 1.9,
      "powtarzalnosc": 7.5,
      "timing_pf": 15,
      "rzadkosc": 10
@@ -3161,10 +3126,10 @@
    {
     "adres": "0x5d2822d7cf7f3aeefa3b92826645b5838b75caca",
     "nazwa": null,
-    "wartosc": 17749578.910296,
-    "pnl_30d": 3249580.110296,
-    "roi_30d": 0.2241089917,
-    "pnl_all": 3249580.110296,
+    "wartosc": 18372267.870523,
+    "pnl_30d": 3872269.070523,
+    "roi_30d": 0.2670530614,
+    "pnl_all": 3872269.070523,
     "obrot_30d": 81525160.97,
     "swing_score": 57.7,
     "odrzucony": false,
@@ -3195,9 +3160,9 @@
      {
       "coin": "BTC",
       "kierunek": "LONG",
-      "wartosc_usd": 66150018.449032,
+      "wartosc_usd": 66753397.19216,
       "wejscie": 42926.3,
-      "pnl_niezreal": 2636383.377882,
+      "pnl_niezreal": 3239762.12101,
       "dzwignia": 20
      }
     ]
@@ -3205,11 +3170,11 @@
    {
     "adres": "0x9a80d88c21be60e870d07d852390e92d09223cf2",
     "nazwa": null,
-    "wartosc": 26805078.80259,
-    "pnl_30d": 8674084.384553,
-    "roi_30d": 0.4784119494,
-    "pnl_all": 6494906.40259,
-    "obrot_30d": 10200663.74,
+    "wartosc": 26440320.494593,
+    "pnl_30d": 8309326.076556,
+    "roi_30d": 0.4582940067,
+    "pnl_all": 6130148.094593,
+    "obrot_30d": 10783120.92,
     "swing_score": 57.5,
     "odrzucony": false,
     "flagi": [
@@ -3240,11 +3205,11 @@
    {
     "adres": "0x484bc1608211d0604bf70bae72792a56884562f8",
     "nazwa": null,
-    "wartosc": 33921361.479882,
-    "pnl_30d": 3909053.7969620004,
-    "roi_30d": 0.0752281038,
-    "pnl_all": 16431186.949881999,
-    "obrot_30d": 29678565.85,
+    "wartosc": 34270838.002012,
+    "pnl_30d": 4258530.319092,
+    "roi_30d": 0.0819536331,
+    "pnl_all": 16780663.472012,
+    "obrot_30d": 29715134.23,
     "swing_score": 52.5,
     "odrzucony": false,
     "flagi": [
@@ -3274,17 +3239,17 @@
      {
       "coin": "BTC",
       "kierunek": "SHORT",
-      "wartosc_usd": 639776.57741,
+      "wartosc_usd": 645640.8359,
       "wejscie": 76875.0,
-      "pnl_niezreal": 460308.585379,
+      "pnl_niezreal": 454444.326889,
       "dzwignia": 5
      },
      {
       "coin": "FET",
       "kierunek": "LONG",
-      "wartosc_usd": 861.416662,
+      "wartosc_usd": 834.588784,
       "wejscie": 0.188442,
-      "pnl_niezreal": -1128.164458,
+      "pnl_niezreal": -1154.992336,
       "dzwignia": 5
      }
     ]
@@ -3292,19 +3257,19 @@
    {
     "adres": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
     "nazwa": null,
-    "wartosc": 13300073.408069,
-    "pnl_30d": 14745357.277236,
-    "roi_30d": 1.1611230199,
-    "pnl_all": 40786794.074558,
+    "wartosc": 12834861.400722,
+    "pnl_30d": 14265333.860492,
+    "roi_30d": 1.1233235805,
+    "pnl_all": 40306770.657814,
     "obrot_30d": 16567848.51,
-    "swing_score": 28.9,
+    "swing_score": 29.1,
     "odrzucony": false,
     "flagi": [
      "<15 zamknietych transakcji"
     ],
     "skladowe": {
      "trafnosc": 0,
-     "wzrost_90d": 6.4,
+     "wzrost_90d": 6.6,
      "powtarzalnosc": 2.5,
      "timing_pf": 15,
      "rzadkosc": 5
@@ -3326,10 +3291,10 @@
    {
     "adres": "0xbdfa4f4492dd7b7cf211209c4791af8d52bf5c50",
     "nazwa": null,
-    "wartosc": 60533592.611855,
-    "pnl_30d": 2712416.426402,
-    "roi_30d": 0.0354609091,
-    "pnl_all": 100014077.381855,
+    "wartosc": 61646203.671597,
+    "pnl_30d": 3825027.4861439997,
+    "roi_30d": 0.0500066844,
+    "pnl_all": 101126688.441597,
     "obrot_30d": 403.94,
     "swing_score": 25.0,
     "odrzucony": false,
@@ -3360,10 +3325,10 @@
    {
     "adres": "0x8f3c142fb2126d855ad1ef6c13376c7a687d33a6",
     "nazwa": null,
-    "wartosc": 16253084.754303,
-    "pnl_30d": 3769069.614597,
-    "roi_30d": 1.3142440859,
-    "pnl_all": 5707611.171143,
+    "wartosc": 16254130.252198,
+    "pnl_30d": 3650607.969552,
+    "roi_30d": 1.2729374685,
+    "pnl_all": 5589149.526098001,
     "obrot_30d": 179459365.20999998,
     "swing_score": 22.5,
     "odrzucony": false,
@@ -3394,10 +3359,10 @@
    {
     "adres": "0x6910c590d8503a1f3ef5ea9b64a5d7c7f3b5feda",
     "nazwa": null,
-    "wartosc": 13924561.994128,
-    "pnl_30d": 8089262.113157,
-    "roi_30d": 1.3862633746,
-    "pnl_all": 9084564.434128,
+    "wartosc": 13615932.394975,
+    "pnl_30d": 7780632.514004,
+    "roi_30d": 1.3333732712,
+    "pnl_all": 8775934.834975,
     "obrot_30d": 0.0,
     "swing_score": 5.0,
     "odrzucony": false,
@@ -3428,10 +3393,10 @@
    {
     "adres": "0x3a98be4692cae9eee26ecf73b4be7b8961ebf4b8",
     "nazwa": null,
-    "wartosc": 9047616.507779,
-    "pnl_30d": 4275284.606274,
-    "roi_30d": 0.8958481293,
-    "pnl_all": 8960009.367779,
+    "wartosc": 9047770.892888,
+    "pnl_30d": 4275438.991383,
+    "roi_30d": 0.8958804793,
+    "pnl_all": 8960163.752888,
     "obrot_30d": 0.0,
     "swing_score": 5.0,
     "odrzucony": false,
@@ -3462,10 +3427,10 @@
    {
     "adres": "0xd47587702a91731dc1089b5db0932cf820151a91",
     "nazwa": null,
-    "wartosc": 10245283.175146,
-    "pnl_30d": 3639656.15354,
-    "roi_30d": 0.2675071719,
-    "pnl_all": 84565055.667945,
+    "wartosc": 9998247.145548,
+    "pnl_30d": 3392620.1239420003,
+    "roi_30d": 0.2493505365,
+    "pnl_all": 84316284.41515999,
     "obrot_30d": 4171222.19,
     "swing_score": 5.0,
     "odrzucony": false,
@@ -3496,29 +3461,29 @@
    {
     "adres": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
     "nazwa": null,
-    "wartosc": 53093792.159758,
-    "pnl_30d": 16500586.895121,
-    "roi_30d": 0.2800296715,
-    "pnl_all": 50668583.859188,
-    "obrot_30d": 300836624.53000003,
+    "wartosc": 53231203.140217,
+    "pnl_30d": 16682663.035579998,
+    "roi_30d": 0.2831196659,
+    "pnl_all": 50758085.110217,
+    "obrot_30d": 303382065.23,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
      ">100 tx/30d"
     ],
     "skladowe": {
-     "trafnosc": 7.1,
+     "trafnosc": 6.5,
      "wzrost_90d": 0.0,
      "powtarzalnosc": 10.0,
-     "timing_pf": 2.7,
+     "timing_pf": 3.0,
      "rzadkosc": 0
     },
-    "transakcje_90d": 170,
-    "tx_30d": 12533,
-    "trafnosc": 0.471,
-    "pnl_90d_usd": 12180,
-    "profit_factor": 1.36,
-    "tokeny_z_zyskiem": 49,
+    "transakcje_90d": 101,
+    "tx_30d": 12676,
+    "trafnosc": 0.465,
+    "pnl_90d_usd": 13903,
+    "profit_factor": 1.4,
+    "tokeny_z_zyskiem": 47,
     "link": "https://app.hyperliquid.xyz/explorer/address/0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
     "siec": "hyperliquid",
     "linki": {
@@ -3528,48 +3493,13 @@
     }
    },
    {
-    "adres": "0x45d26f28196d226497130c4bac709d808fed4029",
-    "nazwa": null,
-    "wartosc": 50744371.852637,
-    "pnl_30d": 15191877.948579,
-    "roi_30d": 0.2800084256,
-    "pnl_all": 118075067.262637,
-    "obrot_30d": 3692669.54,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d",
-     "<15 zamknietych transakcji"
-    ],
-    "skladowe": {
-     "trafnosc": 13.8,
-     "wzrost_90d": 0.7,
-     "powtarzalnosc": 10.0,
-     "timing_pf": 4.2,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 13,
-    "tx_30d": 1981,
-    "trafnosc": 0.538,
-    "pnl_90d_usd": 717245,
-    "profit_factor": 1.56,
-    "tokeny_z_zyskiem": 6,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x45d26f28196d226497130c4bac709d808fed4029",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x45d26f28196d226497130c4bac709d808fed4029",
-     "hypurrscan": "https://hypurrscan.io/address/0x45d26f28196d226497130c4bac709d808fed4029",
-     "hyperdash": "https://hyperdash.com/address/0x45d26f28196d226497130c4bac709d808fed4029"
-    }
-   },
-   {
     "adres": "0x856c35038594767646266bc7fd68dc26480e910d",
     "nazwa": null,
-    "wartosc": 58647499.386084996,
-    "pnl_30d": 14987248.079606,
-    "roi_30d": 0.2779143338,
-    "pnl_all": 57942529.90608499,
-    "obrot_30d": 1717885299.5900002,
+    "wartosc": 58325280.92756699,
+    "pnl_30d": 14665029.621088,
+    "roi_30d": 0.2719393124,
+    "pnl_all": 57620311.44756698,
+    "obrot_30d": 1725216522.7600002,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
@@ -3583,10 +3513,10 @@
      "rzadkosc": 0
     },
     "transakcje_90d": 58,
-    "tx_30d": 5237,
+    "tx_30d": 5213,
     "trafnosc": 0.759,
-    "pnl_90d_usd": 199482,
-    "profit_factor": 4.47,
+    "pnl_90d_usd": 199132,
+    "profit_factor": 4.44,
     "tokeny_z_zyskiem": 3,
     "link": "https://app.hyperliquid.xyz/explorer/address/0x856c35038594767646266bc7fd68dc26480e910d",
     "siec": "hyperliquid",
@@ -3597,13 +3527,48 @@
     }
    },
    {
+    "adres": "0x45d26f28196d226497130c4bac709d808fed4029",
+    "nazwa": null,
+    "wartosc": 49698911.875694,
+    "pnl_30d": 14146417.971636,
+    "roi_30d": 0.2607390763,
+    "pnl_all": 117029607.285694,
+    "obrot_30d": 3725651.93,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d",
+     "<15 zamknietych transakcji"
+    ],
+    "skladowe": {
+     "trafnosc": 17.1,
+     "wzrost_90d": 1.3,
+     "powtarzalnosc": 10.0,
+     "timing_pf": 7.9,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 14,
+    "tx_30d": 1982,
+    "trafnosc": 0.571,
+    "pnl_90d_usd": 1335528,
+    "profit_factor": 2.05,
+    "tokeny_z_zyskiem": 7,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x45d26f28196d226497130c4bac709d808fed4029",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x45d26f28196d226497130c4bac709d808fed4029",
+     "hypurrscan": "https://hypurrscan.io/address/0x45d26f28196d226497130c4bac709d808fed4029",
+     "hyperdash": "https://hyperdash.com/address/0x45d26f28196d226497130c4bac709d808fed4029"
+    }
+   },
+   {
     "adres": "0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
     "nazwa": null,
-    "wartosc": 20579986.626236003,
-    "pnl_30d": 10309531.71583,
-    "roi_30d": 0.5870673868,
-    "pnl_all": 33709860.882115,
-    "obrot_30d": 117085658.35,
+    "wartosc": 20145119.316727,
+    "pnl_30d": 9874664.406321,
+    "roi_30d": 0.5623042432,
+    "pnl_all": 33258553.246712,
+    "obrot_30d": 117329015.21000001,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
@@ -3611,15 +3576,15 @@
     ],
     "skladowe": {
      "trafnosc": 30,
-     "wzrost_90d": 3.3,
+     "wzrost_90d": 3.4,
      "powtarzalnosc": 20,
      "timing_pf": 15,
      "rzadkosc": 0
     },
     "transakcje_90d": 35,
-    "tx_30d": 8589,
+    "tx_30d": 8676,
     "trafnosc": 1.0,
-    "pnl_90d_usd": 1353899,
+    "pnl_90d_usd": 1376022,
     "profit_factor": 3,
     "tokeny_z_zyskiem": 5,
     "link": "https://app.hyperliquid.xyz/explorer/address/0xca4903c207a0df58bf37d4bc8bbc5210726f53c8",
@@ -3631,47 +3596,13 @@
     }
    },
    {
-    "adres": "0x519c721de735f7c9e6146d167852e60d60496a47",
-    "nazwa": null,
-    "wartosc": 28365706.202662,
-    "pnl_30d": 10219770.379938,
-    "roi_30d": 0.5631957569,
-    "pnl_all": 21161659.912662,
-    "obrot_30d": 94655100.25,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 12.7,
-     "powtarzalnosc": 10.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 18,
-    "tx_30d": 490,
-    "trafnosc": 0.722,
-    "pnl_90d_usd": 7179669,
-    "profit_factor": 6.41,
-    "tokeny_z_zyskiem": 4,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x519c721de735f7c9e6146d167852e60d60496a47",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x519c721de735f7c9e6146d167852e60d60496a47",
-     "hypurrscan": "https://hypurrscan.io/address/0x519c721de735f7c9e6146d167852e60d60496a47",
-     "hyperdash": "https://hyperdash.com/address/0x519c721de735f7c9e6146d167852e60d60496a47"
-    }
-   },
-   {
     "adres": "0x0b8aa35c28b7c6ab18f11dc168f437a8a69fd4f8",
     "nazwa": null,
-    "wartosc": 33622787.469717994,
-    "pnl_30d": 9699863.957459997,
-    "roi_30d": 0.2259289775,
-    "pnl_all": 9615209.989718003,
-    "obrot_30d": 553918047.77,
+    "wartosc": 33775783.67420799,
+    "pnl_30d": 9852860.161949998,
+    "roi_30d": 0.2294925611,
+    "pnl_all": 9768206.194208002,
+    "obrot_30d": 555799620.4499999,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
@@ -3700,12 +3631,46 @@
     }
    },
    {
+    "adres": "0x519c721de735f7c9e6146d167852e60d60496a47",
+    "nazwa": null,
+    "wartosc": 27352266.012114,
+    "pnl_30d": 9206330.18939,
+    "roi_30d": 0.5073466337,
+    "pnl_all": 20148219.722114,
+    "obrot_30d": 94655100.25,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d"
+    ],
+    "skladowe": {
+     "trafnosc": 30,
+     "wzrost_90d": 13.1,
+     "powtarzalnosc": 10.0,
+     "timing_pf": 15,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 18,
+    "tx_30d": 489,
+    "trafnosc": 0.722,
+    "pnl_90d_usd": 7179669,
+    "profit_factor": 6.41,
+    "tokeny_z_zyskiem": 4,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x519c721de735f7c9e6146d167852e60d60496a47",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x519c721de735f7c9e6146d167852e60d60496a47",
+     "hypurrscan": "https://hypurrscan.io/address/0x519c721de735f7c9e6146d167852e60d60496a47",
+     "hyperdash": "https://hyperdash.com/address/0x519c721de735f7c9e6146d167852e60d60496a47"
+    }
+   },
+   {
     "adres": "0xc8b527864ef2ad6dc49de7e99943a3a76ad48891",
     "nazwa": null,
-    "wartosc": 23228161.638895,
-    "pnl_30d": 9145058.309182,
-    "roi_30d": 0.649359247,
-    "pnl_all": 9268009.208895,
+    "wartosc": 22500755.398841,
+    "pnl_30d": 8417652.069128,
+    "roi_30d": 0.597708623,
+    "pnl_all": 8540602.968841,
     "obrot_30d": 503576621.98,
     "swing_score": 0,
     "odrzucony": true,
@@ -3714,7 +3679,7 @@
     ],
     "skladowe": {
      "trafnosc": 30,
-     "wzrost_90d": 10.1,
+     "wzrost_90d": 10.5,
      "powtarzalnosc": 10.0,
      "timing_pf": 4.7,
      "rzadkosc": 0
@@ -3736,11 +3701,11 @@
    {
     "adres": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
     "nazwa": null,
-    "wartosc": 16770231.101041,
-    "pnl_30d": 8340259.485993,
-    "roi_30d": 0.3219553864,
-    "pnl_all": 52373470.103903,
-    "obrot_30d": 117780416.79,
+    "wartosc": 15975305.543334,
+    "pnl_30d": 8345333.928286,
+    "roi_30d": 0.3221512729,
+    "pnl_all": 52364029.123241,
+    "obrot_30d": 117780928.39,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
@@ -3754,7 +3719,7 @@
      "rzadkosc": 0
     },
     "transakcje_90d": 20,
-    "tx_30d": 5728,
+    "tx_30d": 5730,
     "trafnosc": 0.7,
     "pnl_90d_usd": 9921894,
     "profit_factor": 326.19,
@@ -3770,29 +3735,29 @@
    {
     "adres": "0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
     "nazwa": null,
-    "wartosc": 9539587.02208,
-    "pnl_30d": 7676088.159444,
-    "roi_30d": 1.9366460698,
-    "pnl_all": 6096140.75208,
-    "obrot_30d": 253196411.15,
+    "wartosc": 8897464.743643,
+    "pnl_30d": 7033965.881007,
+    "roi_30d": 1.7746412099,
+    "pnl_all": 5454018.473643,
+    "obrot_30d": 262392903.62,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
      ">100 tx/30d"
     ],
     "skladowe": {
-     "trafnosc": 20.5,
-     "wzrost_90d": 6.5,
+     "trafnosc": 20.0,
+     "wzrost_90d": 7.6,
      "powtarzalnosc": 10.0,
-     "timing_pf": 5.0,
+     "timing_pf": 5.3,
      "rzadkosc": 0
     },
-    "transakcje_90d": 38,
-    "tx_30d": 166,
-    "trafnosc": 0.605,
-    "pnl_90d_usd": 1243166,
-    "profit_factor": 1.66,
-    "tokeny_z_zyskiem": 10,
+    "transakcje_90d": 40,
+    "tx_30d": 174,
+    "trafnosc": 0.6,
+    "pnl_90d_usd": 1358704,
+    "profit_factor": 1.71,
+    "tokeny_z_zyskiem": 9,
     "link": "https://app.hyperliquid.xyz/explorer/address/0xe657c2b5c2c985f40d1dda3bab6b10220cf3f300",
     "siec": "hyperliquid",
     "linki": {
@@ -3804,10 +3769,10 @@
    {
     "adres": "0x3dc908374e11623d8eb9f07dfc7a2e5e803a54b0",
     "nazwa": null,
-    "wartosc": 30468407.950197,
-    "pnl_30d": 5422838.05295,
-    "roi_30d": 0.1804871091,
-    "pnl_all": 25942559.350197,
+    "wartosc": 30295208.125478,
+    "pnl_30d": 5249638.228231,
+    "roi_30d": 0.174722538,
+    "pnl_all": 25769359.525478,
     "obrot_30d": 10106804.32,
     "swing_score": 0,
     "odrzucony": true,
@@ -3816,7 +3781,7 @@
     ],
     "skladowe": {
      "trafnosc": 30,
-     "wzrost_90d": 13.0,
+     "wzrost_90d": 13.1,
      "powtarzalnosc": 20,
      "timing_pf": 15,
      "rzadkosc": 0
@@ -3838,28 +3803,28 @@
    {
     "adres": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
     "nazwa": null,
-    "wartosc": 34457635.351789005,
-    "pnl_30d": 5165058.765433,
-    "roi_30d": 0.1163808233,
-    "pnl_all": 34912211.445020005,
-    "obrot_30d": 881175596.87,
+    "wartosc": 34509543.995884,
+    "pnl_30d": 5216967.409528,
+    "roi_30d": 0.1175504461,
+    "pnl_all": 34900561.324841,
+    "obrot_30d": 886779441.5400001,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
      ">100 tx/30d"
     ],
     "skladowe": {
-     "trafnosc": 16.2,
+     "trafnosc": 20.8,
      "wzrost_90d": 0,
      "powtarzalnosc": 10.0,
      "timing_pf": 0,
      "rzadkosc": 0
     },
-    "transakcje_90d": 80,
-    "tx_30d": 7966,
-    "trafnosc": 0.562,
-    "pnl_90d_usd": -201147,
-    "profit_factor": 0.9,
+    "transakcje_90d": 79,
+    "tx_30d": 7924,
+    "trafnosc": 0.608,
+    "pnl_90d_usd": -295015,
+    "profit_factor": 0.85,
     "tokeny_z_zyskiem": 20,
     "link": "https://app.hyperliquid.xyz/explorer/address/0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
     "siec": "hyperliquid",
@@ -3870,217 +3835,12 @@
     }
    },
    {
-    "adres": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
-    "nazwa": null,
-    "wartosc": 7855699.661448,
-    "pnl_30d": 4338611.728157001,
-    "roi_30d": 1.3247436149,
-    "pnl_all": 34584242.871447995,
-    "obrot_30d": 45478109.09,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 10.4,
-     "wzrost_90d": 2.8,
-     "powtarzalnosc": 20,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 115,
-    "tx_30d": 9597,
-    "trafnosc": 0.504,
-    "pnl_90d_usd": 437357,
-    "profit_factor": 7.91,
-    "tokeny_z_zyskiem": 14,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
-     "hypurrscan": "https://hypurrscan.io/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
-     "hyperdash": "https://hyperdash.com/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e"
-    }
-   },
-   {
-    "adres": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
-    "nazwa": "憨巴小龙",
-    "wartosc": 4507729.425546,
-    "pnl_30d": 4333588.4403,
-    "roi_30d": 0.6040483515,
-    "pnl_all": 65809622.165546,
-    "obrot_30d": 11664290.74,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 21.1,
-     "wzrost_90d": 18.0,
-     "powtarzalnosc": 10.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 18,
-    "tx_30d": 313,
-    "trafnosc": 0.611,
-    "pnl_90d_usd": 1623869,
-    "profit_factor": 5.82,
-    "tokeny_z_zyskiem": 6,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
-     "hypurrscan": "https://hypurrscan.io/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
-     "hyperdash": "https://hyperdash.com/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9"
-    }
-   },
-   {
-    "adres": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
-    "nazwa": null,
-    "wartosc": 25484872.532454,
-    "pnl_30d": 4136004.611285,
-    "roi_30d": 0.4628585729,
-    "pnl_all": 73930810.702454,
-    "obrot_30d": 172070832.7,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 27.4,
-     "wzrost_90d": 2.4,
-     "powtarzalnosc": 10.0,
-     "timing_pf": 3.1,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 43,
-    "tx_30d": 1819,
-    "trafnosc": 0.674,
-    "pnl_90d_usd": 1218264,
-    "profit_factor": 1.41,
-    "tokeny_z_zyskiem": 14,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
-     "hypurrscan": "https://hypurrscan.io/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
-     "hyperdash": "https://hyperdash.com/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05"
-    }
-   },
-   {
-    "adres": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
-    "nazwa": null,
-    "wartosc": 3107404.767779,
-    "pnl_30d": 3531739.093416,
-    "roi_30d": 1.2612718745,
-    "pnl_all": 9600555.817779,
-    "obrot_30d": 21065230.79,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 25,
-     "powtarzalnosc": 15.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 30,
-    "tx_30d": 4624,
-    "trafnosc": 1.0,
-    "pnl_90d_usd": 1930975,
-    "profit_factor": 3,
-    "tokeny_z_zyskiem": 3,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
-     "hypurrscan": "https://hypurrscan.io/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
-     "hyperdash": "https://hyperdash.com/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17"
-    }
-   },
-   {
-    "adres": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
-    "nazwa": null,
-    "wartosc": 20615984.921589997,
-    "pnl_30d": 3520942.1165069994,
-    "roi_30d": 0.1928357324,
-    "pnl_all": 24364601.14159,
-    "obrot_30d": 167507182.07000002,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d",
-     "<15 zamknietych transakcji"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 0.1,
-     "powtarzalnosc": 5.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 5,
-    "tx_30d": 7634,
-    "trafnosc": 0.8,
-    "pnl_90d_usd": 61334,
-    "profit_factor": 59.08,
-    "tokeny_z_zyskiem": 2,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
-     "hypurrscan": "https://hypurrscan.io/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
-     "hyperdash": "https://hyperdash.com/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e"
-    }
-   },
-   {
-    "adres": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
-    "nazwa": null,
-    "wartosc": 4574156.762904,
-    "pnl_30d": 3055528.20125,
-    "roi_30d": 0.4306829481,
-    "pnl_all": 15094632.642904,
-    "obrot_30d": 23283841.07,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 25,
-     "powtarzalnosc": 20,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 19,
-    "tx_30d": 2461,
-    "trafnosc": 0.895,
-    "pnl_90d_usd": 6677978,
-    "profit_factor": 94.89,
-    "tokeny_z_zyskiem": 12,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
-     "hypurrscan": "https://hypurrscan.io/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
-     "hyperdash": "https://hyperdash.com/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352"
-    }
-   },
-   {
     "adres": "0xe867fbdad3291530e41530301ecb77693850c78e",
     "nazwa": null,
-    "wartosc": 70655888.353632,
-    "pnl_30d": 3029026.810985,
-    "roi_30d": 0.044790291,
-    "pnl_all": 47070480.763632,
+    "wartosc": 72363312.369586,
+    "pnl_30d": 4736450.826939,
+    "roi_30d": 0.0700380103,
+    "pnl_all": 48777904.779586,
     "obrot_30d": 81991909.97,
     "swing_score": 0,
     "odrzucony": true,
@@ -4109,13 +3869,185 @@
     }
    },
    {
-    "adres": "0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
+    "adres": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "nazwa": "憨巴小龙",
+    "wartosc": 4414048.809329,
+    "pnl_30d": 4239907.824083,
+    "roi_30d": 0.5909904383,
+    "pnl_all": 65715941.549329,
+    "obrot_30d": 11664290.74,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d"
+    ],
+    "skladowe": {
+     "trafnosc": 21.1,
+     "wzrost_90d": 18.4,
+     "powtarzalnosc": 10.0,
+     "timing_pf": 15,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 18,
+    "tx_30d": 313,
+    "trafnosc": 0.611,
+    "pnl_90d_usd": 1623869,
+    "profit_factor": 5.82,
+    "tokeny_z_zyskiem": 6,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+     "hypurrscan": "https://hypurrscan.io/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
+     "hyperdash": "https://hyperdash.com/address/0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9"
+    }
+   },
+   {
+    "adres": "0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
     "nazwa": null,
-    "wartosc": 7543874.620445,
-    "pnl_30d": 2857061.374718,
-    "roi_30d": 1.1664048047,
-    "pnl_all": 4108570.753376,
-    "obrot_30d": 21900876.92,
+    "wartosc": 7750478.511266,
+    "pnl_30d": 4207329.86213,
+    "roi_30d": 1.2846582547,
+    "pnl_all": 34479021.721265994,
+    "obrot_30d": 45481372.3,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d"
+    ],
+    "skladowe": {
+     "trafnosc": 10.4,
+     "wzrost_90d": 2.8,
+     "powtarzalnosc": 20,
+     "timing_pf": 15,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 117,
+    "tx_30d": 9603,
+    "trafnosc": 0.504,
+    "pnl_90d_usd": 437333,
+    "profit_factor": 7.88,
+    "tokeny_z_zyskiem": 14,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+     "hypurrscan": "https://hypurrscan.io/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e",
+     "hyperdash": "https://hyperdash.com/address/0x6859da14835424957a1e6b397d8026b1d9ff7e1e"
+    }
+   },
+   {
+    "adres": "0x97f8219e401f07752a60ddb0a75efda96d1389d9",
+    "nazwa": null,
+    "wartosc": 11259952.094259001,
+    "pnl_30d": 4201769.695898,
+    "roi_30d": 0.5000933676,
+    "pnl_all": 3447436.904259,
+    "obrot_30d": 336323528.68,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d",
+     "<15 zamknietych transakcji"
+    ],
+    "skladowe": {
+     "trafnosc": 0,
+     "wzrost_90d": 0,
+     "powtarzalnosc": 7.5,
+     "timing_pf": 0,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 8,
+    "tx_30d": 206,
+    "trafnosc": 0.375,
+    "pnl_90d_usd": -2975087,
+    "profit_factor": 0.1,
+    "tokeny_z_zyskiem": 3,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x97f8219e401f07752a60ddb0a75efda96d1389d9",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x97f8219e401f07752a60ddb0a75efda96d1389d9",
+     "hypurrscan": "https://hypurrscan.io/address/0x97f8219e401f07752a60ddb0a75efda96d1389d9",
+     "hyperdash": "https://hyperdash.com/address/0x97f8219e401f07752a60ddb0a75efda96d1389d9"
+    }
+   },
+   {
+    "adres": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+    "nazwa": null,
+    "wartosc": 25238378.044693,
+    "pnl_30d": 3803552.596026,
+    "roi_30d": 0.4256540048,
+    "pnl_all": 73684316.214693,
+    "obrot_30d": 172070832.7,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d"
+    ],
+    "skladowe": {
+     "trafnosc": 27.4,
+     "wzrost_90d": 2.4,
+     "powtarzalnosc": 10.0,
+     "timing_pf": 3.1,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 43,
+    "tx_30d": 1789,
+    "trafnosc": 0.674,
+    "pnl_90d_usd": 1218264,
+    "profit_factor": 1.41,
+    "tokeny_z_zyskiem": 14,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+     "hypurrscan": "https://hypurrscan.io/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+     "hyperdash": "https://hyperdash.com/address/0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05"
+    }
+   },
+   {
+    "adres": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+    "nazwa": null,
+    "wartosc": 20830771.299347002,
+    "pnl_30d": 3735728.4942639996,
+    "roi_30d": 0.2045992,
+    "pnl_all": 24579387.519346997,
+    "obrot_30d": 167532171.59000003,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d",
+     "<15 zamknietych transakcji"
+    ],
+    "skladowe": {
+     "trafnosc": 30,
+     "wzrost_90d": 0.2,
+     "powtarzalnosc": 7.5,
+     "timing_pf": 15,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 6,
+    "tx_30d": 7641,
+    "trafnosc": 0.833,
+    "pnl_90d_usd": 62689,
+    "profit_factor": 60.36,
+    "tokeny_z_zyskiem": 3,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+     "hypurrscan": "https://hypurrscan.io/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
+     "hyperdash": "https://hyperdash.com/address/0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e"
+    }
+   },
+   {
+    "adres": "0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+    "nazwa": null,
+    "wartosc": 3177037.49128,
+    "pnl_30d": 3376875.726917,
+    "roi_30d": 1.2059663144,
+    "pnl_all": 9445692.45128,
+    "obrot_30d": 21065230.79,
     "swing_score": 0,
     "odrzucony": true,
     "flagi": [
@@ -4123,32 +4055,66 @@
     ],
     "skladowe": {
      "trafnosc": 30,
-     "wzrost_90d": 12.2,
+     "wzrost_90d": 25,
+     "powtarzalnosc": 15.0,
+     "timing_pf": 15,
+     "rzadkosc": 0
+    },
+    "transakcje_90d": 30,
+    "tx_30d": 4433,
+    "trafnosc": 1.0,
+    "pnl_90d_usd": 1930975,
+    "profit_factor": 3,
+    "tokeny_z_zyskiem": 3,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+    "siec": "hyperliquid",
+    "linki": {
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+     "hypurrscan": "https://hypurrscan.io/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17",
+     "hyperdash": "https://hyperdash.com/address/0xfb1898bb5955fdd11704e397104c6a0e0725eb17"
+    }
+   },
+   {
+    "adres": "0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+    "nazwa": null,
+    "wartosc": 4479875.022409,
+    "pnl_30d": 2961246.460755,
+    "roi_30d": 0.417393744,
+    "pnl_all": 15000350.902409,
+    "obrot_30d": 23283841.07,
+    "swing_score": 0,
+    "odrzucony": true,
+    "flagi": [
+     ">100 tx/30d"
+    ],
+    "skladowe": {
+     "trafnosc": 30,
+     "wzrost_90d": 25,
      "powtarzalnosc": 20,
      "timing_pf": 15,
      "rzadkosc": 0
     },
-    "transakcje_90d": 59,
-    "tx_30d": 320,
-    "trafnosc": 0.949,
-    "pnl_90d_usd": 1835112,
-    "profit_factor": 13.61,
-    "tokeny_z_zyskiem": 26,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
+    "transakcje_90d": 19,
+    "tx_30d": 2461,
+    "trafnosc": 0.895,
+    "pnl_90d_usd": 6677978,
+    "profit_factor": 94.89,
+    "tokeny_z_zyskiem": 12,
+    "link": "https://app.hyperliquid.xyz/explorer/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
     "siec": "hyperliquid",
     "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
-     "hypurrscan": "https://hypurrscan.io/address/0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d",
-     "hyperdash": "https://hyperdash.com/address/0xe187055ff406f8cdf59fbae53ec20d4ecd9b771d"
+     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+     "hypurrscan": "https://hypurrscan.io/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352",
+     "hyperdash": "https://hyperdash.com/address/0xba5d9cc840745aeeeeedac5712e32f13ab8ea352"
     }
    },
    {
     "adres": "0x9321d8117e73b0c79035f0e87debcfd8dbb1d75a",
     "nazwa": null,
-    "wartosc": 8923855.484638,
-    "pnl_30d": 2796807.192374,
-    "roi_30d": 0.4564614824,
-    "pnl_all": 6585333.544638,
+    "wartosc": 8943720.815888,
+    "pnl_30d": 2816672.523624,
+    "roi_30d": 0.4597036646,
+    "pnl_all": 6605198.875888,
     "obrot_30d": 232298652.17,
     "swing_score": 0,
     "odrzucony": true,
@@ -4157,7 +4123,7 @@
     ],
     "skladowe": {
      "trafnosc": 16.9,
-     "wzrost_90d": 22.7,
+     "wzrost_90d": 22.6,
      "powtarzalnosc": 10.0,
      "timing_pf": 11.0,
      "rzadkosc": 0
@@ -4179,10 +4145,10 @@
    {
     "adres": "0x77eeda199553e33b246e4b4666849b9ad0972902",
     "nazwa": null,
-    "wartosc": 2318459.539114,
-    "pnl_30d": 2783258.835308,
-    "roi_30d": 0.1941555405,
-    "pnl_all": 4132771.279114,
+    "wartosc": 2322604.577783,
+    "pnl_30d": 2787403.873977,
+    "roi_30d": 0.1944446916,
+    "pnl_all": 4136916.317783,
     "obrot_30d": 29509309.49,
     "swing_score": 0,
     "odrzucony": true,
@@ -4212,47 +4178,12 @@
     }
    },
    {
-    "adres": "0xd6478c32d21262416a4b3b992016f8866e110a6b",
-    "nazwa": null,
-    "wartosc": 8041441.956664,
-    "pnl_30d": 2701443.356664,
-    "roi_30d": 0.2701443465,
-    "pnl_all": 2701443.356664,
-    "obrot_30d": 169140175.16,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d",
-     "<15 zamknietych transakcji"
-    ],
-    "skladowe": {
-     "trafnosc": 30,
-     "wzrost_90d": 17.1,
-     "powtarzalnosc": 5.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 2,
-    "tx_30d": 269,
-    "trafnosc": 1.0,
-    "pnl_90d_usd": 2748076,
-    "profit_factor": 3,
-    "tokeny_z_zyskiem": 2,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xd6478c32d21262416a4b3b992016f8866e110a6b",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xd6478c32d21262416a4b3b992016f8866e110a6b",
-     "hypurrscan": "https://hypurrscan.io/address/0xd6478c32d21262416a4b3b992016f8866e110a6b",
-     "hyperdash": "https://hyperdash.com/address/0xd6478c32d21262416a4b3b992016f8866e110a6b"
-    }
-   },
-   {
     "adres": "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902",
     "nazwa": "Penision Fund",
-    "wartosc": 28145234.744017,
-    "pnl_30d": 2669865.072451,
-    "roi_30d": 0.102685263,
-    "pnl_all": 20492391.994017,
+    "wartosc": 28254484.95363,
+    "pnl_30d": 2779115.282064,
+    "roi_30d": 0.1068871182,
+    "pnl_all": 20601642.20363,
     "obrot_30d": 132597404.32,
     "swing_score": 0,
     "odrzucony": true,
@@ -4280,253 +4211,184 @@
      "hypurrscan": "https://hypurrscan.io/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902",
      "hyperdash": "https://hyperdash.com/address/0x0ddf9bae2af4b874b96d287a5ad42eb47138a902"
     }
-   },
-   {
-    "adres": "0xf64c86a778b4a398a0e08565e2a77c91c88ce895",
-    "nazwa": null,
-    "wartosc": 6318353.288927,
-    "pnl_30d": 2427992.431492,
-    "roi_30d": 0.5045255615,
-    "pnl_all": 1424376.316456,
-    "obrot_30d": 57921527.279999994,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d"
-    ],
-    "skladowe": {
-     "trafnosc": 20.0,
-     "wzrost_90d": 6.9,
-     "powtarzalnosc": 10.0,
-     "timing_pf": 15,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 30,
-    "tx_30d": 2050,
-    "trafnosc": 0.6,
-    "pnl_90d_usd": 874006,
-    "profit_factor": 5.8,
-    "tokeny_z_zyskiem": 5,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0xf64c86a778b4a398a0e08565e2a77c91c88ce895",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0xf64c86a778b4a398a0e08565e2a77c91c88ce895",
-     "hypurrscan": "https://hypurrscan.io/address/0xf64c86a778b4a398a0e08565e2a77c91c88ce895",
-     "hyperdash": "https://hyperdash.com/address/0xf64c86a778b4a398a0e08565e2a77c91c88ce895"
-    }
-   },
-   {
-    "adres": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
-    "nazwa": null,
-    "wartosc": 45893899.547949,
-    "pnl_30d": 2404853.8082379997,
-    "roi_30d": 0.0552976665,
-    "pnl_all": 60862919.44794901,
-    "obrot_30d": 146511615.15,
-    "swing_score": 0,
-    "odrzucony": true,
-    "flagi": [
-     ">100 tx/30d",
-     "<15 zamknietych transakcji"
-    ],
-    "skladowe": {
-     "trafnosc": 0,
-     "wzrost_90d": 0,
-     "powtarzalnosc": 0.0,
-     "timing_pf": 0,
-     "rzadkosc": 0
-    },
-    "transakcje_90d": 0,
-    "tx_30d": 6368,
-    "trafnosc": 0,
-    "pnl_90d_usd": 0,
-    "profit_factor": 0,
-    "tokeny_z_zyskiem": 0,
-    "link": "https://app.hyperliquid.xyz/explorer/address/0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
-    "siec": "hyperliquid",
-    "linki": {
-     "hyperliquid": "https://app.hyperliquid.xyz/explorer/address/0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
-     "hypurrscan": "https://hypurrscan.io/address/0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
-     "hyperdash": "https://hyperdash.com/address/0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66"
-    }
    }
   ],
   "rynek_perps": [
    {
     "coin": "BTC",
-    "long_usd": 66150018.449032,
-    "short_usd": 26221532.320734,
+    "long_usd": 66753397.19216,
+    "short_usd": 26460737.21902,
     "portfele_long": 1,
     "portfele_short": 2,
-    "netto_usd": 39928486.128298
+    "netto_usd": 40292659.97314
    },
    {
     "coin": "LIT",
-    "long_usd": 1936296.84,
+    "long_usd": 1919651.4812,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 1936296.84
+    "netto_usd": 1919651.4812
    },
    {
     "coin": "TRUMP",
     "long_usd": 0.0,
-    "short_usd": 1683567.731,
+    "short_usd": 1697799.45822,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -1683567.731
+    "netto_usd": -1697799.45822
    },
    {
     "coin": "HYPE",
-    "long_usd": 1148910.54815,
+    "long_usd": 1179583.4435,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 1148910.54815
+    "netto_usd": 1179583.4435
    },
    {
     "coin": "ADA",
     "long_usd": 0.0,
-    "short_usd": 1060648.5504,
+    "short_usd": 1064584.55088,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -1060648.5504
+    "netto_usd": -1064584.55088
    },
    {
     "coin": "PUMP",
-    "long_usd": 1059568.317408,
+    "long_usd": 1040720.62112,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 1059568.317408
+    "netto_usd": 1040720.62112
    },
    {
     "coin": "GRASS",
-    "long_usd": 879262.477704,
+    "long_usd": 885588.10704,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 879262.477704
+    "netto_usd": 885588.10704
    },
    {
     "coin": "WLFI",
     "long_usd": 0.0,
-    "short_usd": 867415.863227,
+    "short_usd": 873855.258871,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -867415.863227
+    "netto_usd": -873855.258871
    },
    {
     "coin": "STRK",
     "long_usd": 0.0,
-    "short_usd": 816462.383934,
+    "short_usd": 785491.947528,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -816462.383934
-   },
-   {
-    "coin": "DOT",
-    "long_usd": 0.0,
-    "short_usd": 640135.368353,
-    "portfele_long": 0,
-    "portfele_short": 1,
-    "netto_usd": -640135.368353
-   },
-   {
-    "coin": "NEAR",
-    "long_usd": 598988.45058,
-    "short_usd": 0.0,
-    "portfele_long": 1,
-    "portfele_short": 0,
-    "netto_usd": 598988.45058
+    "netto_usd": -785491.947528
    },
    {
     "coin": "ALGO",
     "long_usd": 0.0,
-    "short_usd": 585384.252475,
+    "short_usd": 623962.5843,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -585384.252475
+    "netto_usd": -623962.5843
+   },
+   {
+    "coin": "DOT",
+    "long_usd": 0.0,
+    "short_usd": 622670.749981,
+    "portfele_long": 0,
+    "portfele_short": 1,
+    "netto_usd": -622670.749981
+   },
+   {
+    "coin": "NEAR",
+    "long_usd": 604851.30654,
+    "short_usd": 0.0,
+    "portfele_long": 1,
+    "portfele_short": 0,
+    "netto_usd": 604851.30654
    },
    {
     "coin": "ENA",
-    "long_usd": 552599.15825,
+    "long_usd": 546472.2392,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 552599.15825
+    "netto_usd": 546472.2392
    },
    {
     "coin": "ETHFI",
-    "long_usd": 536484.275652,
+    "long_usd": 540061.248636,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 536484.275652
+    "netto_usd": 540061.248636
    },
    {
     "coin": "SUI",
     "long_usd": 0.0,
-    "short_usd": 528808.35306,
+    "short_usd": 533199.407,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -528808.35306
+    "netto_usd": -533199.407
    },
    {
     "coin": "FIL",
     "long_usd": 0.0,
-    "short_usd": 483095.82789,
+    "short_usd": 478134.93051,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -483095.82789
+    "netto_usd": -478134.93051
    },
    {
     "coin": "ONDO",
     "long_usd": 0.0,
-    "short_usd": 470361.78627,
+    "short_usd": 468295.621522,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -470361.78627
+    "netto_usd": -468295.621522
    },
    {
     "coin": "XRP",
     "long_usd": 0.0,
-    "short_usd": 450557.5347,
+    "short_usd": 451566.10875,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -450557.5347
+    "netto_usd": -451566.10875
    },
    {
     "coin": "ARB",
     "long_usd": 0.0,
-    "short_usd": 312237.303777,
+    "short_usd": 310098.479796,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -312237.303777
+    "netto_usd": -310098.479796
    },
    {
     "coin": "SYRUP",
-    "long_usd": 294845.690754,
+    "long_usd": 294658.92498,
     "short_usd": 0.0,
     "portfele_long": 1,
     "portfele_short": 0,
-    "netto_usd": 294845.690754
+    "netto_usd": 294658.92498
    },
    {
     "coin": "ATOM",
     "long_usd": 0.0,
-    "short_usd": 176658.204804,
+    "short_usd": 176300.83824,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -176658.204804
+    "netto_usd": -176300.83824
    },
    {
     "coin": "APT",
     "long_usd": 0.0,
-    "short_usd": 127621.064448,
+    "short_usd": 126865.015488,
     "portfele_long": 0,
     "portfele_short": 1,
-    "netto_usd": -127621.064448
+    "netto_usd": -126865.015488
    }
   ]
  },
@@ -6003,19 +5865,19 @@
     ]
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:22+00:00"
+   "czas_utc": "2026-12-22T13:56:42+00:00"
   },
   "rynek_globalny": {
    "zrodlo": "CoinGecko /global (darmowe)",
    "opis": "Kapitalizacja całego rynku, dominacja BTC i ETH, rynek bez BTC. Rosnąca dominacja BTC = kapitał ucieka z altów. Historia całego rynku zbierana codziennie od 2026-10-25 (darmowe API nie daje historii); historia kapitalizacji BTC 365 dni.",
-   "total_mcap_usd": 1694372230354.0,
-   "zmiana_24h_proc": -3.52,
-   "btc_dominacja_proc": 53.16,
-   "eth_dominacja_proc": 10.49,
-   "total_ex_btc_usd": 793690260179.0,
-   "wolumen_24h_usd": 56563262110.0,
-   "aktywne_kryptowaluty": 20650,
-   "dane_na_utc": "2026-12-22T06:57:10+00:00",
+   "total_mcap_usd": 1672195896201.0,
+   "zmiana_24h_proc": -3.23,
+   "btc_dominacja_proc": 54.17,
+   "eth_dominacja_proc": 10.68,
+   "total_ex_btc_usd": 766353836608.0,
+   "wolumen_24h_usd": 57051537949.0,
+   "aktywne_kryptowaluty": 20646,
+   "dane_na_utc": "2026-12-22T13:48:19+00:00",
    "historia": [
     [
      "2026-10-25",
@@ -6334,10 +6196,10 @@
     ],
     [
      "2026-12-22",
-     1694372230354.0,
-     53.16,
-     10.49,
-     793690260179.0
+     1672195896201.0,
+     54.17,
+     10.68,
+     766353836608.0
     ]
    ],
    "historia_kolumny": [
@@ -7810,11 +7672,11 @@
     ],
     [
      "2026-12-22",
-     900326540481.0
+     907642110795.0
     ]
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:23+00:00"
+   "czas_utc": "2026-12-22T13:56:43+00:00"
   },
   "ceny": {
    "zrodlo": "Binance spot, świece 1D (zamknięte)",
@@ -14449,7 +14311,7 @@
    },
    "swieca_utc": "2026-12-21",
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:23+00:00"
+   "czas_utc": "2026-12-22T13:56:43+00:00"
   },
   "szerokosc": {
    "zrodlo": "Binance spot, top 100 par wg mediany obrotu 30 dni (point-in-time)",
@@ -16477,16 +16339,16 @@
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:24+00:00"
+   "czas_utc": "2026-12-22T13:56:44+00:00"
   },
   "futures": {
    "zrodlo": "Binance USDT-M futures (publiczne) + Hyperliquid metaAndAssetCtxs",
    "opis": "Funding = opłata long↔short co 8 h (Binance) / co 1 h (Hyperliquid). Wysoki dodatni = tłok longów (przegrzanie), ujemny = tłok shortów. Open interest = wartość otwartych pozycji. W R2 funding nie dawał przewagi w wyborze coinów; kontekst ryzyka.",
    "binance": {
-    "btc_funding_8h_proc": 0.0019,
-    "eth_funding_8h_proc": 0.0059,
+    "btc_funding_8h_proc": 0.01,
+    "eth_funding_8h_proc": 0.0019,
     "mediana_funding_8h_proc": 0.0,
-    "odsetek_dodatni_proc": 43.6,
+    "odsetek_dodatni_proc": 47.3,
     "liczba_kontraktow": 922,
     "btc_oi_usd": 5260006334.0,
     "eth_oi_usd": 4112496082.0,
@@ -16736,10 +16598,6 @@
      ]
     ],
     "historia_funding_btc_dzienny_proc": [
-     [
-      "2026-07-08",
-      0.0072
-     ],
      [
       "2026-07-09",
       0.0177
@@ -17406,14 +17264,10 @@
      ],
      [
       "2026-12-22",
-      -0.0009
+      0.0024
      ]
     ],
     "historia_funding_eth_dzienny_proc": [
-     [
-      "2026-07-08",
-      0.0045
-     ],
      [
       "2026-07-09",
       0.0153
@@ -18080,7 +17934,7 @@
      ],
      [
       "2026-12-22",
-      0.0018
+      0.0087
      ]
     ],
     "historia_long_short_btc": [
@@ -18212,97 +18066,97 @@
    "hyperliquid": {
     "status": "ok",
     "blad": null,
-    "oi_calkowite_usd": 5687983959.0,
+    "oi_calkowite_usd": 5716955184.0,
     "top_oi": [
      {
       "coin": "BTC",
-      "funding_1h_proc": -0.00066,
-      "oi_usd": 2098145122.0,
-      "cena": 44720.0
+      "funding_1h_proc": 0.00125,
+      "oi_usd": 2089955215.0,
+      "cena": 45115.0
      },
      {
       "coin": "HYPE",
-      "funding_1h_proc": -0.00148,
-      "oi_usd": 1221766784.0,
-      "cena": 63.518
+      "funding_1h_proc": 0.00125,
+      "oi_usd": 1246669386.0,
+      "cena": 65.2355
      },
      {
       "coin": "ETH",
-      "funding_1h_proc": 0.00035,
-      "oi_usd": 1019406660.0,
-      "cena": 1448.8
+      "funding_1h_proc": 6e-05,
+      "oi_usd": 1016686374.0,
+      "cena": 1464.87
      },
      {
       "coin": "SOL",
-      "funding_1h_proc": -0.00086,
-      "oi_usd": 267090828.0,
-      "cena": 56.54
+      "funding_1h_proc": 0.00099,
+      "oi_usd": 274041984.0,
+      "cena": 57.11
      },
      {
       "coin": "ZEC",
       "funding_1h_proc": 0.00125,
-      "oi_usd": 169427042.0,
-      "cena": 600.8
+      "oi_usd": 175872399.0,
+      "cena": 605.62
+     },
+     {
+      "coin": "NEAR",
+      "funding_1h_proc": 0.00107,
+      "oi_usd": 59550493.0,
+      "cena": 2.1043
      },
      {
       "coin": "LIT",
       "funding_1h_proc": 0.00125,
-      "oi_usd": 58850115.0,
-      "cena": 2.28
+      "oi_usd": 58273598.0,
+      "cena": 2.2612
      },
      {
       "coin": "VVV",
       "funding_1h_proc": 0.00125,
-      "oi_usd": 58836210.0,
-      "cena": 29.487
-     },
-     {
-      "coin": "NEAR",
-      "funding_1h_proc": -0.00272,
-      "oi_usd": 57951421.0,
-      "cena": 2.0842
+      "oi_usd": 56134381.0,
+      "cena": 28.8131
      },
      {
       "coin": "XRP",
-      "funding_1h_proc": -0.00152,
-      "oi_usd": 54838093.0,
-      "cena": 0.73725
+      "funding_1h_proc": -0.00017,
+      "oi_usd": 54771994.0,
+      "cena": 0.73871
      },
      {
       "coin": "XMR",
       "funding_1h_proc": 0.00125,
-      "oi_usd": 43651242.0,
-      "cena": 366.14
+      "oi_usd": 44733527.0,
+      "cena": 369.31
      },
      {
       "coin": "PUMP",
       "funding_1h_proc": 0.00125,
-      "oi_usd": 43171501.0,
-      "cena": 0.002586
+      "oi_usd": 41503443.0,
+      "cena": 0.00254
      },
      {
       "coin": "AAVE",
-      "funding_1h_proc": -0.00071,
-      "oi_usd": 38769566.0,
-      "cena": 91.196
+      "funding_1h_proc": -0.00059,
+      "oi_usd": 38589639.0,
+      "cena": 90.924
      },
      {
       "coin": "ENA",
-      "funding_1h_proc": 0.00048,
-      "oi_usd": 36234509.0,
-      "cena": 0.11743
+      "funding_1h_proc": 0.00125,
+      "oi_usd": 35955409.0,
+      "cena": 0.11612
      },
      {
       "coin": "WLD",
-      "funding_1h_proc": -0.00421,
-      "oi_usd": 26048144.0,
-      "cena": 0.2395
+      "funding_1h_proc": -0.00557,
+      "oi_usd": 26449578.0,
+      "cena": 0.24365
      },
      {
       "coin": "LINK",
-      "funding_1h_proc": 0.00125,
-      "oi_usd": 24870375.0,
-      "cena": 7.4825
+      "funding_1h_proc": 0.00083,
+      "oi_usd": 25306045.0,
+      "cena": 7.576
      }
     ]
    },
@@ -18310,14 +18164,14 @@
     "status": "niedostępne",
     "opis": "Brak darmowego źródła historii likwidacji bez klucza (Coinglass płatny); nie pokazujemy."
    },
-   "czas_utc": "2026-12-22T07:05:27+00:00"
+   "czas_utc": "2026-12-22T13:56:47+00:00"
   },
   "stablecoiny": {
    "zrodlo": "DefiLlama stablecoins (darmowe)",
    "opis": "Łączna podaż stablecoinów w USD ('sucha amunicja'). Rosnąca podaż zwykle wspiera rynek; spadająca = odpływ kapitału. Kontekst, niebadany.",
-   "podaz_usd": 278886489453.0,
+   "podaz_usd": 278881250672.0,
    "zmiana_7d": -0.0064,
-   "zmiana_30d": -0.0097,
+   "zmiana_30d": -0.0098,
    "dane_na_utc": "2026-12-22T00:00:00Z",
    "historia": [
     [
@@ -19778,11 +19632,11 @@
     ],
     [
      "2026-12-22",
-     278886489453.0
+     278881250672.0
     ]
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:27+00:00"
+   "czas_utc": "2026-12-22T13:56:47+00:00"
   },
   "etf": {
    "zrodlo": "Farside Investors, farside.co.uk/bitcoin-etf-flow-all-data (dane emitentow, publikowane po sesji w USA)",
@@ -21653,7 +21507,7 @@
     "zrodlo_url"
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:28+00:00"
+   "czas_utc": "2026-12-22T13:56:48+00:00"
   },
   "makro": {
    "zrodlo": "FRED (St. Louis Fed)",
@@ -26433,7 +26287,7 @@
     }
    },
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:29+00:00"
+   "czas_utc": "2026-12-22T13:56:49+00:00"
   },
   "tradingagents": {
    "zrodlo": "TradingAgents (lokalne analizy wieloagentowe LLM)",
@@ -26481,11 +26335,11 @@
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:30+00:00"
+   "czas_utc": "2026-12-22T13:56:50+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:39+00:00",
+   "czas_utc": "2026-12-22T13:57:10+00:00",
    "zrodlo": "API gield (darmowe, bez kluczy): Hyperliquid (glowne zrodlo fundingu), OKX, Bybit, Kraken Futures, Binance + Coinbase Exchange (punkt odniesienia). Symbole: BTC (HL), BTCUSDT (Binance USDT-M), BTC-USDT-SWAP (OKX), BTCUSDT linear (Bybit), PF_XBTUSD (Kraken), BTC-USD spot (Coinbase). Kontrakty inverse/coin-M (np. OKX BTC-USD-SWAP, Binance Coin-M) sa POZA agregatem.",
    "opis": "OI i funding BTC z 5 gield zamiast samego Binance (A14). Funding agregatu = srednia dzienna wazona OI; OI agregatu = suma. Roznica vs Binance pokazuje, czy obraz jednej gieldy odbiega od rynku. Przelicznik USD: zamkniecie Binance SPOT BTCUSDT 1D dnia D.",
    "wagi_ex_ante": {
@@ -26499,7 +26353,7 @@
    "deklaracja_wag": "Wagi ex-ante zapisane PRZED analiza (zalecenie audytu a): oczekiwane udzialy OI, NIE parametr agregatu (agregat liczy sie wagami OI z danych). CHRONOLOGIA: deklaracja 06.12 po sondzie zywotnosci endpointow (biezace OI widziane), przed analiza serii; zamrożona. Binance zapisany jawnie jako oczekiwany NAJWIEKSZY skladnik (~40%) mimo ze wg wlasciciela 'najmniej' — pominiecie najwiekszego venue zafalszowaloby agregat. Zmiana schematu wazenia po zobaczeniu wynikow wymaga decyzji wlasciciela i audytu.",
    "archiwum_od": "2026-09-01",
    "archiwum_linie": 687,
-   "dopisano_linii": 7,
+   "dopisano_linii": 0,
    "gieldy": {
     "binance": {
      "status": "ok",
@@ -26508,7 +26362,7 @@
      "funding_n": 3,
      "oczekiwane_n": 3,
      "kompletny": true,
-     "ostatni_rate_proc": -0.000905,
+     "ostatni_rate_proc": 0.003265,
      "okres_rate": "8h",
      "oi_btc": 116836.583,
      "oi_usd": 5263198309.0,
@@ -26522,7 +26376,7 @@
      "funding_n": 3,
      "oczekiwane_n": 3,
      "kompletny": true,
-     "ostatni_rate_proc": 0.008258,
+     "ostatni_rate_proc": 0.005441,
      "okres_rate": "8h",
      "oi_btc": 31524.0619,
      "oi_usd": 1420080809.0,
@@ -26536,7 +26390,7 @@
      "funding_n": 3,
      "oczekiwane_n": 3,
      "kompletny": true,
-     "ostatni_rate_proc": 0.001871,
+     "ostatni_rate_proc": 0.004599,
      "okres_rate": "8h",
      "oi_btc": 71642.594,
      "oi_usd": 3227321186.0,
@@ -26550,7 +26404,7 @@
      "funding_n": 24,
      "oczekiwane_n": 24,
      "kompletny": true,
-     "ostatni_rate_proc": -0.000651,
+     "ostatni_rate_proc": 0.00125,
      "okres_rate": "1h",
      "oi_btc": 46917.5768,
      "oi_usd": 2113520479.0,
@@ -26564,7 +26418,7 @@
      "funding_n": 24,
      "oczekiwane_n": 24,
      "kompletny": true,
-     "ostatni_rate_proc": 0.000124,
+     "ostatni_rate_proc": 0.001712,
      "okres_rate": "1h",
      "oi_btc": 2581.8595,
      "oi_usd": 116306367.0,
@@ -27433,12 +27287,12 @@
   },
   "przeplywy": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:43+00:00",
+   "czas_utc": "2026-12-22T13:57:14+00:00",
    "zrodlo": "Binance klines (spot BTCUSDT 1h/1D + USDT-M perp 1h/1D; darmowe, bez kluczy)",
    "opis": "CVD = kontekst, nie sygnał. Delta = agresywny kup − agresywna sprzedaż (taker) z klines (2×takerBuyBaseVolume − volume); walidacja aggTrades: A15 06.12, doba 2026-12-05, oba rynki, różnica 0,00000%. share = Σdelta/Σvol. Kierunki i progi: badanie A15 §7 (zamrożone ex-ante).",
    "archiwum_od": "2026-09-01",
    "archiwum_linie": 224,
-   "dopisano_linii": 2,
+   "dopisano_linii": 0,
    "historia_dni": 90,
    "gielda": "binance (jedyna w MVP; OKX/Bybit/HL → A8c)",
    "progi": {
@@ -28427,68 +28281,68 @@
     ]
    }
   },
-  "_start_utc": "2026-12-22T07:05:22+00:00"
+  "_start_utc": "2026-12-22T13:56:41+00:00"
  },
  "swiezosc": {
   "fear_greed": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:22+00:00"
+   "czas_utc": "2026-12-22T13:56:42+00:00"
   },
   "rynek_globalny": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:23+00:00"
+   "czas_utc": "2026-12-22T13:56:43+00:00"
   },
   "ceny": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:23+00:00"
+   "czas_utc": "2026-12-22T13:56:43+00:00"
   },
   "szerokosc": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:24+00:00"
+   "czas_utc": "2026-12-22T13:56:44+00:00"
   },
   "futures": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:27+00:00"
+   "czas_utc": "2026-12-22T13:56:47+00:00"
   },
   "stablecoiny": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:27+00:00"
+   "czas_utc": "2026-12-22T13:56:47+00:00"
   },
   "etf": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:28+00:00"
+   "czas_utc": "2026-12-22T13:56:48+00:00"
   },
   "makro": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:29+00:00"
+   "czas_utc": "2026-12-22T13:56:49+00:00"
   },
   "tradingagents": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:30+00:00"
+   "czas_utc": "2026-12-22T13:56:50+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:39+00:00"
+   "czas_utc": "2026-12-22T13:57:10+00:00"
   },
   "przeplywy": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:43+00:00"
+   "czas_utc": "2026-12-22T13:57:14+00:00"
   },
   "ranking": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:01:10+00:00",
+   "czas_utc": "2026-12-22T13:52:55+00:00",
    "swieca_utc": "2026-12-21"
   },
   "hyperliquid": {
    "status": "ok",
-   "czas_utc": "2026-12-22T07:05:21+00:00",
+   "czas_utc": "2026-12-22T13:56:41+00:00",
    "bledy": {
     "swing_score": 0,
     "pozycje": 0,
-    "bez_fill_90d": 21,
+    "bez_fill_90d": 25,
     "przyklad": null
    }
   }
  },
- "czas_skanu_s": 331.2
+ "czas_skanu_s": 334.2
 }
