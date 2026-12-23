@@ -25940,6 +25940,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-22_mini",
+     "zmodyfikowano_utc": "2026-12-23T12:25:22+00:00",
+     "decyzja": "Hold",
+     "czas_min": 4.8,
+     "streszczenie": "**Rating**: Hold **Executive Summary**: Utrzymaj bieżącą ekspozycję na BTC-USD bez otwierania nowych pozycji długich ani krótkich. Zdefiniuj z góry dwa progi wejścia: zamknięcie RSI powyżej 50 uzasadnia próbną pozycję o wielkości 25–33% zamierzonej jednostki ze stop-lossem ~44 400 USD (1,5× ATR poniżej ceny wejścia); potwierdzające krzyżowanie MACD powyżej linii sygnału uzasadnia skalowanie do pełnej ekspozycji. Cel pierwszego oporu to 50 SMA na poziomie ~58 358 USD, z punktami pośrednimi przy 10 EMA (~46 529 USD) i górnym paśmie Bollingera (~50 922 USD). **Investment Thesis**: **Dlaczego Hold, a nie kierunek:** Analityk agresywny wskazuje na trzy realne sygnały: RSI wzrósł z 33,88 do 43,41 ",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-22_mini.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-20_onchain",
      "zmodyfikowano_utc": "2026-12-21T14:48:53+00:00",
      "decyzja": "Underweight",
@@ -25970,18 +25978,10 @@
      "czas_min": 12.6,
      "streszczenie": "**Rating**: Underweight **Executive Summary**: **Rating**: Underweight Zmniejsz długą ekspozycję w BTC-USD do ok. 50% standardowej alokacji. Około połowę redukcji zrób teraz (ok. 47 586 USD), a resztę na odbiciach w strefie 49 000–50 000 USD. Nie otwieraj nowych długich pozycji. Jeśli dzienne zamknięcie wypadnie poniżej 45 000 USD przy rosnącym wolumenie, zejdź do ok. 25% alokacji. Krótką pozycję dopuszczam tylko po potwierdzeniu (dwa dzienne zamknięcia poniżej 10 EMA 48 866 USD przy wolumenie >20B USD), maksymalnie 0,5–1% portfela, ze stopem dobranym do ATR, a nie ciasnym. Horyzont to 2–6 tygodni. Dźwignię ogranicz do zera lub prawie zera przed 18 stycznia (OCC/GENIUS) i FOMC 21–22 stycznia",
      "raport_html": "/export/raporty/BTC-USD_2026-12-14_onchain.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-12-10_mini",
-     "zmodyfikowano_utc": "2026-12-11T20:51:03+00:00",
-     "decyzja": "Sell",
-     "czas_min": 4.0,
-     "streszczenie": "**Rating**: Sell **Executive Summary**: BTC-USD pozostaje w wyraźnym trendzie spadkowym; rekomendacja to **SELL**: trimuj ekspozycję LONG stopniowo na odbiciach w stronę 50,064 USD (10-EMA), nie dokładaj w oversold i unikaj agresywnych wejść w długą. Dla traderów z instrumentami pochodnymi dopuszczalna jest tylko kontrolowana pozycja krótka (maks. 25–40% standardowej alokacji na ryzyko) otwierana po weryfikacji, że odbicie nie wybiega powyżej 50,064.89 USD, ze stop-loss na 54,990.22 USD (20-SMA). Cele dla krót: 42,126.78 USD (dolna wstęga Bollingera), a przy jej przełamaniu 38,000 USD; weryfikuj aktualną cenę i płynność przed wykonaniem, bo raport nie zawiera danych o opłatach. **Investment ",
-     "raport_html": "/export/raporty/BTC-USD_2026-12-10_mini.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-23T07:05:20+00:00"
+   "czas_utc": "2026-12-23T12:25:22+00:00"
   },
   "wielogieldowe": {
    "status": "ok",
