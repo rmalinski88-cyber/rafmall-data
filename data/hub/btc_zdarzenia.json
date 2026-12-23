@@ -1,9 +1,73 @@
 {
  "historia_pelna":true,
- "monitor_utc":"2026-12-22T16:01:00+00:00",
+ "monitor_utc":"2026-12-23T06:35:00+00:00",
  "wersja":2,
- "wygenerowano_utc":"2026-12-22T16:01:00+00:00",
+ "wygenerowano_utc":"2026-12-23T06:35:00+00:00",
  "zdarzenia":[
+  {
+   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "blok":981265,
+   "czas_utc":"2026-12-23T03:23:55+00:00",
+   "kwota_btc":12.1322,
+   "txid":"bee21fcde4f69847d363a5158fdeac5ea99c9363f994c8b0c1e2978676ac1a35",
+   "typ":"external_inflow"
+  },
+  {
+   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "blok":981263,
+   "czas_utc":"2026-12-23T02:36:44+00:00",
+   "kwota_btc":2.3302,
+   "txid":"266714a5698e6603057372c98323c5f43f3ab04df076b76f068bf42371078099",
+   "typ":"external_inflow"
+  },
+  {
+   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "blok":981239,
+   "czas_utc":"2026-12-22T22:53:33+00:00",
+   "kwota_btc":1.8131,
+   "txid":"e7c9dec8b1814330764d1bbdd9c0255709e0079d58d9966db8a4b2af88d90082",
+   "typ":"external_inflow"
+  },
+  {
+   "adres":"39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
+   "blok":981237,
+   "czas_utc":"2026-12-22T22:39:48+00:00",
+   "kwota_btc":-500.0,
+   "txid":"cf394f947907762f6bf5d79426c044f96615481db8e5ddd09936ed7816be6e93",
+   "typ":"external_outflow"
+  },
+  {
+   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "blok":981233,
+   "czas_utc":"2026-12-22T21:55:33+00:00",
+   "kwota_btc":4.77,
+   "txid":"c43b9c96d9f3c8eb44f40ef9a0c649db28e45661cea6f7cf1ba194915fa13513",
+   "typ":"external_inflow"
+  },
+  {
+   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
+   "blok":981205,
+   "czas_utc":"2026-12-22T18:17:43+00:00",
+   "kwota_btc":2.3219,
+   "txid":"29eee394a1285f94bf2af6d57f1040e2c6ebf2cd88bb2afb67d139971790c5d6",
+   "typ":"external_inflow"
+  },
+  {
+   "adres":"39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
+   "blok":981200,
+   "czas_utc":"2026-12-22T17:59:54+00:00",
+   "kwota_btc":-2.4991,
+   "txid":"5c9f1d74ee92f9e785b52022c40ddd9cd076aa1a1802b0ea67478aa0f5434148",
+   "typ":"external_outflow"
+  },
+  {
+   "adres":"39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
+   "blok":981199,
+   "czas_utc":"2026-12-22T17:50:48+00:00",
+   "kwota_btc":-0.001,
+   "txid":"268f1a6ec482662ee314d4542f8e7033402ecac9bb4df6853b52b973379cfb78",
+   "typ":"churn"
+  },
   {
    "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
    "blok":981161,
@@ -418,70 +482,6 @@
    "czas_utc":"2026-12-19T02:03:12+00:00",
    "kwota_btc":1.028,
    "txid":"8955715317cf5796a58cdafde2c14d02b0cd0784c440a13fe66274d88cfcb420",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"bc1qwnv620ne98zvpmf373skwr9v6dlv0jnwdj9s4f",
-   "blok":980718,
-   "czas_utc":"2026-12-18T22:18:01+00:00",
-   "kwota_btc":5.9241,
-   "txid":"26b599e980373c7b3273971f207590a624208ecaf08c0c5edbbe7d19885d10c4",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"bc1qy3uw2kk45uj9vsy52rjfhydm2tnd6hreu8vha3",
-   "blok":980698,
-   "czas_utc":"2026-12-18T18:23:06+00:00",
-   "kwota_btc":4000.0,
-   "txid":"e6d26a8ed6391296ee940683c5faa9ce8e66546758227c0f7e20abd298432cea",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980689,
-   "czas_utc":"2026-12-18T16:28:58+00:00",
-   "kwota_btc":1.8519,
-   "txid":"04ac3cf35519106e59210431bea9220c1b839da7bf151ae5b78b07b0b31affb6",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980683,
-   "czas_utc":"2026-12-18T15:41:18+00:00",
-   "kwota_btc":3.1418,
-   "txid":"6bd76128a88e1a85c53dafb54ed061c6c635ad22fda340d6c7e631f080cd8149",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980682,
-   "czas_utc":"2026-12-18T15:30:47+00:00",
-   "kwota_btc":9.0175,
-   "txid":"8af0e585700fae3861d7130c9cd1c43541e9e51b39e9a8cc415829f560f6c4b3",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980678,
-   "czas_utc":"2026-12-18T14:23:58+00:00",
-   "kwota_btc":2.1184,
-   "txid":"2086ad84ebc3ba84a4f0d1cf3548eac3c245721480d9a407739cbe18391d717f",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980676,
-   "czas_utc":"2026-12-18T14:20:55+00:00",
-   "kwota_btc":8.6107,
-   "txid":"aec11808b13eda6b73b6c44b80a7839b80abebf110973f73f871fead401370f9",
-   "typ":"external_inflow"
-  },
-  {
-   "adres":"1EoGpcfUVYtLqptk2C8y31brTGfow3PJFM",
-   "blok":980675,
-   "czas_utc":"2026-12-18T14:17:40+00:00",
-   "kwota_btc":16.914,
-   "txid":"d319bd06e0f81b347b84e6e0a43ab578cc3eebf860df36743b765a4395876bab",
    "typ":"external_inflow"
   }
  ],
