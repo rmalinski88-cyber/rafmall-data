@@ -25940,6 +25940,14 @@
    "opis": "Ostatnie raporty analizy BTC przez zespół agentów (rynek, sentyment, newsy, on-chain, debata, ryzyko). Opinia modelu językowego, nie sygnał zbacktestowany.",
    "raporty": [
     {
+     "nazwa": "BTC-USD_2026-12-24_mini",
+     "zmodyfikowano_utc": "2026-12-25T12:18:30+00:00",
+     "decyzja": "Underweight",
+     "czas_min": 3.8,
+     "streszczenie": "**Rating**: Underweight **Executive Summary**: Zredukuj ekspozycję w BTC-USD o 50-70%, zachowując 30-50% pozycji jako nieufajający hedge. Dla istniejącej pozycji wykonaj sells w strefie 50 000-50 500 USD; nie otwieraj nowych pozycji ani shortów do momentu dziennego zamknięcia powyżej 50 500 USD z RSI > 60 i wolumenem. Twardy stop dla zredukowanej pozycji ok. 47 000-47 500 USD; wycinek z z 43 000 USD otwiera cele 38 000-40 000 USD. Horyzont decyzji: 2-6 tygodni. **Investment Thesis**: Wszystkie trzy strony sporu — agresywny, konserwatywny i neutralny — konwergują na redukcję ekspozycji, choć różnią się co do skali, co decyduje o podjęciu decyzji w kierunku zbycia. Agresywny analityk ma rację ",
+     "raport_html": "/export/raporty/BTC-USD_2026-12-24_mini.html"
+    },
+    {
      "nazwa": "BTC-USD_2026-12-22_mini",
      "zmodyfikowano_utc": "2026-12-23T12:25:22+00:00",
      "decyzja": "Hold",
@@ -25970,18 +25978,10 @@
      "czas_min": 4.2,
      "streszczenie": "**Rating**: Underweight **Executive Summary**: Sprzedaj 40–50% pozycji BTC-USD na obecnych poziomach (~44,234 USD) w celu zmniejszenia ekspozycji na dalsze spadki strukturalne; utrzymaj 5–6% alokacji jako hedging zabezpieczający przed możliwym rebound. Obserwuj przez 3–5 dni sygnały potwierdzenia (RSI powyżej 40, cena powyżej 10 EMA na wolumenie ponad 50 miliardów USD, MACD histogram dodatni) przed podjęciem decyzji o ponownym wejściu. **Investment Thesis**: Agresywny analityk słusznie wskazuje na kapitulacyjne wolumeny (137 miliardów USD 3 grudnia) i ekstremalne wyprzedanie (RSI 27,65), tradycyjnie poprzedzające lokalne odbicia. Jednak jego pewność, że dziś jest dno, ignoruje kluczową rzecz",
      "raport_html": "/export/raporty/BTC-USD_2026-12-15_mini.html"
-    },
-    {
-     "nazwa": "BTC-USD_2026-12-14_onchain",
-     "zmodyfikowano_utc": "2026-12-15T01:02:24+00:00",
-     "decyzja": "Underweight",
-     "czas_min": 12.6,
-     "streszczenie": "**Rating**: Underweight **Executive Summary**: **Rating**: Underweight Zmniejsz długą ekspozycję w BTC-USD do ok. 50% standardowej alokacji. Około połowę redukcji zrób teraz (ok. 47 586 USD), a resztę na odbiciach w strefie 49 000–50 000 USD. Nie otwieraj nowych długich pozycji. Jeśli dzienne zamknięcie wypadnie poniżej 45 000 USD przy rosnącym wolumenie, zejdź do ok. 25% alokacji. Krótką pozycję dopuszczam tylko po potwierdzeniu (dwa dzienne zamknięcia poniżej 10 EMA 48 866 USD przy wolumenie >20B USD), maksymalnie 0,5–1% portfela, ze stopem dobranym do ATR, a nie ciasnym. Horyzont to 2–6 tygodni. Dźwignię ogranicz do zera lub prawie zera przed 18 stycznia (OCC/GENIUS) i FOMC 21–22 stycznia",
-     "raport_html": "/export/raporty/BTC-USD_2026-12-14_onchain.html"
     }
    ],
    "status": "ok",
-   "czas_utc": "2026-12-23T12:25:22+00:00"
+   "czas_utc": "2026-12-25T12:18:30+00:00"
   },
   "wielogieldowe": {
    "status": "ok",

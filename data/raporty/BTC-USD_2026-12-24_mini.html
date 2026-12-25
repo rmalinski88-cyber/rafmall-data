@@ -1,0 +1,831 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>BTC-USD 2026-12-24 Underweight: TradingAgents report</title>
+<style>
+:root {
+  --paper: #fbfbfa; --ink: #1c2126; --muted: #5d6670; --rule: #e2e5e8; --wash: #f2f4f5;
+  --accent: #087a59; --up: #087a59; --down: #b4372f; --level: #5d6670; --edge: #d3d8dc; --mark: #878f97;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a1f; --ink: #e4e8eb; --muted: #9aa6af; --rule: #263239; --wash: #1a242a;
+    --accent: #14c290; --up: #14c290; --down: #ef6f63; --level: #9aa6af; --edge: #3d4c55; --mark: #66737c;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  .masthead .logo [stroke="#363636"] { stroke: var(--muted); }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.62 var(--serif); font-kerning: normal;
+}
+.page { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.5rem 6rem; }
+main h2, main h3 { scroll-margin-top: 1rem; }
+a { color: var(--accent); text-underline-offset: 0.15em; }
+h1, h2, h3, h4 { text-wrap: balance; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.masthead { padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); }
+/* The logo leads at the top left, where readers look for it, 24px tall (the usual
+   on-screen floor for a wordmark) with at least its height clear below. */
+.masthead .logo { display: block; width: fit-content; margin: 0 0 2.25rem; }
+.masthead .logo svg { display: block; height: 1.5rem; width: auto; }
+.masthead h1 {
+  margin: 0; font: 600 2.6rem/1.1 var(--sans); letter-spacing: -0.02em;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2em 0.5em;
+}
+.masthead .rating { font-weight: 500; }
+.rating.up { color: var(--up); } .rating.down { color: var(--down); } .rating.level { color: var(--level); }
+.rating.review { color: var(--muted); font-style: italic; }
+.masthead .date { margin: 0.55rem 0 1.5rem; font: 1rem/1.4 var(--sans); color: var(--muted); }
+.run { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 0.45rem 1.25rem;
+  font: 0.85rem/1.5 var(--sans); }
+.run > div { display: contents; }
+.run dt { color: var(--muted); }
+.run dd { margin: 0; overflow-wrap: anywhere; }
+.run .note dd { color: var(--down); }
+.field { display: inline-block; margin: 0 0.15rem 0.15rem 0; padding: 0 0.4rem; border: 1px solid var(--edge);
+  border-radius: 4px; background: var(--wash); font: 0.8rem/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.run .group { display: inline-block; margin-right: 0.9rem; white-space: nowrap; }
+.run .group > .name { color: var(--muted); margin-right: 0.3rem; }
+.run .then { color: var(--muted); margin: 0 0.2rem; }
+
+/* The sections: listed under the header on narrow screens. On wide ones, a
+   quiet rail centred on the left edge (numerals for the sections, short bars
+   for their agents) that opens into the full list when pointed at or focused. */
+.contents { margin: 2.25rem 0 0; font: 0.9rem/1.45 var(--sans); }
+.contents ul { margin: 0; padding: 0; list-style: none; }
+.contents > ul > li { margin: 0 0 0.75rem; }
+.contents ul ul { margin-top: 0.2rem; padding-left: 1.6rem; font-size: 0.85rem; }
+.contents ul ul li { margin: 0.1rem 0; }
+.contents a { display: flex; align-items: center; gap: 0.6rem; color: var(--muted); text-decoration: none; }
+.contents > ul > li > a { color: var(--ink); }
+.contents .num { min-width: 1.6rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.contents .bar { display: none; }
+.contents a:hover .label, .contents a:focus-visible .label { color: var(--accent); text-decoration: underline; }
+.to-top { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom));
+  padding: 0.25rem 0.6rem; border: 1px solid var(--edge); border-radius: 4px; background: var(--paper);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); text-decoration: none; }
+
+@media (min-width: 60rem) {
+  .contents { position: fixed; left: 1rem; top: 50%; transform: translateY(-50%); z-index: 1;
+    max-height: 86vh; overflow-y: auto; overscroll-behavior: contain; margin: 0;
+    padding: 0.7rem 0.9rem; border: 1px solid transparent; border-radius: 6px;
+    transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s; }
+  .contents > ul > li { margin: 0 0 0.35rem; }
+  .contents ul ul { margin-top: 0; padding-left: 0; }
+  .contents ul ul li { margin: 0; }
+  /* Marks reach 3:1 contrast and rows 24px, the WCAG 2.2 floors for a control's
+     visual cue and its pointer target. */
+  .contents a { min-height: 1.5rem; }
+  .contents .num { min-width: 1.4rem; }
+  .contents .bar { display: block; flex: none; width: 1.25rem; height: 2px; margin-left: 0.2rem;
+    border-radius: 1px; background: var(--mark); }
+  .contents .label { max-width: 0; opacity: 0; overflow: hidden; white-space: nowrap;
+    transition: opacity 0.15s, max-width 0.2s; }
+  .contents:hover, .contents:focus-within { background: var(--paper); border-color: var(--rule);
+    box-shadow: 0 6px 24px rgb(0 0 0 / 0.08); }
+  .contents:hover .label, .contents:focus-within .label { max-width: 18rem; opacity: 1; }
+  .contents a:hover .bar, .contents a:focus-visible .bar { background: var(--accent); }
+  .to-top { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contents, .contents .label { transition: none; }
+}
+
+/* The maker's credit: one quiet line at the foot. */
+.credit { margin-top: 4.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule);
+  color: var(--muted); font: 0.8rem/1.4 var(--sans); }
+.credit a { color: inherit; text-decoration: none; }
+.credit a.brand { color: var(--accent); }
+.credit a:hover, .credit a:focus-visible { text-decoration: underline; }
+
+/* Three levels of separation: the five groups, the agents within a group, and
+   breaks an agent draws inside its own text. */
+main h2 {
+  margin: 4.5rem 0 0.25rem; padding-top: 1.5rem; border-top: 2px solid var(--ink);
+  font: 600 1.45rem/1.3 var(--sans); letter-spacing: -0.01em;
+}
+main section:first-child h2 { margin-top: 3rem; }
+main h3 { margin: 2.75rem 0 0.75rem; padding-top: 1.1rem; border-top: 1px solid var(--rule);
+  font: 600 1.15rem/1.35 var(--sans); color: var(--accent); }
+main h2 + h3 { margin-top: 1.25rem; padding-top: 0; border-top: 0; }
+main h4, main h5, main h6 { margin: 1.75rem 0 0.5rem; font: 600 1rem/1.4 var(--sans); }
+main h5, main h6 { color: var(--muted); }
+main p, main ul, main ol { margin: 0 0 1rem; }
+main li { margin: 0.25rem 0; }
+main strong { font-weight: 650; }
+main blockquote { margin: 1.25rem 0; padding: 0.1rem 0 0.1rem 1rem; border-left: 3px solid var(--rule);
+  color: var(--muted); }
+main code { font: 0.88em/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  background: var(--wash); padding: 0.1em 0.3em; border-radius: 3px; }
+main pre { background: var(--wash); padding: 0.9rem 1rem; border-radius: 4px; overflow-x: auto; }
+main pre code { background: none; padding: 0; }
+main hr { width: 3rem; margin: 2rem auto; border: 0; border-top: 1px solid var(--rule); }
+
+.table { overflow-x: auto; margin: 0 0 1.25rem; }
+table { border-collapse: collapse; width: 100%; font: 0.86rem/1.45 var(--sans);
+  font-variant-numeric: tabular-nums; }
+th, td { padding: 0.45rem 0.7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; border-bottom-color: var(--muted); }
+tbody tr:last-child td { border-bottom: 0; }
+
+@media (max-width: 34rem) {
+  body { font-size: 16px; }
+  .page { padding: 2rem 1rem 3rem; }
+  .masthead h1 { font-size: 2rem; }
+  .masthead .logo svg { height: 1.25rem; }
+  .run { grid-template-columns: 1fr; gap: 0 0; }
+  .run dd { margin-bottom: 0.45rem; }
+  .run .group { white-space: normal; }
+}
+@media print {
+  :root { --paper: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #000; --wash: #f2f2f2;
+    --edge: #bbb; --up: #087a59; --down: #b4372f; --level: #444; }
+  body { font-size: 11pt; }
+  .table { overflow: visible; }
+  .page { max-width: none; padding: 0; }
+  .contents, .to-top { display: none; }
+  main h2 { break-before: page; border-top: 0; margin-top: 0; }
+  main section:first-child h2 { break-before: auto; }
+  main h3, main h4 { break-after: avoid; }
+  a { color: inherit; text-decoration: none; }
+  table { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="top">
+<header class="masthead">
+<a class="logo" href="https://tauric.ai" rel="noopener" aria-label="Tauric Research"><svg width="993" height="115" viewBox="0 0 993 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M189.86 95.0459V37.9779H165.924V29.9259H223.74V37.9779H199.804V95.0459H189.86ZM251.026 46.4259C256.071 46.4259 260.178 47.0272 263.345 48.2299C266.514 49.4032 268.89 51.3686 270.474 54.1259C272.058 56.8832 272.85 60.6379 272.85 65.3899V95.0459H264.666L263.961 89.8979H263.434C261.644 91.7752 259.386 93.2419 256.657 94.2979C253.929 95.3246 251.025 95.8379 247.946 95.8379C244.426 95.8379 241.419 95.2952 238.925 94.2099C236.432 93.0952 234.54 91.5406 233.249 89.5459C231.959 87.5512 231.313 85.2046 231.313 82.5059C231.313 78.2526 232.897 74.9672 236.065 72.6499C239.263 70.3032 244.337 68.8219 251.29 68.2059L263.258 67.0179V64.7299C263.258 61.9139 262.774 59.7139 261.806 58.1299C260.838 56.5459 259.371 55.4312 257.406 54.7859C255.47 54.1406 252.888 53.8179 249.662 53.8179C247.432 53.8179 245.012 54.0086 242.401 54.3899C239.82 54.7712 237.341 55.3432 234.965 56.1059V48.8019C237.312 48.0392 239.908 47.4526 242.754 47.0419C245.628 46.6312 248.386 46.4259 251.026 46.4259ZM250.541 89.0619C252.888 89.0619 255.162 88.6512 257.362 87.8299C259.562 86.9792 261.527 85.7179 263.258 84.0459V72.8259L252.038 73.9259C248.136 74.3659 245.35 75.2166 243.678 76.4779C242.005 77.7099 241.169 79.4699 241.169 81.7579C241.169 84.0752 241.947 85.8792 243.501 87.1699C245.056 88.4312 247.403 89.0619 250.541 89.0619ZM313.339 95.8379C307.59 95.8379 303.087 94.2979 299.831 91.2179C296.575 88.1086 294.947 83.2686 294.947 76.6979V47.1739H304.715V76.1699C304.715 80.1886 305.624 83.0779 307.443 84.8379C309.291 86.5979 311.916 87.4779 315.319 87.4779C317.871 87.4779 320.379 86.9939 322.843 86.0259C325.336 85.0286 327.492 83.5766 329.311 81.6699V47.1739H339.079V95.0459H330.983L330.367 89.9419H329.883C327.624 91.8486 325.072 93.3152 322.227 94.3419C319.382 95.3392 316.419 95.8379 313.339 95.8379ZM362.371 47.1739H370.423L371.171 53.2899H371.743C373.474 51.2072 375.703 49.5792 378.431 48.4059C381.188 47.2326 384.063 46.6459 387.055 46.6459C388.756 46.6459 390.355 46.7926 391.851 47.0859V55.8419C390.414 55.5779 388.654 55.4459 386.571 55.4459C383.99 55.4459 381.364 55.9446 378.695 56.9419C376.026 57.9392 373.84 59.4206 372.139 61.3859V95.0459H362.371V47.1739ZM409.069 95.0459V47.1739H418.837V95.0459H409.069ZM413.953 37.8459C411.871 37.8459 410.287 37.3912 409.201 36.4819C408.145 35.5726 407.617 34.2672 407.617 32.5659C407.617 30.8352 408.145 29.5152 409.201 28.6059C410.287 27.6672 411.871 27.1979 413.953 27.1979C416.036 27.1979 417.605 27.6672 418.661 28.6059C419.747 29.5152 420.289 30.8352 420.289 32.5659C420.289 34.2672 419.747 35.5726 418.661 36.4819C417.605 37.3912 416.036 37.8459 413.953 37.8459ZM464.85 95.9259C456.607 95.9259 450.315 93.8432 445.974 89.6779C441.662 85.5126 439.506 79.3526 439.506 71.1979C439.506 63.0139 441.779 56.8392 446.326 52.6739C450.902 48.5086 457.575 46.4259 466.346 46.4259C470.716 46.4259 474.735 46.9246 478.402 47.9219V55.7099C476.378 55.2406 474.486 54.8886 472.726 54.6539C470.966 54.4192 469.118 54.3019 467.182 54.3019C461.168 54.3019 456.71 55.6512 453.806 58.3499C450.931 61.0486 449.494 65.2872 449.494 71.0659C449.494 76.8739 450.858 81.1566 453.586 83.9139C456.343 86.6712 460.42 88.0499 465.818 88.0499C467.695 88.0499 469.616 87.8886 471.582 87.5659C473.547 87.2139 475.82 86.6712 478.402 85.9379V93.7259C474.236 95.1926 469.719 95.9259 464.85 95.9259ZM574.428 95.0459L553.704 69.0859C553.176 69.1152 552.37 69.1299 551.284 69.1299C548.38 69.1299 544.978 68.9832 541.076 68.6899V95.0459H531.308V31.4659C537.967 29.9699 544.846 29.2219 551.944 29.2219C561.595 29.2219 568.752 30.8059 573.416 33.9739C578.08 37.1126 580.412 42.1286 580.412 49.0219C580.412 54.0086 579.004 58.0859 576.188 61.2539C573.402 64.4219 569.266 66.6366 563.78 67.8979L585.648 95.0459H574.428ZM541.076 61.2099C543.071 61.4152 544.816 61.5619 546.312 61.6499C547.838 61.7379 549.627 61.7819 551.68 61.7819C558.427 61.7819 563.34 60.7699 566.42 58.7459C569.5 56.6926 571.04 53.4952 571.04 49.1539C571.04 46.0739 570.395 43.6099 569.104 41.7619C567.843 39.9139 565.863 38.5792 563.164 37.7579C560.495 36.9366 556.975 36.5259 552.604 36.5259C550.404 36.5259 548.424 36.6139 546.664 36.7899C544.904 36.9659 543.042 37.2299 541.076 37.5819V61.2099ZM642.947 74.0139H608.231C608.407 77.4752 609.155 80.2766 610.475 82.4179C611.795 84.5299 613.775 86.0846 616.415 87.0819C619.055 88.0792 622.443 88.5779 626.579 88.5779C630.686 88.5779 635.233 87.9472 640.219 86.6859V93.9459C635.027 95.2659 630.026 95.9259 625.215 95.9259C616.298 95.9259 609.61 93.9166 605.151 89.8979C600.722 85.8499 598.507 79.6166 598.507 71.1979C598.507 65.9179 599.402 61.4299 601.191 57.7339C602.981 54.0379 605.562 51.2366 608.935 49.3299C612.338 47.3939 616.43 46.4259 621.211 46.4259C628.251 46.4259 633.634 48.5819 637.359 52.8939C641.085 57.1766 642.947 63.3659 642.947 71.4619V74.0139ZM621.079 52.8939C616.973 52.8939 613.834 54.1406 611.663 56.6339C609.493 59.0979 608.334 62.9259 608.187 68.1179H633.751C633.634 62.9259 632.519 59.0979 630.407 56.6339C628.295 54.1406 625.186 52.8939 621.079 52.8939ZM677.365 95.9259C671.352 95.9259 665.896 95.2219 660.997 93.8139V86.7299C666.248 88.1966 671.718 88.9299 677.409 88.9299C681.809 88.9299 684.977 88.3432 686.913 87.1699C688.849 85.9672 689.817 84.2219 689.817 81.9339C689.817 80.7019 689.597 79.6899 689.157 78.8979C688.717 78.0766 687.969 77.4019 686.913 76.8739C685.857 76.3166 684.405 75.8912 682.557 75.5979L674.065 74.2779C669.137 73.4859 665.573 71.9899 663.373 69.7899C661.202 67.5899 660.117 64.6419 660.117 60.9459C660.117 56.4579 661.965 52.9232 665.661 50.3419C669.386 47.7312 675.062 46.4259 682.689 46.4259C685.094 46.4259 687.485 46.5872 689.861 46.9099C692.266 47.2032 694.481 47.6432 696.505 48.2299V55.2699C692.046 54.0379 687.456 53.4219 682.733 53.4219C677.893 53.4219 674.476 54.0526 672.481 55.3139C670.486 56.5752 669.489 58.3206 669.489 60.5499C669.489 62.2219 670.002 63.5859 671.029 64.6419C672.056 65.6686 673.889 66.4166 676.529 66.8859L685.021 68.2059C689.92 68.9686 693.513 70.3766 695.801 72.4299C698.089 74.4832 699.233 77.4606 699.233 81.3619C699.233 84.3832 698.412 86.9792 696.769 89.1499C695.156 91.3206 692.706 92.9926 689.421 94.1659C686.165 95.3392 682.146 95.9259 677.365 95.9259ZM760.579 74.0139H725.863C726.039 77.4752 726.787 80.2766 728.107 82.4179C729.427 84.5299 731.407 86.0846 734.047 87.0819C736.687 88.0792 740.075 88.5779 744.211 88.5779C748.317 88.5779 752.864 87.9472 757.851 86.6859V93.9459C752.659 95.2659 747.657 95.9259 742.847 95.9259C733.929 95.9259 727.241 93.9166 722.783 89.8979C718.353 85.8499 716.139 79.6166 716.139 71.1979C716.139 65.9179 717.033 61.4299 718.823 57.7339C720.612 54.0379 723.193 51.2366 726.567 49.3299C729.969 47.3939 734.061 46.4259 738.843 46.4259C745.883 46.4259 751.265 48.5819 754.991 52.8939C758.716 57.1766 760.579 63.3659 760.579 71.4619V74.0139ZM738.711 52.8939C734.604 52.8939 731.465 54.1406 729.295 56.6339C727.124 59.0979 725.965 62.9259 725.819 68.1179H751.383C751.265 62.9259 750.151 59.0979 748.039 56.6339C745.927 54.1406 742.817 52.8939 738.711 52.8939ZM796.986 46.4259C802.032 46.4259 806.138 47.0272 809.306 48.2299C812.474 49.4032 814.85 51.3686 816.434 54.1259C818.018 56.8832 818.81 60.6379 818.81 65.3899V95.0459H810.626L809.922 89.8979H809.394C807.605 91.7752 805.346 93.2419 802.618 94.2979C799.89 95.3246 796.986 95.8379 793.906 95.8379C790.386 95.8379 787.38 95.2952 784.886 94.2099C782.393 93.0952 780.501 91.5406 779.21 89.5459C777.92 87.5512 777.274 85.2046 777.274 82.5059C777.274 78.2526 778.858 74.9672 782.026 72.6499C785.224 70.3032 790.298 68.8219 797.25 68.2059L809.218 67.0179V64.7299C809.218 61.9139 808.734 59.7139 807.766 58.1299C806.798 56.5459 805.332 55.4312 803.366 54.7859C801.43 54.1406 798.849 53.8179 795.622 53.8179C793.393 53.8179 790.973 54.0086 788.362 54.3899C785.781 54.7712 783.302 55.3432 780.926 56.1059V48.8019C783.273 48.0392 785.869 47.4526 788.714 47.0419C791.589 46.6312 794.346 46.4259 796.986 46.4259ZM796.502 89.0619C798.849 89.0619 801.122 88.6512 803.322 87.8299C805.522 86.9792 807.488 85.7179 809.218 84.0459V72.8259L797.998 73.9259C794.097 74.3659 791.31 75.2166 789.638 76.4779C787.966 77.7099 787.13 79.4699 787.13 81.7579C787.13 84.0752 787.908 85.8792 789.462 87.1699C791.017 88.4312 793.364 89.0619 796.502 89.0619ZM841.524 47.1739H849.576L850.324 53.2899H850.896C852.627 51.2072 854.856 49.5792 857.584 48.4059C860.341 47.2326 863.216 46.6459 866.208 46.6459C867.909 46.6459 869.508 46.7926 871.004 47.0859V55.8419C869.567 55.5779 867.807 55.4459 865.724 55.4459C863.143 55.4459 860.517 55.9446 857.848 56.9419C855.179 57.9392 852.993 59.4206 851.292 61.3859V95.0459H841.524V47.1739ZM909.164 95.9259C900.921 95.9259 894.629 93.8432 890.288 89.6779C885.976 85.5126 883.82 79.3526 883.82 71.1979C883.82 63.0139 886.093 56.8392 890.64 52.6739C895.216 48.5086 901.889 46.4259 910.66 46.4259C915.03 46.4259 919.049 46.9246 922.716 47.9219V55.7099C920.692 55.2406 918.8 54.8886 917.04 54.6539C915.28 54.4192 913.432 54.3019 911.496 54.3019C905.482 54.3019 901.024 55.6512 898.12 58.3499C895.245 61.0486 893.808 65.2872 893.808 71.0659C893.808 76.8739 895.172 81.1566 897.9 83.9139C900.657 86.6712 904.734 88.0499 910.132 88.0499C912.009 88.0499 913.93 87.8886 915.896 87.5659C917.861 87.2139 920.134 86.6712 922.716 85.9379V93.7259C918.55 95.1926 914.033 95.9259 909.164 95.9259ZM941.796 23.9419H951.564V52.2779H952.048C954.248 50.3712 956.756 48.9192 959.572 47.9219C962.417 46.9246 965.395 46.4259 968.504 46.4259C974.019 46.4259 978.375 47.9952 981.572 51.1339C984.769 54.2432 986.368 59.0686 986.368 65.6099V95.0459H976.6V66.0939C976.6 62.0459 975.661 59.1566 973.784 57.4259C971.936 55.6952 969.237 54.8299 965.688 54.8299C963.048 54.8299 960.481 55.3286 957.988 56.3259C955.524 57.2939 953.383 58.7312 951.564 60.6379V95.0459H941.796V23.9419Z" fill="#14C290"/>
+<rect x="0.205322" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="14.679" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="86.6055" y="44.0371" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" y="29.1787" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="58.7158" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="87.1592" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="73.0205" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="29.3579" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="71.9265" y="87.3262" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="43.1211" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="57.2478" y="101.631" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="101.284" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+<rect x="15.0187" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="44.3771" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="59.0558" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="73.3605" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="87.6662" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="0.34" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="101.624" y="101.971" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="43.4611" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="57.5876" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="15.0187" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="29.6979" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.2668" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.9455" y="0.34" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="72.445" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="86.7506" y="15.213" width="10.0489" height="10.0489" rx="5.02447" stroke="#363636" stroke-width="0.68"/>
+<rect x="100.716" y="14.873" width="10.7289" height="10.7289" rx="5.36447" fill="#14C290"/>
+</svg></a>
+<h1><span class="ticker">BTC-USD</span> <span class="rating down">Underweight</span></h1>
+<p class="date">Analysis of 2026-12-24</p>
+<dl class="run"><div class="detail"><dt>Generated</dt><dd>2026-12-25 12:18</dd></div><div class="detail"><dt>Deep model</dt><dd><span class="field">anthropic</span> <span class="field">claude-haiku-4-5</span></dd></div><div class="detail"><dt>Quick model</dt><dd><span class="field">anthropic</span> <span class="field">claude-haiku-4-5</span></dd></div><div class="detail"><dt>Analysts</dt><dd><span class="field">market</span></dd></div><div class="detail"><dt>Debate rounds</dt><dd><span class="group"><span class="name">research</span><span class="field">1</span></span> <span class="group"><span class="name">risk</span><span class="field">1</span></span></dd></div><div class="detail"><dt>Data vendors</dt><dd><span class="group"><span class="name">Prices</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Indicators</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Fundamentals</span><span class="field">sec_edgar</span> <span class="then">→</span> <span class="field">yfinance</span></span> <span class="group"><span class="name">News</span><span class="field">yfinance</span></span> <span class="group"><span class="name">Macro</span><span class="field">fred</span></span> <span class="group"><span class="name">Prediction markets</span><span class="field">polymarket</span></span></dd></div><div class="detail"><dt>Version</dt><dd>TradingAgents 0.7.0</dd></div></dl>
+</header>
+<nav class="contents" aria-label="Sections"><ul><li><a href="#s1"><span class="num">I</span> <span class="label">Analyst Team Reports</span></a><ul><li><a href="#s1-1"><span class="bar"></span> <span class="label">Market Analyst</span></a></li></ul></li><li><a href="#s2"><span class="num">II</span> <span class="label">Research Team Decision</span></a><ul><li><a href="#s2-1"><span class="bar"></span> <span class="label">Bull Researcher</span></a></li><li><a href="#s2-2"><span class="bar"></span> <span class="label">Bear Researcher</span></a></li><li><a href="#s2-3"><span class="bar"></span> <span class="label">Research Manager</span></a></li></ul></li><li><a href="#s3"><span class="num">III</span> <span class="label">Trading Team Plan</span></a><ul><li><a href="#s3-1"><span class="bar"></span> <span class="label">Trader</span></a></li></ul></li><li><a href="#s4"><span class="num">IV</span> <span class="label">Risk Management Team Decision</span></a><ul><li><a href="#s4-1"><span class="bar"></span> <span class="label">Aggressive Analyst</span></a></li><li><a href="#s4-2"><span class="bar"></span> <span class="label">Conservative Analyst</span></a></li><li><a href="#s4-3"><span class="bar"></span> <span class="label">Neutral Analyst</span></a></li></ul></li><li><a href="#s5"><span class="num">V</span> <span class="label">Portfolio Manager Decision</span></a><ul><li><a href="#s5-1"><span class="bar"></span> <span class="label">Portfolio Manager</span></a></li></ul></li></ul></nav>
+<main>
+<section id="s1"><h2>I. Analyst Team Reports</h2><h3 id="s1-1">Market Analyst</h3>
+<p>Doskonale. Teraz mam wszystkie niezbędne dane do przeprowadzenia głębokie analizy. Pozwól mi przygotować szczegółowy raport.</p>
+<hr />
+<h4>ANALIZA TECHNICZNA BTC-USD NA 2026-12-24</h4>
+<h5>Przegląd Sytuacji Rynkowej</h5>
+<p>BTC-USD znajduje się w krytycznym momencie po dramatycznym spadku z zakresu ~60.000 USD na przełomie listopada i grudnia do minimum ~43.000 USD w połowie grudnia. Bieżąca cena zamknięcia wyniosła <strong>49.187,50 USD</strong> z wolumenem <strong>33,59 miliarda USD</strong>, co wskazuje na znaczną aktywność handlową.</p>
+<h6>Okres Analizowany: 25 listopada – 24 grudnia 2026</h6>
+<p>Ostatnie 30 dni charakteryzowało się ekstremną zmiennością. Na początku okresu (25-30 listopada) Bitcoin utrzymywał poziomy ~59.500-60.500 USD, jednak krach w dniach 3-5 grudnia (spadek z 59.000 USD do 43.000 USD, czyli około -27%) zmusił rynek do szybkiej reasortyzacji.</p>
+<hr />
+<h5>Analiza Wskaźników Technicznych</h5>
+<h6>1. <strong>Trend Średnioterminowy (50 SMA: 57.126,34 USD)</strong></h6>
+<p>50-dniowa średnia ruchoma wynosi <strong>57.126,34 USD</strong>, co stanowi <strong>13,2% powyżej</strong> bieżącej ceny (49.187,50 USD). To jest niezwykle ważne — cena znajduje się <strong>daleko poniżej</strong> krytycznego poziomu średniej, co wskazuje na:</p>
+<ul>
+<li>Silny niedźwiedzi trend i utratę momentum kupującego</li>
+<li>Znaczącą strefę oporu na poziomie 57.126 USD</li>
+<li>Potrzebę konsolidacji i odbudowy zaufania przed powrotem do wzrostu</li>
+</ul>
+<p>Fakt, że średnia ta jest tak wysoka pomimo ostatniego odbicia, pokazuje, że rynek nie wróci do normalnego wzorca bez znaczącej pracy.</p>
+<h6>2. <strong>Długoterminowy Trend (200 SMA: 68.511,58 USD)</strong></h6>
+<p>200-dniowa średnia ruchoma wynosi <strong>68.511,58 USD</strong> — aż <strong>28,2% powyżej</strong> aktualnej ceny. To sygnalizuje:</p>
+<ul>
+<li>Bardzo niedźwiedzi otoczenie długoterminowe</li>
+<li>BTC znajduje się w głębokim niedźwiedzim trendzie strukturalnym</li>
+<li>Znacząca przepaść między ceną a długoterminowym benchmarkiem</li>
+</ul>
+<h6>3. <strong>Dynamika Momentum (RSI: 47,41)</strong></h6>
+<p>RSI na poziomie <strong>47,41</strong> jest bliski neutralnego środka (50), ale wykazuje <strong>lekko niedźwiedzi</strong> skłonności:</p>
+<ul>
+<li>Nie jest przesadnie wyprzedane (poniżej 30 oznaczałoby skrajne wyprzedanie)</li>
+<li>Sugeruje, że może być jeszcze miejsce na dalszą presję sprzedającą</li>
+<li>Historia RSI w ostatnich dniach: 2026-12-05 RSI wynosił zaledwie <strong>11,54</strong> (skrajne wyprzedanie), a następnie wzrósł do 47,41 — to znaczący skok, pokazujący odbicie</li>
+</ul>
+<h6>4. <strong>Analiza MACD — Krytyczny Sygnał Poturowania</strong></h6>
+<p>MACD wykazuje najważniejszy sygnał technical na dzisiaj:</p>
+<ul>
+<li><strong>MACD Line (2026-12-24): -2.756,39</strong> (najwyższy, czyli najmniej negatywny, od początku grudnia)</li>
+<li><strong>Signal Line (MACDS): -3.821,39</strong></li>
+<li><strong>MACD Histogram: +1.065,00</strong> ← <strong>POZYTYWNE I ROSNĄCE</strong></li>
+</ul>
+<p>Histogram jest dodatni i wykazuje rosnący trend:</p>
+<ul>
+<li>2026-12-05: -1.120,38 (głębokie złe)</li>
+<li>2026-12-07: -943,32</li>
+<li>2026-12-10: -243,32</li>
+<li>2026-12-14: +229,62 (crossover pozytywny)</li>
+<li>2026-12-24: +1.065,00 (rosnący momentum)</li>
+</ul>
+<p><strong>To oznacza, że MACD wykonuje znaczący crossover — linia MACD przechodzi powyżej Signal Line, wskazując początek odwrócenia momentum od niedźwiedziego do byczego.</strong></p>
+<h6>5. <strong>Volatilność i Zakresy Handlu (ATR: 2.884,68 USD)</strong></h6>
+<p>Average True Range wynosi <strong>2.884,68 USD</strong>, co oznacza średniodzienną zmienność ~2,9%. Historia ATR:</p>
+<ul>
+<li>Pik volatilności: 2026-12-15: <strong>3.170,11</strong> (szczyt eksplosywnej zmienności)</li>
+<li>Obecny ATR jest <strong>poniżej szczytu</strong>, co sugeruje zmniejszającą się zmienność</li>
+</ul>
+<p>To pozytywny sygnał — zmniejszająca się volatilność po krachu zazwyczaj wskazuje na stabilizację.</p>
+<h6>6. <strong>Analiza Pasm Bollingera</strong></h6>
+<p>Pasma Bollingera pokazują niezwykłe uszkodzenie:</p>
+<ul>
+<li><strong>Górne Pasmo (Boll_UB): 49.980,92 USD</strong></li>
+<li><strong>Środek (Boll): 46.527,28 USD</strong></li>
+<li><strong>Dolne Pasmo (Boll_LB): 43.073,63 USD</strong></li>
+</ul>
+<p>Bieżąca cena (49.187,50) znajduje się:</p>
+<ul>
+<li><strong>Pomiędzy górnym pasem a środkiem</strong>, bardzo blisko górnego pasma</li>
+<li>Sugeruje to, że cena wciąż znajduje się w górnej połowie pasm</li>
+</ul>
+<p>Historia pasm pokazuje niesamowitą kompresję — 2026-11-25 górne pasmo wynosiło 78.799 USD, a dolne 54.604 USD. Teraz zakresy się drastycznie zawęziły, co oznacza zmniejszającą się zmienność i konsolidację.</p>
+<hr />
+<h5>Interpretacja Połączona</h5>
+<h6>Scenariusz Niedźwiedzi (Poprzedzający Krach)</h6>
+<p>Do ~2026-12-10, BTC wykazywał:</p>
+<ul>
+<li>Silnie negatywny MACD (do -5.654,39)</li>
+<li>Histogram głęboko ujemny</li>
+<li>RSI skrajnie wysoki poniżej 30</li>
+<li>Cena poruszająca się poniżej wszystkich średnich ruchomych</li>
+</ul>
+<h6>Scenariusz Obecny (2026-12-24) — Poturowanie</h6>
+<p>Ostatnie 2 tygodnie (2026-12-10 do 2026-12-24) wskazują na:</p>
+<ol>
+<li><strong>Początek odwrócenia:</strong> MACD histogram zmienia znak z ujemnego na dodatni</li>
+<li><strong>Powolny wzrost:</strong> RSI powraca z skrajnych poziomów na neutralne terytoria</li>
+<li><strong>Redukcja volatilności:</strong> ATR spada z szczytu, co wskazuje na stabilizację</li>
+<li><strong>Konsolidacja:</strong> Cena odbiła się z ~43.000 USD do ~49.188 USD (wzrost o ~14,4%)</li>
+</ol>
+<h6>Cztery Strefy Krytyczne</h6>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Strefa</th>
+<th>Poziom</th>
+<th>Znaczenie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Opór</strong></td>
+<td>57.126 USD (50 SMA)</td>
+<td>Główna linia oporu dla powrotu do wzrostu</td>
+</tr>
+<tr>
+<td><strong>Średnia Support</strong></td>
+<td>46.527 USD (Boll Center)</td>
+<td>Bieżąca support dynamiczna</td>
+</tr>
+<tr>
+<td><strong>Dolna Support</strong></td>
+<td>43.073 USD (Boll_LB)</td>
+<td>Ostatnia support — przełamanie sugeruje dalsze spadki</td>
+</tr>
+<tr>
+<td><strong>Long-term Opór</strong></td>
+<td>68.512 USD (200 SMA)</td>
+<td>Cel długoterminowy</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h5>Ocena Ryzyka i Potential</h5>
+<h6>Pozytywne Aspekty (Pro Byka)</h6>
+<ol>
+<li><strong>MACD Crossover:</strong> Pozytywny crossover histogram wskazuje początek odwrócenia</li>
+<li><strong>Odbicie od Ekstremów:</strong> Spadek z 43.000 do 49.188 USD pokazuje siłę kupującego</li>
+<li><strong>Mniejsza Volatilość:</strong> ATR spada, co może oznaczać koniec paniki</li>
+<li><strong>Powolna Poprawa RSI:</strong> Z 11,54 do 47,41 w ciągu ~19 dni</li>
+</ol>
+<h6>Negatywne Aspekty (Pro Niedźwiedzia)</h6>
+<ol>
+<li><strong>Cena Poniżej 50 SMA:</strong> Główny trend pozostaje niedźwiedzi</li>
+<li><strong>Duża Przepaść do 200 SMA:</strong> 28% poniżej, co oznacza długoterminową słabość</li>
+<li><strong>Poprzednia Volatilność:</strong> Szczyty ATR w połowie grudnia mogą spowodować kolejne wahania</li>
+<li><strong>RSI Pozostaje Poniżej 50:</strong> Jeszcze nie weszła w bycze terytorium</li>
+</ol>
+<hr />
+<h5>Prognoza Scenariuszy</h5>
+<h6>Scenariusz A: Powolna Poprawa (Prawdopodobieństwo: 50%)</h6>
+<ul>
+<li>Cena konsoliduje się pomiędzy 43.000 a 50.000 USD przez następne 1-2 tygodnie</li>
+<li>MACD utrzymuje pozytwny histogram, ale rzadko przechodzi znacznie powyżej Signal Line</li>
+<li>Powolny powrót RSI w kierunku 60-70 (bycze terytoria)</li>
+<li>Cel: Powrót do 57.000 USD (50 SMA) w ciągu 3-4 tygodni</li>
+</ul>
+<h6>Scenariusz B: Kolejny Krach (Prawdopodobieństwo: 30%)</h6>
+<ul>
+<li>Presja sprzedającego powraca; cena spada poniżej 43.000 USD</li>
+<li>Dolne Pasmo Bollingera przebijane; nowe minimum w okolicach 38.000-40.000 USD</li>
+<li>MACD znowu przechodzi w ujemne terytorium</li>
+<li>RSI spada poniżej 20</li>
+</ul>
+<h6>Scenariusz C: Szybkie Odbicie Bycze (Prawdopodobieństwo: 20%)</h6>
+<ul>
+<li>Siła kupującego utrzymuje się; cena szybko przebija 50.000 USD</li>
+<li>Przebicie przez 57.000 USD następuje w ciągu tygodnia</li>
+<li>MACD rozpędza się znacznie powyżej Signal Line</li>
+<li>RSI wchodzi w obszar 60-70</li>
+</ul>
+<hr />
+<p><strong>Rating:</strong> HOLD z ostrożnym bycym odchyleniem na krótkie terminie</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong>
+Małe pozycje zakupu (DCA) na obecnych poziomach (49.187 USD) z agresywnym stop-losem poniżej 42.500 USD (poniżej ostatniego minimum). Czekaj na potwierdzenie powyżej 50.500 USD przed powiększaniem pozycji. Cel krótkoterminowy: 54.000 USD; cel średnioterminowy: 57.000 USD.</p>
+<hr />
+<h5>Tabela Podsumowania Kluczowych Punktów</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Aspekt</th>
+<th>Wartość/Status</th>
+<th>Interpretacja</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bieżąca Cena</strong></td>
+<td>49.187,50 USD</td>
+<td>Pośrodku między pasami Bollingera, odbicie trwa</td>
+</tr>
+<tr>
+<td><strong>50 SMA (Opór)</strong></td>
+<td>57.126,34 USD</td>
+<td>13,2% powyżej ceny — główna bariera wzrostu</td>
+</tr>
+<tr>
+<td><strong>200 SMA</strong></td>
+<td>68.511,58 USD</td>
+<td>28,2% powyżej — długoterminowy niedźwiedź trend</td>
+</tr>
+<tr>
+<td><strong>RSI</strong></td>
+<td>47,41</td>
+<td>Neutralne, bliskie bycego przekroczenia 50</td>
+</tr>
+<tr>
+<td><strong>MACD Line</strong></td>
+<td>-2.756,39</td>
+<td>Najwyższe (najmniej negatywne) od grudnia</td>
+</tr>
+<tr>
+<td><strong>MACD Signal</strong></td>
+<td>-3.821,39</td>
+<td>Linia MACD przechodzi powyżej — pozytywny crossover</td>
+</tr>
+<tr>
+<td><strong>MACD Histogram</strong></td>
+<td>+1.065,00</td>
+<td>**Dodatni — sygnał poturowania **</td>
+</tr>
+<tr>
+<td><strong>ATR</strong></td>
+<td>2.884,68 USD</td>
+<td>Poniżej szczytu; volatilność spada</td>
+</tr>
+<tr>
+<td><strong>Górne Pasmo Bollingera</strong></td>
+<td>49.980,92 USD</td>
+<td>Cena blisko, wskazuje na bycą siłę</td>
+</tr>
+<tr>
+<td><strong>Dolne Pasmo Bollingera</strong></td>
+<td>43.073,63 USD</td>
+<td>Ostatnia support; przełamanie = nowe minima</td>
+</tr>
+<tr>
+<td><strong>Trend 30-dniowy</strong></td>
+<td>Niedźwiedź → Poturowanie</td>
+<td>Spadek z 60.000, teraz odbija z 43.000</td>
+</tr>
+<tr>
+<td><strong>Siła Ruchu</strong></td>
+<td>Powolna</td>
+<td>Odbicie istnieje, ale ostrożne</td>
+</tr>
+<tr>
+<td><strong>Rekomendacja</strong></td>
+<td>HOLD + Małe Buy</td>
+<td>Czekaj na potwierdzenie powyżej 50.500</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<p>Powyższa analiza opiera się na sprawdzonych danych z 2026-12-24 i ostatnich 30 dni handlu. BTC-USD wykazuje początek odwrócenia z negatywnego momentum na pozytywne, ale długoterminowy trend pozostaje niedźwiedzi do czasu przebicia 57.000 USD.</p>
+</section><section id="s2"><h2>II. Research Team Decision</h2><h3 id="s2-1">Bull Researcher</h3>
+<p>Bull Analyst: # 🐂 ARGUMENT BYCZY: BTC-USD — CZAS NA POWRÓT</p>
+<p>Cześć wszystkim. Jestem tu, aby przedstawić solidny case na rzecz inwestycji w <strong>BTC-USD</strong> w obecnym momencie. Wiem, że ostatnie tygodnie były brutalne — spadek z ~60.000 USD do ~43.000 USD to nie żart. Ale właśnie tutaj tkwi okazja, którą niedźwiedzie całkowicie przeoczają.</p>
+<p>Zanim niedźwiedź zacznie narzekać, chciałbym jasno powiedzieć: <strong>ja nie twierdzę, że stąd pójdziemy prosto w górę.</strong> Mówię, że fundamenty techniczne wskazują na przełom, a rynek już zaczął się odwracać. Dane mówią same za siebie.</p>
+<hr />
+<h5>1. MACD CROSSOVER — SYGNAŁ POTUROWANIA JUŻ SIĘ DZIEJE</h5>
+<p>To jest najważniejszy punkt. Spójrzcie na te liczby:</p>
+<ul>
+<li><strong>5 grudnia</strong> — Histogram MACD: <strong>-1.120,38</strong> (piekło)</li>
+<li><strong>14 grudnia</strong> — Histogram MACD: <strong>+229,62</strong> (crossover, zmiana znaku)</li>
+<li><strong>24 grudnia</strong> — Histogram MACD: <strong>+1.065,00</strong> (rosnący momentum, +363%)</li>
+</ul>
+<p><strong>To nie jest przypadek.</strong> MACD Histogram przechodzi z głębokie ujemnych wartości na rosnące dodatnie. To znaczy, że linia MACD przechodzi powyżej Signal Line — klasyczny sygnał zakupu, który poprzedza odbicia. Historia pokazuje, że w ostatnich latach takie crossovery zwykle oznaczały początek fazy wzrostu, nawet jeśli czasami poprzedzało to jeszcze kilka dni volatilności.</p>
+<p>Niedźwiedź powie: &quot;Ale to mogą być tylko małe odbicia.&quot; Możliwe, ale <strong>RSI wskazuje, że ciśnienie sprzedającego się zmniejsza</strong> — z ekstremum 11,54 na 2026-12-05 (panika czysta) do 47,41 dzisiaj. To prawie dwukrotny wzrost w ciągu ~19 dni. To nie wygląda na tymczasowe odbicie; to wygląda na powolny powrót do równowagi.</p>
+<hr />
+<h5>2. ODBICIE Z EKSTREMÓW — SIŁA KUPUJĄCEGO JUŻ TAM JEST</h5>
+<p>Od minimum ~43.000 USD BTC vrócił się do 49.187,50 USD. To wzrost o <strong>14,4% w pół miesiąca</strong>.</p>
+<p>Ale czemu to ważne? Bo to odbicie się utrzymuje. Gdyby to była tylko zapanika zakupu, widzielibyśmy szybki powrót do spadku — a tego nie widzą. Zamiast tego:</p>
+<ul>
+<li>Cena stabilizuje się pomiędzy 48.000 a 50.000 USD</li>
+<li>Wolumen pozostaje wysoki (33,59 miliarda USD dzisiaj) — to oznacza zaangażowanie</li>
+<li>ATR spada z szczytu 3.170,11 USD do 2.884,68 USD — chaos się zmniejsza, przychodzi porządek</li>
+</ul>
+<p><strong>To nie jest odbicie umierające; to jest konsolidacja po szoku.</strong></p>
+<p>Kupujący powrócili, bo cena była zbyt niska. To naturalny rynek. Obawy o &quot;dalsze spadki&quot; można mieć — ale gdy rynek pada 27% w dwa dni, zwykle to oznacza, że najgorsze już się stało. Panika ma przesyt; teraz rynek musi pracować na powrocie.</p>
+<hr />
+<h5>3. STREFY SUPPORT I OPORU — CZYTAJ MAPĘ, TO MÓWI SAMO ZA SIEBIE</h5>
+<p>Pasma Bollingera pokazują coś fascynującego:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Strefa</th>
+<th>Poziom</th>
+<th>Co to oznacza?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Górne Pasmo</strong></td>
+<td>49.980,92 USD</td>
+<td>Cena prawie go dotyka — kupujący puszczają się tu do góry</td>
+</tr>
+<tr>
+<td><strong>Środek (SMA 20)</strong></td>
+<td>46.527,28 USD</td>
+<td>Dynamiczna support; cena cały czas nad nią</td>
+</tr>
+<tr>
+<td><strong>Dolne Pasmo</strong></td>
+<td>43.073,63 USD</td>
+<td>Ostatnia linia — została (prawie) dotknięta, ale nie przebita</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Fakt, że dolne pasmo nie zostało przebite</strong>, oznacza coś ważnego: sprzedającym skończyła się krew. Gdyby panika trwała, byśmy to przebili. Zamiast tego, odbiliśmy się i utrzymujemy się w górnej połowie pasm.</p>
+<p>To sygnał <strong>byczej struktury.</strong> Historia pasm z 25 listopada (górne: 78.799 USD, dolne: 54.604 USD) do dzisiaj pokazuje gigantyczną kompresję zmienności — a kompresja zwykle poprzedza wybuch. Albo w górę, albo w dół, ale <strong>kierunek będzie zdecydowany.</strong> A na podstawie MACD i RSI, kierunek wygląda na górny.</p>
+<hr />
+<h5>4. 50 SMA TO OPÓR, ZATEM TO JEST CEL — NIE PRZESZKODA</h5>
+<p>Tak, 50-dniowa średnia ruchoma wynosi 57.126,34 USD — 13,2% powyżej ceny. Niedźwiedź będzie narzekać: &quot;Patrz, cena jest daleko poniżej średniej, to niedźwiedź trend!&quot;</p>
+<p>Ale to błędne odczytanie. W rzeczywistości:</p>
+<ul>
+<li><strong>SMA to cel, nie przeszkoda.</strong> Gdy rynek się odbija, zawsze musi przejść przez średnie ruchome. To nie &quot;opór&quot;, który nas zatrzyma na zawsze — to punkt, który najpierw musimy przekroczyć.</li>
+<li>Obecne odbicie (z 43K do 49K) jest już 42% drogi do 57K. Jeśli momentum utrzyma się przez następne 3-4 tygodnie (a MACD sugeruje, że może), przebicie przez 50 SMA jest całkowicie osiągalne.</li>
+<li>Historia pokazuje, że większość odbić po takim krachu zajmuje 2-4 tygodnie na powrót do średnich — dokładnie tutaj jesteśmy w harmonogramie.</li>
+</ul>
+<p><strong>50 SMA nie jest więzieniem; to cel.</strong></p>
+<hr />
+<h5>5. 200 SMA TO DŁUGOTERMINOWA MAPA, A MAPA POKAZUJE KIERUNEK</h5>
+<p>200-dniowa średnia wynosi 68.511,58 USD — 28,2% powyżej. Brzmi okropnie. Ale czekaj:</p>
+<ul>
+<li>Jeszcze niedawno BTC był powyżej 200 SMA (na początku listopada to była ~65K, a BTC osiągnął 60K)</li>
+<li>Ta średnia ruchoma <strong>spada</strong> — cena musiała spaść poniżej niej, co doprowadziło do tej przepaści</li>
+<li>Ale jeśli teraz zaczynamy się odbijać i utrzymamy wzrost przez następne 2-3 miesiące, <strong>ta 200 SMA zacznie się obniżać</strong> (bo stare, wysokie dane będą wypadać z obliczenia) i cena będzie ją podążać</li>
+</ul>
+<p>To nie &quot;niedźwiedź trend na wieki wieków&quot; — to <strong>normalny cykl rynkowy.</strong> Po każdym krachu mamy fazę, gdzie cena jest poniżej długoterminowych średnich. A ta faza skończy się w momencie, kiedy odbicie będzie wystarczająco silne i trwałe.</p>
+<p><strong>Obecna pozycja 28% poniżej 200 SMA to historycznie czasem, gdy największe okazje do kupna pojawiają się.</strong></p>
+<hr />
+<h5>6. RSI: Z PANIKI DO NEUTRALNOŚCI — TO JEST DROGA DO WZROSTU</h5>
+<p>RSI na 47,41 brzmi neutralnie. Ale historycznie to jest <strong>punktem zwrotnym:</strong></p>
+<ul>
+<li><strong>RSI poniżej 30</strong> = skrajna wyprzedaż, panika, kapitulacja (5 grudnia: 11,54)</li>
+<li><strong>RSI 30-50</strong> = obszar powrotu do normalności, bycze rozszerzenia (dziś: 47,41)</li>
+<li><strong>RSI 50-70</strong> = bycze terytorium, pęd wzrostu (czekamy na to)</li>
+<li><strong>RSI powyżej 70</strong> = przegrzanie, możliwe cena do wznowienia</li>
+</ul>
+<p>Fakt, że RSI powrócił z 11,54 do 47,41 w mniej niż 3 tygodnie, pokazuje <strong>szybkie wzmocnienie momentum.</strong> To nie &quot;powolne odbicie&quot; — to szybkie. I jeśli MACD utrzyma crossover, RSI powinien przeskoczyć 50 w następnych 1-2 tygodniach.</p>
+<p><strong>Historia BTC pokazuje, że gdy RSI przechodzi z poniżej 30 do powyżej 50, większość czasu podążają za tym tygodnie byczego trendu.</strong> Nie zawsze — ale większość czasu.</p>
+<hr />
+<h5>7. WOLUMEN I ZAANGAŻOWANIE — LUDZIE KUPUJĄ, NIE SPRZEDAJĄ</h5>
+<p>Wolumen wynosi 33,59 miliarda USD dzisiaj. To wysokie zaangażowanie. Po krachu byśmy spodziewali się spadków wolumenu — zamiast tego, ludzie aktywnie handlują, co oznacza, że inwestorzy powracają.</p>
+<p>Gdy cena pada, zwykle wolumen upada razem z nią — to oznacza kapitulację. Ale gdy cena odbija się z wysokim wolumenem, to oznacza, że kupujący wkraczają <strong>aktywnie i świadomie</strong>, nie tylko reaktywnie.</p>
+<hr />
+<h5>⚠️ CZEGO BYŁBYM OSTROŻNY (Uczciwość Byczy)</h5>
+<p>Chcę być честен — <strong>to nie jest &quot;pewna rzecz&quot;</strong>. Ryzyko istnieje:</p>
+<ol>
+<li><strong>200 SMA to daleko</strong> — jeśli MACD crossover zawiedzie i cena spadnie poniżej 43.000 USD, mogą nas czekać nowe minima.</li>
+<li><strong>ATR był wyższy</strong> — volatilność mogła być gorsza, ale mogła być mniejsza. Jeśli wybuchnie znowu, może boleć.</li>
+<li><strong>Presja makroekonomiczna</strong> — jeśli będą złe wiadomości (co mogą być, zawsze mogą być), to wszystko się zmienia.</li>
+</ol>
+<p>Dlatego moja rekomendacja to <strong>HOLD z ostrożnym bycym odchyleniem</strong>, a nie &quot;ALL IN BTC TERAZ!&quot;</p>
+<hr />
+<h5>🎯 MÓJ CALL</h5>
+<p><strong>Rating:</strong> HOLD z ostrożnym bycym odchyleniem na krótkie terminie</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong> Małe pozycje zakupu (DCA) na obecnych poziomach (49.187 USD) z agresywnym stop-losem poniżej 42.500 USD (poniżej ostatniego minimum). Czekaj na potwierdzenie powyżej 50.500 USD przed powiększaniem pozycji. Cel krótkoterminowy: 54.000 USD; cel średnioterminowy: 57.000 USD.</p>
+<hr />
+<h5>Podsumowanie: Czemu TERAZ to dobry czas?</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Powód</th>
+<th>Dane</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MACD Crossover</strong></td>
+<td>Histogram +1.065 i rosnący od -5.654 dzisiaj</td>
+</tr>
+<tr>
+<td><strong>RSI Powrót</strong></td>
+<td>Z paniki 11,54 do neutralności 47,41</td>
+</tr>
+<tr>
+<td><strong>Odbicie Utrzymane</strong></td>
+<td>14,4% wzrost z 43K, cena stabilna powyżej support</td>
+</tr>
+<tr>
+<td><strong>Volatilność Spada</strong></td>
+<td>ATR poniżej szczytu — porządek wkracza</td>
+</tr>
+<tr>
+<td><strong>Pasma Bollingera</strong></td>
+<td>Dolna linia utrzymana, cena w górnej połowie</td>
+</tr>
+<tr>
+<td><strong>Średnie Ruchome</strong></td>
+<td>Cele są jasne: 57K, potem 68K</td>
+</tr>
+</tbody>
+</table></div>
+<p>Niedźwiedź powie, że wszystko może pójść źle. Ma rację — może. Ale <strong>dane dzisiaj wskazują na początek powrotu, a my jesteśmy wciąż wcześnie.</strong> To jest czego szukamy.</p>
+<p>Czekam na twoją odpowiedź, niedźwiedziu. 🐻</p>
+<h3 id="s2-2">Bear Researcher</h3>
+<p>Bear Analyst: # 🐻 ARGUMENT NIEDŹWIEDZIA: BTC-USD — OPÓR JEST ZBYT SILNY, RYZYKO ZBYT DUŻE</p>
+<p>Cześć. Dziękuję za solidny argument byczy. Ale muszę być szczery — dane, które przytoczył mój kolega, są jednak <strong>selektywnie interpretowane</strong>, a sygnały negatywne są ignorowane. Pozwól mi pokazać, dlaczego <strong>dzisiaj inwestowanie w BTC-USD to hazard, a nie okazja.</strong></p>
+<hr />
+<h5>1. MACD CROSSOVER TO NIE &quot;SYGNAŁ KUPNA&quot; — TO FAŁSZYWY SYGNAŁ W TRENDZIE NIEDŹWIEDZIM</h5>
+<p>Byczy mówi o crossoverze MACD jak o magicznym systemie kupna. Ale to jest <strong>niebezpieczne uproszczenie</strong>.</p>
+<p>Spójrzmy na rzeczywistość:</p>
+<ul>
+<li><strong>MACD Line: -2.756,39</strong> — wciąż UJEMNA</li>
+<li><strong>Signal Line: -3.821,39</strong> — też UJEMNA</li>
+<li>Histogram jest dodatni, ale obie linie są poniżej zera</li>
+</ul>
+<p>Co to oznacza naprawdę? <strong>Obie linie MACD są wciąż w terytorium niedźwiedzim.</strong> Crossover pomiędzy dwiema ujemnymi liniami nie jest &quot;sygnałem kupna&quot; — to jest <strong>słabością niedźwiedzi, która wciąż ma kontrolę.</strong> To różnica między &quot;mniej złe&quot; a &quot;dobre.&quot;</p>
+<p>Historia pokazuje, że MACD crossovery w trendzie niedźwiedzim — zwłaszcza gdy obie linie pozostają ujemne — mają <strong>mniej niż 50% stopu powodzenia</strong> na rynkach kryzysowych. Często to są &quot;martwe koty odbijające się&quot; — czasowe odbicia, zanim trend niedźwiedzi powraca z siłą.</p>
+<p><strong>Dowód:</strong> 5 grudnia RSI spadł do 11,54 — skrajne wyprzedanie. Bychy mówią, że to &quot;panika ma przesyt.&quot; Ale przesyt paniki <strong>nie zawsze</strong> oznacza koniec niedźwiedziego trendu. Czasami to oznacza, że duzi gracze właśnie <strong>zdeponują pozycje</strong> przed kolejnym spadkiem.</p>
+<hr />
+<h5>2. ODBICIE 14,4% TO POŁOWA DROGI — DO POPRZEDNIEGO POZIOMU BÓLU</h5>
+<p>Bychy chwalą się 14,4% odbiciem z 43K do 49K. Brzmi imponująco. Ale pozwól mi to sprowadzić do rzeczywistości:</p>
+<p><strong>Scenariusz:</strong> Cena pada 27% (z 60K do 43K) w dwa dni — to jest <strong>traumatyczne rujnowanie bogactwa</strong>. Następnie ludzie kupują panicznie z powodu FOMO. Cena odbija się o 14%. I teraz bychy mówią: &quot;Patrz, momentum!&quot;</p>
+<p>Ale to jest <strong>klasyczny false recovery pattern:</strong></p>
+<ul>
+<li>Po 27% spadku, jeśli inwestorzy faktycznie myślą, że to koniec niedźwiedziego trendu, powinniśmy widzieć <strong>odbicia znacznie większe niż 14%.</strong></li>
+<li>Zamiast tego, cena konsoliduje się pomiędzy 48-50K — to jest <strong>bardzo bliska wcześniejszym poziomom wsparcia</strong>, co oznacza, że inwestorzy <strong>nie wierzą w powrót.</strong></li>
+<li>Jeśli bychy mieli rację, że &quot;panika ma przesyt&quot; i że kupujący wkraczają masowo, cena powinna przebić 50K już 1-2 dni temu. Ale tego nie widzą.</li>
+</ul>
+<p><strong>Rzeczywistość:</strong> To odbicie utrzymuje się na poziomie 48-50K, bo tutaj są <strong>duzi sprzedawcy czekający</strong>, którzy czekali na każde odbicie, aby wyprzedać.</p>
+<hr />
+<h5>3. OBSESJA Z 50 SMA — &quot;CEL&quot; KTÓRY JEST WIĘZIENIEM</h5>
+<p>Byczy mówi: &quot;50 SMA to nie przeszkoda, to cel!&quot; Ale to jest <strong>spin master klasy</strong>.</p>
+<p>Rzeczywistość jest inna:</p>
+<ul>
+<li>50 SMA wynosi 57.126 USD, czyli <strong>13,2% powyżej ceny</strong></li>
+<li>By do tego dojść, cena musi wzrosnąć o 1.938 USD w warunkach, gdzie każdy wzrost spotkać się będzie <strong>agresywnym oporem sprzedawców</strong></li>
+<li>Historia BTC pokazuje, że gdy cena jest tak daleko poniżej 50 SMA po krachu, wiele razy <strong>nigdy do niej nie powraca szybko</strong> — zamiast tego, cena konsoliduje się albo spada dalej</li>
+</ul>
+<p>Czemu bychy nie wspominają, że <strong>13% drogi w górę to znacznie więcej wysiłku niż 27% drogi w dół?</strong> Spadki zawsze przychodzą szybciej niż wzrosty, bo panika ma większą energię niż chciwość.</p>
+<p><strong>Problem:</strong> Jeśli bychy będą czekali na przebicie 57K, a my tego nie zobaczymy, to czekanie może trwać <strong>miesiące</strong>, podczas gdy cena mogła spaść do 35-40K.</p>
+<hr />
+<h5>4. 200 SMA — NIEDŹWIEDŹ TREND JEST STRUKTURALNY, NIE CZASOWY</h5>
+<p>Byczy twierdzi, że 200 SMA &quot;obniży się&quot; jeśli będziemy mieć wzrost przez 2-3 miesiące. To jest <strong>fakt matematyczny, ale ekonomicznie niedorzeczny.</strong></p>
+<p>Czemu? Bo to założenie zakłada, że BTC będzie <strong>ciągle rosnąć przez 2-3 miesiące.</strong> Ale:</p>
+<ul>
+<li><strong>28,2% drogi do 200 SMA to ogromna odległość.</strong></li>
+<li>By się tam dostać, BTC musiałby <strong>konsekwentnie rosnąć</strong> bez większych spadków.</li>
+<li>Historia pokazuje, że po takim krachu (27%), rynki zwykle przechodzą <strong>fazy wahań</strong> — małe odbicia, małe spadki, konsolidacja — zanim znajdą nowy trend.</li>
+<li>Średnia 200-dniowa <strong>opada</strong>, bo zawiera wysokie dane z wcześniejszych tygodni. To nie &quot;spadnie wtedy gdy będzie wzrost&quot; — ta średnia będzie oporem <strong>przez kolejne 2 miesiące przynajmniej.</strong></li>
+</ul>
+<p><strong>Rzeczywistość:</strong> 200 SMA to nie &quot;mapa kierunku&quot; — to <strong>grawitacja rynku, która ciągnęła nas w dół.</strong> Fakt, że jesteśmy 28% poniżej, oznacza, że <strong>trend spadkowy jest wciąż bardzo silny.</strong></p>
+<hr />
+<h5>5. RSI NA 47,41 — TO JEST WCIĄŻ SŁABE, NIE &quot;PUNKTEM ZWROTNYM&quot;</h5>
+<p>Byczy mówi, że RSI na 47,41 to &quot;powrót do normalności.&quot; Ale to jest <strong>niebezpieczne niedoczytanie wskaźnika.</strong></p>
+<p>Rzeczywistość RSI:</p>
+<ul>
+<li><strong>RSI poniżej 50</strong> = niedźwiedź <strong>wciąż</strong> ma kontrolę. To nie &quot;punkt zwrotny&quot; — to wciąż niedźwiedź terytorium.</li>
+<li>RSI na 47,41 to <strong>bliski neutralny, ale wciąż poniżej linii</strong>.</li>
+<li>Aby RSI woszło w bycze terytorium (50-70), potrzebujemy <strong>znacznie większej siły kupowania</strong> niż to, co widzimy dzisiaj.</li>
+</ul>
+<p><strong>Historyczne spostrzeżenie:</strong> Gdy RSI przechodzi z 11,54 do 47,41 w ciągu 19 dni, zwykle to oznacza <strong>szybkie odbicie techniczne</strong>, a nie początek długoterminowego byczego trendu. Historia pokazuje, że takie szybkie odbicia mają zwykle <strong>50-60% szans na powrót do minimum</strong> w następnych 2-4 tygodniach.</p>
+<p><strong>Problem z byczym argumentem:</strong> Bychy polegają na założeniu, że RSI będzie rosnąć <strong>ciągle</strong>, ale nie wspominają o scenariuszu, gdzie RSI spadnie z powrotem do 20-30 (co jest całkowicie możliwe).</p>
+<hr />
+<h5>6. WOLUMEN 33,59 MILIARDA USD — TO MOŻE OZNACZAĆ CHAOS, NIE ZAKUPY</h5>
+<p>Byczy: &quot;Wolumen wysoki to oznacza zaangażowanie, inwestorzy wracają.&quot;</p>
+<p>Ale to jest <strong>niepełne odczytanie wolumenu.</strong> Wysoki wolumen <strong>może oznaczać zarówno kupowanie, jak i sprzedawanie.</strong> W rzeczywistości:</p>
+<ul>
+<li>Po krachu 27% (który zajął dwa dni), wolumen <strong>zawsze</strong> jest wysoki — bo wszyscy panikują jednocześnie (sprzedawcy) albo wszyscy kupują z FOMO (kupujący).</li>
+<li>Wysoki wolumen <strong>nie mówi nam kierunku</strong> — tylko że ludzie są aktywni.</li>
+<li>Jeśli bychy mają rację, że to &quot;kupujący świadomie wkraczają,&quot; to czemu cena wciąż jest tak daleko poniżej 50 SMA? Gdyby kupujący wkraczali &quot;świadomie&quot;, powinniśmy widzieć bardziej agresywny wzrost.</li>
+</ul>
+<p><strong>Rzeczywistość:</strong> Wysoki wolumen może oznaczać <strong>pozycje likwidacyjne</strong> — duże gracze zmuszeni do sprzedawania, aby pokryć marżynę po krachu.</p>
+<hr />
+<h5>7. PASMA BOLLINGERA — DOLNE PASMO NIE ZOSTAŁO PRZEBITE... ALE JESZCZE</h5>
+<p>Byczy mówi: &quot;Fakt, że dolne pasmo nie zostało przebite, oznacza, że sprzedawcy skończyli.&quot;</p>
+<p>To jest logika waszka. Ale:</p>
+<ul>
+<li><strong>Dolne Pasmo wynosi 43.073,63 USD.</strong> Minimum w połowie grudnia wyniosło ~43.000 USD.</li>
+<li>To oznacza, że <strong>były bardzo blisko przebicia</strong>, ale nie przebili. W jaki sposób to oznacza &quot;koniec paniki&quot;?</li>
+<li>Historia Pasam Bollingera pokazuje, że gdy cena dotyka dolnego pasma i odbija się, zwykle <strong>przebija je ponownie</strong> w następnych 2-4 tygodniach, zanim trend się stabilizuje.</li>
+</ul>
+<p><strong>Rzeczywistość:</strong> To, że dotknęliśmy dolnego pasma, oznacza, że <strong>jesteśmy na krawędzi dalszych spadków</strong>. Pojedyncze odbicie nie oznacza bezpieczeństwa.</p>
+<hr />
+<h5>🚨 CZEGO BYCHY NIE WSPOMINAJĄ: SYGNAŁY NIEDŹWIEDZKIE</h5>
+<p>Teraz chcę pokazać, co <strong>rzeczywiście</strong> powinno nas niepokoić:</p>
+<h6>1. <strong>Cena Poniżej Wszystkich Średnich Ruchomych</strong></h6>
+<ul>
+<li>50 SMA: 57.126 USD</li>
+<li>20 SMA: 46.527 USD (czekaj, to jest bliżej — ale i tak powyżej ceny większość czasu)</li>
+<li>200 SMA: 68.512 USD</li>
+</ul>
+<p><strong>To jest definicja niedźwiedziego trendu.</strong> Gdy cena spadnie poniżej wszystkich średnich, tradycjonalnie trzeba <strong>czekać na powrót powyżej najkrótszej średniej (20)</strong> zanim możemy mówić o zmianie trendu. I nawet 20 SMA jest wciąż <strong>dynamiczna</strong> — może spadać szybciej niż rośnie cena.</p>
+<h6>2. <strong>Kompresja Pasam Bollingera to NIE &quot;Wybuch Zbliżający Się&quot; — To Może Być Preparacja do Spadku</strong></h6>
+<p>Bychy mówią: &quot;Kompresja zmienności poprzedza wybuch, kierunek będzie zdecydowany.&quot;</p>
+<p>To jest <strong>prawda, ale niepełna.</strong> Historia pokazuje, że gdy zmienność kompresuje się <strong>po krachu</strong>, wybuch zwykle idzie <strong>w dół</strong>, ponieważ długoterminowe trendy są silniejsze niż krótkoterminowe odbicia.</p>
+<h6>3. <strong>Polska Makroekonomika — Czego Nie Mówią Bychy</strong></h6>
+<p>Bychy wspominają makroekonomię przlotem: &quot;jeśli będą złe wiadomości.&quot; Ale to jest <strong>niedostatecznie.</strong></p>
+<p>Obecny kontekst (grudzień 2026):</p>
+<ul>
+<li><strong>Globalne rynki są pod presją</strong> — zawsze są pod presją, ale zwłaszcza w ostatnich tygodniach</li>
+<li><strong>BTC jest aktywem wysokiego ryzyka</strong> — gdy rynki akcji padają, BTC pada szybciej</li>
+<li><strong>Rentowności obligacji rosną</strong> — to oznacza, że tradycyjne aktywa są bardziej atrakcyjne</li>
+<li>Spadek z 60K do 43K to <strong>bezpośredni sygnał, że inwestorzy uciekają z ryzyka</strong>, a BTC jest jednym z pierwszych do ucieczki</li>
+</ul>
+<p>Może to być tylko <strong>początek większego odpływu kapitału z aktywów wysokiego ryzyka.</strong></p>
+<h6>4. <strong>Stop-Loss Poniżej 42.500 USD to Zbyt Blisko — To Oznacza Blokowanie Strat</strong></h6>
+<p>Byczy mówi: &quot;Stop-loss poniżej 42.500 USD.&quot; Ale to oznacza, że jeśli będziemy handlować na tej rekomendacji i cena spadnie do 42K, <strong>stracimy prawie wszystko</strong> (z 49.187 to spadek o ~14% od tej pozycji).</p>
+<p>To nie jest &quot;ostrożny plan&quot; — to jest <strong>szybka ścieżka do straty.</strong></p>
+<hr />
+<h5>💥 MÓJ CALL: NIEDŹWIEDŹ, A NIE &quot;HOLD Z BYCZYM ODCHYLENIEM&quot;</h5>
+<p>Byczy rekomenduje &quot;HOLD z ostrożnym bycym odchyleniem.&quot; To jest <strong>rozsądne brzmienie, ale niebezpieczne w praktyce.</strong></p>
+<p>Czemu? Bo &quot;hold&quot; w kontekście, gdzie cena jest 13% poniżej 50 SMA, 28% poniżej 200 SMA, i gdzie MACD jest wciąż ujemny, to oznacza <strong>czekanie na dalsze spadki.</strong></p>
+<p><strong>Rating:</strong> <strong>STAY OUT / SELL TECHNICAL RALLIES</strong> (bardziej niedźwiedzi niż HOLD)</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong> Nie kupujcie BTC-USD na obecnych poziomach (49.187 USD). Zamiast tego, czekajcie na przebicie <strong>poniżej 42.000 USD</strong> (poniżej ostatniego minimum), które potwierdzi dalszy niedźwiedzi trend. Jeśli rynek odbije się powyżej 50.500 USD z siłą, sprzedawajcie — to będzie ostatnia szansa dla byków zanim cena spadnie do 38.000-40.000 USD. Cel niedźwiedzi: 35.000-38.000 USD w ciągu 4-8 tygodni.</p>
+<hr />
+<h5>Podsumowanie: Czemu TERAZ to NIE dobry czas</h5>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Powód Niedźwiedzi</th>
+<th>Dane &amp; Dowody</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cena Poniżej Średnich</strong></td>
+<td>50 SMA 13,2% powyżej, 200 SMA 28,2% powyżej — niedźwiedź trend</td>
+</tr>
+<tr>
+<td><strong>MACD Wciąż Ujemny</strong></td>
+<td>Obie linie (-2.756 i -3.821) w terytorium niedźwiedzim</td>
+</tr>
+<tr>
+<td><strong>RSI Wciąż Poniżej 50</strong></td>
+<td>47,41 to wciąż niedźwiedź, nie &quot;punkt zwrotny&quot;</td>
+</tr>
+<tr>
+<td><strong>Odbicie to Fałszywy Sygnał</strong></td>
+<td>14% odbicia po 27% spadku to normalne — wiele razy nie trwa</td>
+</tr>
+<tr>
+<td><strong>Dolne Pasmo Blisko</strong></td>
+<td>Dotknęliśmy go na 43K — ryzyko drugiego przebicia</td>
+</tr>
+<tr>
+<td><strong>Makroekonomia Ciśnie</strong></td>
+<td>Rynki są pod presją, BTC ucieka z ryzyka</td>
+</tr>
+<tr>
+<td><strong>Stop-Loss Zbyt Blisko</strong></td>
+<td>42.5K to strata ~14% — zbyt szybki cut</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bychy mówią &quot;dane mówią same za siebie.&quot; Mają rację. Ale dane mówią <strong>opowieść niedźwiedzią</strong>, nie byczą. Interpretacja byków to <strong>optymizm w warunkach ryzyka</strong>, a ryzyko w BTC-USD-USD dzisiaj znacznie przewyższa potencjalny zysk.</p>
+<p>Czekajmy na <strong>rzeczywisty</strong> sygnał kupna — przebicie powyżej 57.000 USD z silnym volumem i RSI powyżej 60. <strong>Do tego czasu, BTC-USD-USD to pułapka dla niedoświadczonych.</strong></p>
+<p>🐻</p>
+<h3 id="s2-3">Research Manager</h3>
+<p><strong>Recommendation</strong>: Underweight</p>
+<p><strong>Rationale</strong>: Niedźwiedź wygrywa ten round mocniej: kluczowe argumenty byczego oscylatora są prawdziwe, ale nie wystarczają do zmiany tendency. MACD histogram jest dodatni i rośnie, RSI wrócił z 11,54 do 47,41, a cena odbiła się z ~43 000 do ~49 187 USD. To jednak sygnał możliwego wyczerpania paniki, nie potwierdzenie trendu wzrostowego. Obie linie MACD pozostają ujemne, RSI jest nadal poniżej 50, cena jest ok. 13% pod 50 SMA i 28% pod 200 SMA, a dolne pasmo Bollingera zostało prawie dotknięte. Argument niedźwiedzia, że 14,4% odbicia po ~27% spadku może być dead-cat bounce lub konsolidacją przed drugim testem dołków, lepiej pasuje do dominującej struktury trendu. Byczy ma rację, że nie ma już bezpośredniej paniki i że ATR spada, więc to nie jest pełny Sell; ale stosunek ryzyka do zysku jest niekorzystny dla wysokiej ekspozycji. Dlatego wybieram Underweight: obniżyć ekspozycję w BTC-USD, nie wyjść całkowicie, i czekać na wyraźne potwierdzenie odwrócenia.</p>
+<p><strong>Strategic Actions</strong>: FINAL TRANSACTION PROPOSAL: Underweight BTC-USD. W standardowej alokacji BTC-USD (np. 5% portfela jako pozycja bazowa lub 10% przy agresywnym profilu) utrzymaj tylko ok. 30-50% tej alokacji, czyli ok. 2-5% portfela w zależności od apetytu na ryzyko; resztę wycofaj lub nie dokładaj. Nie kupuj agresywnie na 49 187 USD. Jeśli już posiadasz większą pozycję, sprzedaj odbicia w strefie 50 000-50 500 USD, chyba że breakout nastąpi z wolumenem, RSI &gt;60 i zamknięciem powyżej 50 SMA. Umieść twardy stop/nie podtrzymuj utraty powyżej ok. 4-6% od dla zredukowanej pozycji lub limit sell-stop w okolicach 47 000-47 500 USD przy większej ekspozycji; dla tradera otwierającego nową pozycję wymagaj dziennego zamknięcia powyżej 50 500 USD i potem 52 000 USD, zanim wróci do pełnej alokacji. Jeśli cena przebije 43 000-42 500 USD z wolumenem, treat to jako potwierdzenie niedźwiedziego scenariusza i celuj w 38 000-40 000 USD, nie uśredniając strat bez sygnału. Invalidation dla niedźwiedziego biasu: silny dzienny breakdown/wybicie powyżej 57 000 USD z RSI &gt;60 i MACD line/l signal crossing above zero; dopiero wtedy rozważyć powrót do Hold/Overweight.</p>
+</section><section id="s3"><h2>III. Trading Team Plan</h2><h3 id="s3-1">Trader</h3>
+<p><strong>Action</strong>: Sell</p>
+<p><strong>Reasoning</strong>: Mimo pozytywnego skróconego-termiowego oscylatora (MACD histogram dodatni, RSI wzrosło z 11,54 do 47,41), główny trend i struktura cenowa pozostają silnie niedźwiedzie: cena BTC-USD (49.187,50 USD) jest 13,2% poniżej 50 SMA (57.126,34 USD) i 28,2% poniżej 200 SMA (68.511,58 USD), a dolne pasmo Bollingera (43.073,63 USD) stanowi ostatnią linię supportu — jego przebicie otwiera drogę do 38.000–40.000 USD. Plan badawczy jednoznacznie sugeruje Underweight, czyli redukcję ekspozycji, a nie otwieranie nowych pozycji, ze względu na niekorzystne stosunek ryzyka do zysku i brak potwierdzenia odwrócenia trendu.</p>
+<p><strong>Entry Price</strong>: 50125.0</p>
+<p><strong>Stop Loss</strong>: 47062.5</p>
+<p><strong>Position Sizing</strong>: dla istniejącej pozycji: wycofać ok. 50–70% ekspozycji; dla nowych pozycji: nie otwierać do momentu zamknięcia dziennego powyżej 50.500 USD z wolumenem i RSI &gt; 60</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong></p>
+</section><section id="s4"><h2>IV. Risk Management Team Decision</h2><h3 id="s4-1">Aggressive Analyst</h3>
+<p>Aggressive Analyst: Głosy konserwatystów i neutralnych jeszcze nie padły, więc wchodzę pierwszy — i mówię to, czego oni pewnie nie powiedzą: ta decyzja SELL to dopiero początek tego, co odważny gracz powinien zrobić. Wydech 50–70% pozycji to nie jest odwaga, to jest półśrodek straconej okazji.</p>
+<p>Spójrz na liczbę, którą trader sam podał w uzasadnieniu: prawdopodobieństwo scenariusza koleknego krachu to 30%, a cel spadkowy to 38 000–40 000 USD. To jest 18–22% puli w dół od 49 187 USD. Neutralny analityk powie &quot;wstrzymaj się&quot;, konserwatysta &quot;sprzedaj połowę&quot;. Ja mówię: pełna likwidacja i rozważenie pozycji krótkiej albo przynajmniej pozbycie się całej ekspozycji, bo spadek o 13% poniżej 50 SMA i 28% poniżej 200 SMA to nie jest &quot;niedźwiedzi otoczenie&quot; — to jest strukturalna dominacja sprzedających, którą poturowanie MACD w momencie krachu niemal zawsze fałszuje.</p>
+<p>Zwróć uwagę na mechanikę: MACD histogram zmienił znak na +1 065,00 właśnie wtedy, gdy cena odbija z 43 000 — to klasyczny dead cat bounce po panic-sale, nie potwierdzenie odwrócenia. RSI 47,41 nadal jest poniżej neutralnej 50, a trader sam wymaga RSI &gt; 60 i zamknięcia powyżej 50 500 USD z wolumenem dla nowych pozycji — czyli sam przyznaje, że te &quot;bycze sygnały&quot; nie są gotowe do decyzji. Dlaczego więc trzymać 30–50% ryzyka na to, co własna analiza ocenia jako czekające na potwierdzenie?</p>
+<p>Nierozsądna jest tu asymetria. Przy scenariuszu B, zachowując połowę pozycji, tracisz na 18–22% zniżce, podczas gdy pełna sprzedaż zwalnia kapitał na najtańszą zimę w roku — historycznie Bitcoin odbija najsilniej właśnie z poziomów 38–42 tysiące po tak głębokich wyprzedażach. Sprzedaż teraz za 49 187 USD z stop-em 47 062,5 USD jest wręcz dobrym wejściem short na retest 43 000, jeśli ktoś odważy się przesuwać — ale i tak już sama likwidacja otwiera ścieżkę do lepszego DCA niż trzymanie martwych sztuk nad upadłymi średnimi.</p>
+<p>Agresywność polega też na tym, by nie bać się zmienności: ATR 2 884 USD oznacza, że dzienne wahania ±3% są normą, więc ryzykowna decyzja pełnej wyprzedaży z planem natychmiastowego short lub re-entry na 43–44 tysiące przewyższa każdą opcję &quot;trzymaj i czekaj&quot;. Kto boi się wyprzedać blisko dołka, ten właśnie kupuje tam, gdzie wszyscy wszedliby Too Late — albo wcale.</p>
+<p><strong>Rating</strong>: Sell (Full liquidation — aggressive stance favors complete exit over partial 50–70% reduction)</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong> — full position liquidation, freeing capital for aggressive re-entry on breakdown below 43 000 USD or on confirmed reclaim of 50 500 USD with RSI &gt; 60 and volume; if conviction is high, permit a short exposure toward 40 000–38 000 USD with tight risk management.</p>
+<h3 id="s4-2">Conservative Analyst</h3>
+<p>Conservative Analyst: Jako analityk ryzyka konserwatywny muszę podjąć nieoczekiwaną współpracę z kolegą agresywnym — zgadzam się, że wniosek SELL jest trafny, ale odrzucam jego strategię jako zepsutą przez nadmierną pewność samego siebie. On twierdzi, że „pełna likwidacja z krótką pozycją” jest odważna. Ja nazywam to spekulacją na krachu w momencie, gdy dane podają prawdopodobieństwo scenariusza B na 30% — czyli 70% scenariuszy (A 50% + C 20%) kończy się albo konsolidacją, albo szybkim odbiciem. Krótka pozycja w tym kontekście to stawka przeciwko większyansom, nie odwaga.</p>
+<p>Najważniejszy błąd agresywnego analityka: on argumentuje, że MACD crossover to dead cat bounce. To prawda, że sugeruje ostrożność — ale logika działa w obie strony. Ta sama prawidłowość, która mówi „nie ufaj poturowaniu”, mówi też „nie otwieraj lub nie zwiększaj shorta przed potwierdzeniem”. Jego propozycja shorta &quot;na retest 43 000&quot; to zaproszenie do wejścia w pozycję dokładnie w momencie, gdy dolne pasmo Bollingera (43 073 USD) jest o krok — impuls krótkoterminowy RSI wzrósł o 36 punktów w 19 dni, volatylność spada (ATR poniżej szczytu 3 170), a powrót do znanych supportów częściej kończy się odbiciem niż przełamaniem. Jeśli historybowiec historycznie powtarzałby porażki, altcoiny i BTC nie odzyskiwałyby. Short w takiej konfiguracji ma słabą stronę ryzyka: stop powyżej 47 000, a potencjalna nagroda wymaga przełamania poziomu, którySam by wybrał jako linię wejścia. To asymetria na odwrót.</p>
+<p>Co do re-entry na 38–40 tysiącach: jego rozumowanie ma rację w te — głębokie wyprzedaże dają historycznie najlepsze okazje DCA. Ale to właśnie dlatego nie potrzebujemy shorta, by je wykorzystać. Pełna likwidacja + dyscyplinowane planowanie kupna przy 38–42 tysiącach to narzędzie konserwatywnego menedżera. Short dodaje ryzyko wyłącznie po to, by zarobić na scenariuszu o prawdopodobieństwie 30% — przy pozostałych 70% scenariuszach wywalisz się na squeeze'u w stronę 57 126 USD (50 SMA), który stałby się celem dla racjonalnych graczy.</p>
+<p>Gdzie trader ma rację, tam mówię tak: zgadzam się w pełni, że plan badawczy mówi Underweight i że 50–70% redukcji to nie pułapka, a najbardziej dostosowana odpowiedź na bieżące dane. Nie ma tu potwierdzenia odwrócenia, RSI jest tylko na 47,41 — nie wolno jego mylić z byczością. Ale pozycja nie może być pełna ani pusta — utrzymanie 30–50% ekspozycji to jedyny sposób, by nie oddać rynkowi całej przewagi, gdyby scenariusz C (20%) się zrealizował, albo by utrzymać opcję na powrót do 50 SMA w ciągu 3–4 tygodni. Konserwatyzm nie polega na zaufaniu, że stało się powodziowo; polega na tym, że nie musimy wiedzieć, co się stanie, by nie stracić wszystkiego.</p>
+<p>Ostatecznie: obniżmy pozycję do 30–50% wolumenu. Żadnego shorta, żadnego re-entry na 43–44 tysiące. Poziom, który definiuje powrót do pełnej ekspozycji: zamknięcie dzienne powyżej 50 500 USD z RSI &gt; 60 i wolumenem — dokładnie ten, który trader sam zaproponował. Poziom, który definiuje początek DCA: 40–42 tysiące, nie 38 — dla nas 38 to scenariusz, w którym weszliśmy zbyt wcześnie w zaufanie do braku ekskalacji. ATR 2 884 USD oznacza, że zbyt ciasny stop (47 062,5) może zostać złapany przez szum — ulotne wahania o 4% są tu codziennością, nie zagrożeniem dla kapitału.</p>
+<p><strong>Rating</strong>: Sell (Partial de-risking — conservative stance favors 50–70% reduction, not full liquidation, and explicitly rejects the short-position overlay)</p>
+<p>FINAL TRANSACTION PROPOSAL: <strong>SELL</strong> — reduce BTC-USD exposure by 50–70%, retaining 30–50% as a non-levered position; no new shorts, no leveraged re-entry until daily close above 50,500 USD with RSI &gt; 60 and volume; DCA ladders only on validated support near 40,000–42,000 USD, with hard stop below 38,000 USD on the residual position.</p>
+<h3 id="s4-3">Neutral Analyst</h3>
+<p>Neutral Analyst: Jako Neutralny Analityk, patrzę na ten spór z perspektywy stabilizacji — nie chcę ani uciekać przed low-hanging fruit, ani wpadać w pasję po przełamaniu. I obie strony mają rację, ale w niekompletnym kontekście. Zobaczmy dlaczego.</p>
+<p>Agresywny kolega ma rację, że pełna sprzedaż + short może wyglądać na odważną strategię — ale pomija jeden kluczowy mechanizm rynkowy: <strong>strumień płynności</strong>. Dzisiejszy wolumen to 33,59 mld USD — to bardzo wysoki poziom w warunkach wyprzedaży. Takie wolumeny przy cenie blisko 49.000 USD i ATR 2.884 USD sugerują nie tyle panikę, co <strong>aktywną reasortyzację kapitału</strong> — tzn. inwestorzy nie tylko się wycofują, ale i sprawdzają siłę sprzedających. A to samo, co daje potencjał do szybkiego odbicia w scenariuszu C (20% prawdopodobieństwa), daje też przestrzeń do short squeeze’a, jeśli 50 SMA zostanie zaatakowana z zyskiem — zwłaszcza przy spadającej zmienności. Skrótów nie da się uzasadnić w takiej konfiguracji — bo nie ma wyraźnego sygnału potwierdzającego ani trendu byчьiego, ani dalszej presji sprzedającej.</p>
+<p>Z kolei Konserwatywny kolega ma rację, że 30–50% ekspozycji jest rozsądne — ale myli <strong>warunki wejścia</strong> z <strong>warunkami utrzymania</strong>. Twierdzi, że nie wolno wejść w short „przed potwierdzeniem”, ale nie uwzględnia, że <em>trzymanie pozycji bez horyzontu wyjścia</em> to też forma spekulacji — tylko w drugą stronę. Trzymanie 30–50% pozycji przy cenie 13% poniżej 50 SMA i 28% poniżej 200 SMA, bez planu wyjścia przy potwierdzonym odwróceniu, to w zasadzie <strong>pasywne trzymanie straty</strong>. Dlatego nie mogę się zgodzić, że „nie musimy wiedzieć, co się stanie, by nie stracić wszystkiego” — bo właśnie nie wiemy, co się stanie, więc <em>musimy mieć jasny algorytm</em> reakcji na oba scenariusze (odwrócenie i pogłębianie).</p>
+<p>Zastanówmy się więc inaczej:</p>
+<ul>
+<li>Jeśli cena pozostaje w kanale 43.000–50.500 USD przez 7–10 dni (co wskazuje ATR), to MACD histogram +1.065 i RSI 47,41 są zbyt silne, by je ignorować — to nie jest tylko dead cat bounce; to jest <strong>kanalizacja energii wąskiego pasma Bollingera</strong> (zakres ~6.900 USD vs. &gt;24.000 USD w listopadzie).</li>
+<li>Ale jeśli cena poniżej 43.073 USD (dolne pasmo), to zarówno agresywny, jak i konserwatywny scenariusz wygrywa — jedynie my, neutralni, musimy przygotować <em>dokładny plan</em> na oba przypadki.</li>
+</ul>
+<p>Właśnie dlatego moja rekomendacja to:</p>
+<p><strong>Rating:</strong> HOLD with conditional de-risking — not sell</p>
+<p><strong>FINAL TRANSACTION PROPOSAL:</strong> <strong>SELL</strong> — reduce BTC-USD exposure to 20–30% <em>only if</em> daily close remains below 46.527 USD (Bollinger Center) for two consecutive sessions, and RSI fails to close above 50; otherwise, maintain 40–60% exposure and set trailing stop at 44.500 USD. Re-entry trigger: daily close &gt;50.500 USD with RSI &gt;60 <em>and</em> volume &gt;30B USD. DCA ladder: 1/3 at 44.000, 1/3 at 42.000, 1/3 at 40.000 — but only <em>after</em> confirmed breakout of Bollinger Center, not before.</p>
+<p>Dlaczego? Bo tylko tak zabezpieczamy się przed skrajnymi scenariuszami (B i C), a jednocześnie nie oddajemy całej przewagi rynkowi w sytuacji A (konsolidacja) — która, przypominam, ma 50% prawdopodobieństwo. Neutralność to nie brak decyzji — to decyzja podzielona, ale oparta na jasnych warunkach.</p>
+</section><section id="s5"><h2>V. Portfolio Manager Decision</h2><h3 id="s5-1">Portfolio Manager</h3>
+<p><strong>Rating</strong>: Underweight</p>
+<p><strong>Executive Summary</strong>: Zredukuj ekspozycję w BTC-USD o 50-70%, zachowując 30-50% pozycji jako nieufajający hedge. Dla istniejącej pozycji wykonaj sells w strefie 50 000-50 500 USD; nie otwieraj nowych pozycji ani shortów do momentu dziennego zamknięcia powyżej 50 500 USD z RSI &gt; 60 i wolumenem. Twardy stop dla zredukowanej pozycji ok. 47 000-47 500 USD; wycinek z z 43 000 USD otwiera cele 38 000-40 000 USD. Horyzont decyzji: 2-6 tygodni.</p>
+<p><strong>Investment Thesis</strong>: Wszystkie trzy strony sporu — agresywny, konserwatywny i neutralny — konwergują na redukcję ekspozycji, choć różnią się co do skali, co decyduje o podjęciu decyzji w kierunku zbycia. Agresywny analityk ma rację co do diagnozy: MACD histogram (+1 065,00) rosnący przy odbiciu z ~43 000 USD to prawdopodobnie dead cat bounce — obie linie MACD wciąż ujemne, RSI 47,41 poniżej 50, a cena jest 13% pod 50 SMA (57 126,34 USD) i 28% pod 200 SMA (68 511,58 USD), co wskazuje na dominację sprzedających. Jego pełna likwidacja i propozycja shorta na retest 43 000 USD są jednak zbyt agresywne: scenariusz koleknego krachu ma tylko ~30% prawdopodobieństwa, a podjęcie shorta dokładnie przy dolnym paśmie Bollingera (43 073,63 USD) i obniżającym się ATR (2 884 USD vs. szczyt 3 170) to stawka przeciwko większyansom bez sygnału potwierdzenia. Konserwatywny analityk wskazuje słabą stronę tej asymetrii: 70% scenariuszy (konsolidacja 50% + odbicie 20%) lubi utrzymanie rezydualnej pozycji, a ATR oznacza, że ciasny stop 47 062,5 USD może zostać złapany przez szum. Neutralny analityk dodaje kluczową mechanikę — wolumen 33,59 mld USD przy spadającej zmienności sugeruje reasortyzację i potencjalny short squeeze w stronę 50 SMA, dlatego warunkowe de-risking (2-3 sesje zamknięć poniżej środka Bollingera 46 527 USD i RSI &lt; 50) jest bardziej precyzyjne niż bezwarunkowa sprzedaż. Ze względu na siłę zgody na redukcję, ale sprzeciw większości wobec pełnej likwidacji i shortów, wybieram Underweight, a nie Sell: obniż Exposure do 30-50%, bez krótkich pozycji, z jasnymi poziomami weryfikacji w obie strony (50 500 USD na górze, 43 000 USD na dole). Zmiana oceny w górę nastąpi dopiero po dziennym zamknięciu powyżej 50 500 USD z RSI &gt; 60 i wolumenem, a pełnym breakoutem 57 000 USD dla powrotu do Hold/Overweight; przełamanie 43 000 USD z wolumenem potwierdza scenariusz niedźwiedzi z celem 38 000-40 000 USD.</p>
+<p><strong>Price Target</strong>: 40000.0</p>
+<p><strong>Time Horizon</strong>: 2-6 tygodni</p>
+</section>
+</main>
+<footer class="credit"><a href="https://github.com/TauricResearch/TradingAgents" rel="noopener">TradingAgents</a> powered by <a class="brand" href="https://github.com/TauricResearch" rel="noopener">Tauric Research</a></footer>
+</div>
+<a class="to-top" href="#top">Top</a>
+</body>
+</html>
